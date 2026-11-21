@@ -1,6 +1,6 @@
 # Chapter 22: Traffic Code — Offenses & Classifications Question Bank
 
-*This bank covers scenario-based application of the Transportation Code (and related Penal Code) offenses cataloged on the Ch.22 Offense &amp; Penalty Reference page (`alt-quizzes/22-offense-penalties.html`). Each question presents a fact pattern and asks for two independent answers: which offense (if any) applies, and its punishment classification. Each half is scored independently (half credit each). Several offenses appear across 2–3 scenarios with different facts, priors, or injury outcomes in play, mirroring how the same statute grades up or down depending on circumstances — especially the general-penalty catchalls (a section with no penalty of its own defaults to its subtitle's flat fine) and the Illegal Dumping value ladder (graded by weight/volume, not dollars). Companion banks: `22-day1-4.md` and `22-day5-8.md` (the broader Ch.22 definitions/rules coverage), and the standalone reference page itself for the full offense catalog with statute links.*
+*This bank covers scenario-based application of the Transportation Code (and related Penal Code) offenses cataloged on the Ch.22 Offense & Penalty Reference page (`alt-quizzes/22-offense-penalties.html`). Each question presents a fact pattern and asks for two independent answers: which offense (if any) applies, and its punishment classification. Each half is scored independently (half credit each). Several offenses appear across 2–3 scenarios with different facts, priors, or injury outcomes in play, mirroring how the same statute grades up or down depending on circumstances — especially the general-penalty catchalls (a section with no penalty of its own defaults to its subtitle's flat fine) and the Illegal Dumping value ladder (graded by weight/volume, not dollars). Companion banks: `22-day1-4.md` and `22-day5-8.md` (the broader Ch.22 definitions/rules coverage), and the standalone reference page itself for the full offense catalog with statute links.*
 
 ## General-Penalty Catchalls — When a Section Doesn't State Its Own Punishment
 
@@ -236,7 +236,7 @@ An officer watches a driver flick a still-lit cigarette out the window onto dry 
 **Explanation:** HSC 365.012(a-1) separately criminalizes discarding lighted materials that could start a fire, with its own baseline penalty — fine up to $500 and/or up to 30 days jail — rather than being formally labeled a numbered misdemeanor class, even though the numbers land in Class B territory. Only above the 500 lb / 100 cubic-foot threshold does this offense escalate through the standard Class A and state-jail-felony tiers.
 
 ---
-## Ch.542 — General Obedience &amp; Rules-of-the-Road Penalties
+## Ch.542 — General Obedience & Rules-of-the-Road Penalties
 
 ### Q12 — Scenario
 **LO:** 22.6 · **Source:** TC 542.005
@@ -322,7 +322,7 @@ A driver runs a stop sign and collides with a motorcyclist, who suffers a trauma
 
 ---
 
-## Driver's License &amp; Commercial Driver's License Offenses (TC Ch.521–522)
+## Driver's License & Commercial Driver's License Offenses (TC Ch.521–522)
 
 ### Q16 — Scenario
 **LO:** 22.7 · **Source:** TC 521.025
@@ -872,7 +872,7 @@ A trooper's radar unit repeatedly fails to get a speed reading on a passing vehi
 **Explanation:** TC 547.616 makes it an offense to install, use, or even possess (with intent to use) a device designed to interfere with police radar/laser speed-measurement equipment — a Class C misdemeanor under PC 12.23 (fine up to $500).
 
 ---
-## Motorcycles, Off-Highway Vehicles &amp; Privileged Parking Offenses
+## Motorcycles, Off-Highway Vehicles & Privileged Parking Offenses
 
 ### Q42 — Scenario
 **LO:** 22.22 · **Source:** TC 661.003
@@ -958,7 +958,7 @@ An officer sees a driver park in a space marked for persons with disabilities an
 
 ---
 
-## Registration &amp; License Plate Offenses (TC 502–504)
+## Registration & License Plate Offenses (TC 502–504)
 
 ### Q46 — Scenario
 **LO:** 22.25 · **Source:** TC 502.475
@@ -1148,7 +1148,7 @@ A vehicle is stopped displaying what looks like an ordinary plate, but a closer 
 **Explanation:** TC 504.9465 criminalizes criminally-negligent purchase or possession of a license plate flipper device as a Class B misdemeanor — with a harsher Class A misdemeanor reserved for anyone who manufactures, sells, or distributes the device itself.
 
 ---
-## Financial Responsibility &amp; Vehicle Size/Weight Offenses
+## Financial Responsibility & Vehicle Size/Weight Offenses
 
 ### Q55 — Scenario
 **LO:** 22.26 · **Source:** TC 601.191
@@ -1213,7 +1213,7 @@ A commercial truck strikes the top of a low railroad underpass clearly marked wi
 
 ---
 
-## Warning Devices &amp; Barricade Offenses (Ch.472)
+## Warning Devices & Barricade Offenses (Ch.472)
 
 ### Q58 — Scenario
 **LO:** 22.27 · **Source:** TC 472.021

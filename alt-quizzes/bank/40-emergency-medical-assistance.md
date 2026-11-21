@@ -792,10 +792,10 @@ Select all of the items BPOC 40.6 lists for **Direct Pressure** bleeding control
 - [ ] Preferentially use commercial gauze with an impregnated hemostatic agent
 - [ ] Preferentially use a commercial pressure dressing with a leverage bar/button/tab
 - [ ] Preferentially use a commercial tourniquet device
-- [ ] Use pressure points &ldquo;above&rdquo; the wound (closer to the heart)
+- [ ] Use pressure points “above” the wound (closer to the heart)
 - [ ] For massive extremity hemorrhage (heavy bleeding from arms/legs)
 - [ ] Note the time of application
-- [ ] If bleeding is not controlled, apply a second one &ldquo;above&rdquo; the first
+- [ ] If bleeding is not controlled, apply a second one “above” the first
 - [ ] For bleeding that is not massive/heavy, or to maintain pressure after a wound pack
 - [ ] Once fully packed, hold firm direct pressure for at least 3 minutes
 
@@ -808,12 +808,12 @@ Select all of the items BPOC 40.6 lists for **Direct Pressure** bleeding control
 
 Select all of the items BPOC 40.6 lists for **Indirect Pressure** bleeding control.
 
-- [x] Use pressure points &ldquo;above&rdquo; the wound (closer to the heart)
+- [x] Use pressure points “above” the wound (closer to the heart)
 - [x] Brachial artery
 - [x] Femoral artery
 - [x] Maintain pressure until bleeding stops or another effective intervention is used
 - [ ] Note the time of application
-- [ ] Place &ldquo;high and tight,&rdquo; or a minimum of 3 inches &ldquo;above&rdquo; the wound
+- [ ] Place “high and tight,” or a minimum of 3 inches “above” the wound
 - [ ] For massive junctional hemorrhage (groin, buttocks, shoulder, armpit, collar bone, neck/shoulder/back connection)
 - [ ] For bleeding that is not massive/heavy, or to maintain pressure after a wound pack
 - [ ] Preferentially use a commercial tourniquet device
@@ -823,7 +823,7 @@ Select all of the items BPOC 40.6 lists for **Indirect Pressure** bleeding contr
 - [ ] Use gauze, cloth, or a gloved hand
 - [ ] Preferentially use commercial gauze with an impregnated hemostatic agent
 
-**Explanation:** BPOC 40.6, Indirect Pressure: Use pressure points &ldquo;above&rdquo; the wound (closer to the heart); Brachial artery; Femoral artery; Maintain pressure until bleeding stops or another effective intervention is used. The distractors are items from the other bleeding-control techniques in 40.6 (direct pressure, indirect pressure, tourniquet, wound pack, pressure dressing).
+**Explanation:** BPOC 40.6, Indirect Pressure: Use pressure points “above” the wound (closer to the heart); Brachial artery; Femoral artery; Maintain pressure until bleeding stops or another effective intervention is used. The distractors are items from the other bleeding-control techniques in 40.6 (direct pressure, indirect pressure, tourniquet, wound pack, pressure dressing).
 
 ---
 
@@ -834,10 +834,10 @@ Select all of the items BPOC 40.6 lists for **Tourniquet** bleeding control.
 
 - [x] For massive extremity hemorrhage (heavy bleeding from arms/legs)
 - [x] Preferentially use a commercial tourniquet device
-- [x] Place &ldquo;high and tight,&rdquo; or a minimum of 3 inches &ldquo;above&rdquo; the wound
-- [x] If bleeding is not controlled, apply a second one &ldquo;above&rdquo; the first
+- [x] Place “high and tight,” or a minimum of 3 inches “above” the wound
+- [x] If bleeding is not controlled, apply a second one “above” the first
 - [x] Note the time of application
-- [ ] Use pressure points &ldquo;above&rdquo; the wound (closer to the heart)
+- [ ] Use pressure points “above” the wound (closer to the heart)
 - [ ] For massive junctional hemorrhage (groin, buttocks, shoulder, armpit, collar bone, neck/shoulder/back connection)
 - [ ] Use gauze, cloth, or a gloved hand
 - [ ] Maintain pressure until bleeding stops or another effective intervention is used
@@ -848,7 +848,7 @@ Select all of the items BPOC 40.6 lists for **Tourniquet** bleeding control.
 - [ ] Apply pressure directly to the wound
 - [ ] Once fully packed, hold firm direct pressure for at least 3 minutes
 
-**Explanation:** BPOC 40.6, Tourniquet: For massive extremity hemorrhage (heavy bleeding from arms/legs); Preferentially use a commercial tourniquet device; Place &ldquo;high and tight,&rdquo; or a minimum of 3 inches &ldquo;above&rdquo; the wound; If bleeding is not controlled, apply a second one &ldquo;above&rdquo; the first; Note the time of application. The distractors are items from the other bleeding-control techniques in 40.6 (direct pressure, indirect pressure, tourniquet, wound pack, pressure dressing).
+**Explanation:** BPOC 40.6, Tourniquet: For massive extremity hemorrhage (heavy bleeding from arms/legs); Preferentially use a commercial tourniquet device; Place “high and tight,” or a minimum of 3 inches “above” the wound; If bleeding is not controlled, apply a second one “above” the first; Note the time of application. The distractors are items from the other bleeding-control techniques in 40.6 (direct pressure, indirect pressure, tourniquet, wound pack, pressure dressing).
 
 ---
 
@@ -862,15 +862,15 @@ Select all of the items BPOC 40.6 lists for **Wound Pack** bleeding control.
 - [x] Fully pack the void in all directions, starting toward the direction of bleeding
 - [x] Once fully packed, hold firm direct pressure for at least 3 minutes
 - [ ] Femoral artery
-- [ ] Use pressure points &ldquo;above&rdquo; the wound (closer to the heart)
+- [ ] Use pressure points “above” the wound (closer to the heart)
 - [ ] Preferentially use a commercial tourniquet device
 - [ ] For bleeding that is not massive/heavy, or to maintain pressure after a wound pack
 - [ ] Note the time of application
 - [ ] Apply pressure directly to the wound
-- [ ] Place &ldquo;high and tight,&rdquo; or a minimum of 3 inches &ldquo;above&rdquo; the wound
+- [ ] Place “high and tight,” or a minimum of 3 inches “above” the wound
 - [ ] Use gauze, cloth, or a gloved hand
 - [ ] Preferentially use a commercial pressure dressing with a leverage bar/button/tab
-- [ ] If bleeding is not controlled, apply a second one &ldquo;above&rdquo; the first
+- [ ] If bleeding is not controlled, apply a second one “above” the first
 
 **Explanation:** BPOC 40.6, Wound Pack: For massive junctional hemorrhage (groin, buttocks, shoulder, armpit, collar bone, neck/shoulder/back connection); Preferentially use commercial gauze with an impregnated hemostatic agent; Fully pack the void in all directions, starting toward the direction of bleeding; Once fully packed, hold firm direct pressure for at least 3 minutes. The distractors are items from the other bleeding-control techniques in 40.6 (direct pressure, indirect pressure, tourniquet, wound pack, pressure dressing).
 
@@ -884,7 +884,7 @@ Select all of the items BPOC 40.6 lists for **Pressure Dressing** bleeding contr
 - [x] For bleeding that is not massive/heavy, or to maintain pressure after a wound pack
 - [x] Preferentially use a commercial pressure dressing with a leverage bar/button/tab
 - [ ] Preferentially use a commercial tourniquet device
-- [ ] Place &ldquo;high and tight,&rdquo; or a minimum of 3 inches &ldquo;above&rdquo; the wound
+- [ ] Place “high and tight,” or a minimum of 3 inches “above” the wound
 - [ ] Note the time of application
 - [ ] Apply pressure directly to the wound
 - [ ] Brachial artery
@@ -1269,7 +1269,7 @@ Select all of the items (when to use it, and care steps) BPOC 40.8 lists for **O
 - [x] Penetrating injury to the chest, abdomen, and/or back
 - [x] Do not use if major evisceration (intestines coming out of the wound)
 - [x] Preferentially use a commercial vented chest seal
-- [x] Monitor for tension pneumothorax and &ldquo;burp&rdquo;/remove the seal if indicated
+- [x] Monitor for tension pneumothorax and “burp”/remove the seal if indicated
 - [x] Rapidly refer to medical personnel (life-threatening event)
 - [ ] Injury to the chest/abdomen/back with severe difficulty breathing and signs of shock
 - [ ] Administer naloxone / Narcan if indicated, available, and able/authorized to do so
@@ -1280,7 +1280,7 @@ Select all of the items (when to use it, and care steps) BPOC 40.8 lists for **O
 - [ ] Follow current American Heart Association or American Red Cross guidelines, as part of the integrated course in CPR/AED
 - [ ] Early recognition during assessment is the key
 
-**Explanation:** BPOC 40.8, Occlusive Dressing: Penetrating injury to the chest, abdomen, and/or back; Do not use if major evisceration (intestines coming out of the wound); Preferentially use a commercial vented chest seal; Monitor for tension pneumothorax and &ldquo;burp&rdquo;/remove the seal if indicated; Rapidly refer to medical personnel (life-threatening event). The distractors are care steps from the other breathing-management conditions in 40.8.
+**Explanation:** BPOC 40.8, Occlusive Dressing: Penetrating injury to the chest, abdomen, and/or back; Do not use if major evisceration (intestines coming out of the wound); Preferentially use a commercial vented chest seal; Monitor for tension pneumothorax and “burp”/remove the seal if indicated; Rapidly refer to medical personnel (life-threatening event). The distractors are care steps from the other breathing-management conditions in 40.8.
 
 ---
 
@@ -1295,7 +1295,7 @@ Select all of the items (when to use it, and care steps) BPOC 40.8 lists for **T
 - [ ] Provide rescue breathing if indicated and able to do so
 - [ ] Administer naloxone / Narcan if indicated, available, and able/authorized to do so
 - [ ] Must include Adult, Child, and Infant
-- [ ] Monitor for tension pneumothorax and &ldquo;burp&rdquo;/remove the seal if indicated
+- [ ] Monitor for tension pneumothorax and “burp”/remove the seal if indicated
 - [ ] Encourage self-administration of a prescribed inhaler/nebulizer (Albuterol)
 - [ ] Do not use if major evisceration (intestines coming out of the wound)
 - [ ] Encourage self-administration of a prescribed epinephrine device (nasal spray or auto-injector)
@@ -1341,7 +1341,7 @@ Select all of the care steps BPOC 40.8 lists for **Allergic Reaction (Anaphylaxi
 
 - [x] Encourage self-administration of a prescribed epinephrine device (nasal spray or auto-injector)
 - [x] Rapidly refer to medical personnel (life-threatening event)
-- [ ] Monitor for tension pneumothorax and &ldquo;burp&rdquo;/remove the seal if indicated
+- [ ] Monitor for tension pneumothorax and “burp”/remove the seal if indicated
 - [ ] Preferentially use a commercial vented chest seal
 - [ ] Follow current American Heart Association or American Red Cross guidelines, as part of the integrated course in CPR/AED
 - [ ] Administer naloxone / Narcan if indicated, available, and able/authorized to do so
@@ -1390,7 +1390,7 @@ Select all of the care steps BPOC 40.8 lists for **Asthma Attack (Status Asthmat
 - [x] Rapidly refer to medical personnel (life-threatening event)
 - [ ] Early recognition during assessment is the key
 - [ ] Must include Adult, Child, and Infant
-- [ ] Monitor for tension pneumothorax and &ldquo;burp&rdquo;/remove the seal if indicated
+- [ ] Monitor for tension pneumothorax and “burp”/remove the seal if indicated
 - [ ] Provide rescue breathing if indicated and able to do so
 - [ ] Preferentially use a commercial vented chest seal
 - [ ] Penetrating injury to the chest, abdomen, and/or back
@@ -1435,7 +1435,7 @@ Select all of the care steps BPOC 40.8 lists for **Opioid Overdose**.
 - [x] Provide rescue breathing if indicated and able to do so
 - [x] Administer naloxone / Narcan if indicated, available, and able/authorized to do so
 - [ ] Do not use if major evisceration (intestines coming out of the wound)
-- [ ] Monitor for tension pneumothorax and &ldquo;burp&rdquo;/remove the seal if indicated
+- [ ] Monitor for tension pneumothorax and “burp”/remove the seal if indicated
 - [ ] Preferentially use a commercial vented chest seal
 - [ ] Must include Adult, Child, and Infant
 - [ ] Encourage self-administration of a prescribed inhaler/nebulizer (Albuterol)
@@ -2356,7 +2356,7 @@ Select all of the causes and signs/symptoms BPOC 40.12 lists for **Hypoglycemia 
 - [x] Symptoms like alcohol intoxication
 - [x] Irritability
 - [x] Pale/cool/clammy skin
-- [x] &ldquo;Cool and Clammy = Give &rsquo;em Candy&rdquo;
+- [x] “Cool and Clammy = Give ’em Candy”
 - [ ] Fruity/acetone breath
 - [ ] Blockage or tear of a blood vessel in the brain
 - [ ] Full-body general seizure activity
@@ -2367,7 +2367,7 @@ Select all of the causes and signs/symptoms BPOC 40.12 lists for **Hypoglycemia 
 - [ ] Extreme thirst
 - [ ] Can have many causes
 
-**Explanation:** BPOC 40.12, Hypoglycemia (blood sugar too low): Altered mental status / altered level of consciousness; Symptoms like alcohol intoxication; Irritability; Pale/cool/clammy skin; &ldquo;Cool and Clammy = Give &rsquo;em Candy&rdquo;. The distractors are causes and signs from the other medical conditions in 40.12.
+**Explanation:** BPOC 40.12, Hypoglycemia (blood sugar too low): Altered mental status / altered level of consciousness; Symptoms like alcohol intoxication; Irritability; Pale/cool/clammy skin; “Cool and Clammy = Give ’em Candy”. The distractors are causes and signs from the other medical conditions in 40.12.
 
 ---
 
@@ -2380,12 +2380,12 @@ Select all of the care steps BPOC 40.12 lists for **Hypoglycemia (blood sugar to
 - [x] If able to eat/drink, feed sugary food/drink and/or carbs
 - [x] Rapidly refer to medical personnel (life-threatening event)
 - [ ] Continuously reassess the casualty
-- [ ] Do not attempt to &ldquo;hold down&rdquo; or restrict movement
+- [ ] Do not attempt to “hold down” or restrict movement
 - [ ] Avoid sugar/carbs
 - [ ] If able to drink, give large amounts of water
 - [ ] If due to heat stroke, attempt to cool the patient
 - [ ] Place the casualty in the recovery position with a pillow under the head
-- [ ] Keep head/shoulders elevated ~30&deg;, if able
+- [ ] Keep head/shoulders elevated ~30°, if able
 
 **Explanation:** BPOC 40.12, Hypoglycemia (blood sugar too low): Maintain airway; If able to eat/drink, feed sugary food/drink and/or carbs; Rapidly refer to medical personnel (life-threatening event). The distractors are care steps from the other medical conditions in 40.12.
 
@@ -2402,7 +2402,7 @@ Select all of the causes and signs/symptoms BPOC 40.12 lists for **Hyperglycemia
 - [x] Extreme thirst
 - [x] Headache
 - [x] Warm skin
-- [x] &ldquo;Hot and Dry = Sugar High&rdquo;
+- [x] “Hot and Dry = Sugar High”
 - [ ] Full-body general seizure activity
 - [ ] Unequal pupils
 - [ ] Can have many causes
@@ -2413,7 +2413,7 @@ Select all of the causes and signs/symptoms BPOC 40.12 lists for **Hyperglycemia
 - [ ] Slurring of speech
 - [ ] Blockage or tear of a blood vessel in the brain
 
-**Explanation:** BPOC 40.12, Hyperglycemia (blood sugar too high): Altered mental status / altered level of consciousness; Deep/fast breathing; Fruity/acetone breath; Extreme thirst; Headache; Warm skin; &ldquo;Hot and Dry = Sugar High&rdquo;. The distractors are causes and signs from the other medical conditions in 40.12.
+**Explanation:** BPOC 40.12, Hyperglycemia (blood sugar too high): Altered mental status / altered level of consciousness; Deep/fast breathing; Fruity/acetone breath; Extreme thirst; Headache; Warm skin; “Hot and Dry = Sugar High”. The distractors are causes and signs from the other medical conditions in 40.12.
 
 ---
 
@@ -2426,10 +2426,10 @@ Select all of the care steps BPOC 40.12 lists for **Hyperglycemia (blood sugar t
 - [x] If able to drink, give large amounts of water
 - [x] Avoid sugar/carbs
 - [x] Rapidly refer to medical personnel (life-threatening event)
-- [ ] Do not attempt to &ldquo;hold down&rdquo; or restrict movement
+- [ ] Do not attempt to “hold down” or restrict movement
 - [ ] If able to eat/drink, feed sugary food/drink and/or carbs
 - [ ] Continuously reassess the casualty
-- [ ] Keep head/shoulders elevated ~30&deg;, if able
+- [ ] Keep head/shoulders elevated ~30°, if able
 - [ ] Place the casualty in the recovery position with a pillow under the head
 - [ ] If due to heat stroke, attempt to cool the patient
 
@@ -2453,7 +2453,7 @@ Select all of the causes and signs/symptoms BPOC 40.12 lists for **Seizure**.
 - [ ] Deep/fast breathing
 - [ ] One-sided body weakness
 - [ ] Extreme thirst
-- [ ] &ldquo;Hot and Dry = Sugar High&rdquo;
+- [ ] “Hot and Dry = Sugar High”
 - [ ] Confusion
 - [ ] Slurring of speech
 
@@ -2467,17 +2467,17 @@ Select all of the causes and signs/symptoms BPOC 40.12 lists for **Seizure**.
 Select all of the care steps BPOC 40.12 lists for **Seizure**.
 
 - [x] Place the casualty in the recovery position with a pillow under the head
-- [x] Do not attempt to &ldquo;hold down&rdquo; or restrict movement
+- [x] Do not attempt to “hold down” or restrict movement
 - [x] If due to heat stroke, attempt to cool the patient
 - [x] Rapidly refer to medical personnel (life-threatening event)
 - [ ] If able to eat/drink, feed sugary food/drink and/or carbs
 - [ ] Continuously reassess the casualty
 - [ ] Avoid sugar/carbs
-- [ ] Keep head/shoulders elevated ~30&deg;, if able
+- [ ] Keep head/shoulders elevated ~30°, if able
 - [ ] If able to drink, give large amounts of water
 - [ ] Maintain airway
 
-**Explanation:** BPOC 40.12, Seizure: Place the casualty in the recovery position with a pillow under the head; Do not attempt to &ldquo;hold down&rdquo; or restrict movement; If due to heat stroke, attempt to cool the patient; Rapidly refer to medical personnel (life-threatening event). The distractors are care steps from the other medical conditions in 40.12.
+**Explanation:** BPOC 40.12, Seizure: Place the casualty in the recovery position with a pillow under the head; Do not attempt to “hold down” or restrict movement; If due to heat stroke, attempt to cool the patient; Rapidly refer to medical personnel (life-threatening event). The distractors are care steps from the other medical conditions in 40.12.
 
 ---
 
@@ -2498,10 +2498,10 @@ Select all of the causes and signs/symptoms BPOC 40.12 lists for **Stroke**.
 - [ ] Fruity/acetone breath
 - [ ] Pale/cool/clammy skin
 - [ ] Symptoms like alcohol intoxication
-- [ ] &ldquo;Hot and Dry = Sugar High&rdquo;
+- [ ] “Hot and Dry = Sugar High”
 - [ ] Extreme thirst
 - [ ] Irritability
-- [ ] &ldquo;Cool and Clammy = Give &rsquo;em Candy&rdquo;
+- [ ] “Cool and Clammy = Give ’em Candy”
 - [ ] Deep/fast breathing
 
 **Explanation:** BPOC 40.12, Stroke: Blockage or tear of a blood vessel in the brain; Altered mental status / altered level of consciousness; Headache; Facial droop; One-sided body weakness; Slurring of speech; Unequal pupils; Confusion. The distractors are causes and signs from the other medical conditions in 40.12.
@@ -2515,16 +2515,16 @@ Select all of the care steps BPOC 40.12 lists for **Stroke**.
 
 - [x] Maintain airway
 - [x] Continuously reassess the casualty
-- [x] Keep head/shoulders elevated ~30&deg;, if able
+- [x] Keep head/shoulders elevated ~30°, if able
 - [x] Rapidly refer to medical personnel (life-threatening event)
 - [ ] Avoid sugar/carbs
 - [ ] If due to heat stroke, attempt to cool the patient
 - [ ] If able to eat/drink, feed sugary food/drink and/or carbs
 - [ ] Place the casualty in the recovery position with a pillow under the head
 - [ ] If able to drink, give large amounts of water
-- [ ] Do not attempt to &ldquo;hold down&rdquo; or restrict movement
+- [ ] Do not attempt to “hold down” or restrict movement
 
-**Explanation:** BPOC 40.12, Stroke: Maintain airway; Continuously reassess the casualty; Keep head/shoulders elevated ~30&deg;, if able; Rapidly refer to medical personnel (life-threatening event). The distractors are care steps from the other medical conditions in 40.12.
+**Explanation:** BPOC 40.12, Stroke: Maintain airway; Continuously reassess the casualty; Keep head/shoulders elevated ~30°, if able; Rapidly refer to medical personnel (life-threatening event). The distractors are care steps from the other medical conditions in 40.12.
 
 ---
 
@@ -2646,7 +2646,7 @@ Select all of the care steps BPOC 40.13 lists for **bandaging and splinting** an
 - [ ] Brachial artery
 - [ ] Femoral artery
 - [ ] For massive junctional hemorrhage (groin, buttocks, shoulder, armpit, collar bone, neck/shoulder/back connection)
-- [ ] Use pressure points &ldquo;above&rdquo; the wound (closer to the heart)
+- [ ] Use pressure points “above” the wound (closer to the heart)
 - [ ] For bleeding that is not massive/heavy, or to maintain pressure after a wound pack
 - [ ] Note the time of application
 - [ ] Use gauze, cloth, or a gloved hand
@@ -2830,15 +2830,15 @@ ________ means the infant's head is visible from the outside during childbirth.
 
 Select all of the causes and signs/symptoms BPOC 40.14 lists for **Childbirth (Normal/Routine)**.
 
-- [x] &ldquo;Water broke&rdquo;
+- [x] “Water broke”
 - [x] Contractions close in interval
 - [x] Urge to push
-- [x] Infant&rsquo;s head crowning (visible from the outside)
+- [x] Infant’s head crowning (visible from the outside)
 - [ ] Bleeding from the birth canal
 - [ ] Severe sharp/tearing pain
 - [ ] Presentation of an arm, leg, or buttocks (visible from the outside)
 
-**Explanation:** BPOC 40.14, Childbirth (Normal/Routine): &ldquo;Water broke&rdquo;; Contractions close in interval; Urge to push; Infant&rsquo;s head crowning (visible from the outside). The distractors are causes and signs from the other childbirth conditions in 40.14.
+**Explanation:** BPOC 40.14, Childbirth (Normal/Routine): “Water broke”; Contractions close in interval; Urge to push; Infant’s head crowning (visible from the outside). The distractors are causes and signs from the other childbirth conditions in 40.14.
 
 ---
 
@@ -2849,15 +2849,15 @@ Select all of the care steps BPOC 40.14 lists for **Childbirth (Normal/Routine)*
 
 - [x] Place mother in a slightly seated position on her back, knees pulled toward chest
 - [x] Assist the natural delivery; do not pull the baby
-- [x] Support the baby&rsquo;s head as it delivers
+- [x] Support the baby’s head as it delivers
 - [x] Guide delivery of the upper shoulder, then the lower shoulder
 - [x] Support the body and legs as they deliver; keep baby level with mother
 - [x] Warm/dry/stimulate baby until awake, color changing, and likely crying
-- [x] Place baby on mother&rsquo;s chest with skin contact; encourage breastfeeding; keep warm
+- [x] Place baby on mother’s chest with skin contact; encourage breastfeeding; keep warm
 - [x] If baby does not appear awake or breathing, consider CPR
 - [ ] Do not encourage delivery
 
-**Explanation:** BPOC 40.14, Childbirth (Normal/Routine): Place mother in a slightly seated position on her back, knees pulled toward chest; Assist the natural delivery; do not pull the baby; Support the baby&rsquo;s head as it delivers; Guide delivery of the upper shoulder, then the lower shoulder; Support the body and legs as they deliver; keep baby level with mother; Warm/dry/stimulate baby until awake, color changing, and likely crying; Place baby on mother&rsquo;s chest with skin contact; encourage breastfeeding; keep warm; If baby does not appear awake or breathing, consider CPR. The distractors are care steps from the other childbirth conditions in 40.14.
+**Explanation:** BPOC 40.14, Childbirth (Normal/Routine): Place mother in a slightly seated position on her back, knees pulled toward chest; Assist the natural delivery; do not pull the baby; Support the baby’s head as it delivers; Guide delivery of the upper shoulder, then the lower shoulder; Support the body and legs as they deliver; keep baby level with mother; Warm/dry/stimulate baby until awake, color changing, and likely crying; Place baby on mother’s chest with skin contact; encourage breastfeeding; keep warm; If baby does not appear awake or breathing, consider CPR. The distractors are care steps from the other childbirth conditions in 40.14.
 
 ---
 
@@ -2870,8 +2870,8 @@ Select all of the causes and signs/symptoms BPOC 40.14 lists for **Childbirth (A
 - [x] Bleeding from the birth canal
 - [x] Presentation of an arm, leg, or buttocks (visible from the outside)
 - [ ] Urge to push
-- [ ] &ldquo;Water broke&rdquo;
-- [ ] Infant&rsquo;s head crowning (visible from the outside)
+- [ ] “Water broke”
+- [ ] Infant’s head crowning (visible from the outside)
 - [ ] Contractions close in interval
 
 **Explanation:** BPOC 40.14, Childbirth (Abnormal): Severe sharp/tearing pain; Bleeding from the birth canal; Presentation of an arm, leg, or buttocks (visible from the outside). The distractors are causes and signs from the other childbirth conditions in 40.14.
@@ -2887,10 +2887,10 @@ Select all of the care steps BPOC 40.14 lists for **Childbirth (Abnormal)**.
 - [x] Rapidly refer to medical personnel (life-threatening event)
 - [ ] Place mother in a slightly seated position on her back, knees pulled toward chest
 - [ ] Assist the natural delivery; do not pull the baby
-- [ ] Support the baby&rsquo;s head as it delivers
+- [ ] Support the baby’s head as it delivers
 - [ ] If baby does not appear awake or breathing, consider CPR
 - [ ] Warm/dry/stimulate baby until awake, color changing, and likely crying
-- [ ] Place baby on mother&rsquo;s chest with skin contact; encourage breastfeeding; keep warm
+- [ ] Place baby on mother’s chest with skin contact; encourage breastfeeding; keep warm
 - [ ] Support the body and legs as they deliver; keep baby level with mother
 - [ ] Guide delivery of the upper shoulder, then the lower shoulder
 

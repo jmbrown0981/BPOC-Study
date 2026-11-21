@@ -2086,3 +2086,663 @@ Select all of the rules CCP Art. 17.15(a) requires to be applied when setting ba
 **Explanation:** This is the definition of "Ward" as supplied by Sec. 22.033 Estates Code.
 
 ---
+
+## May / Shall — CCP Articles in Chapter 10 (officer authority vs. duty)
+
+### Q147 — May/Shall
+**LO:** 10.4 · **Source:** CCP Art. 14.01(b)
+
+Under CCP Art. 14.01, is this permitted (May) or required (Shall)?
+
+A peace officer _____ arrest an offender without a warrant for any offense committed in his presence or within his view.
+
+- [x] May
+- [ ] Shall
+
+**Explanation:** "A peace officer **may** arrest an offender without a warrant for any offense committed in his presence or within his view." CCP Art. 14.01(b). Authority, not a requirement — the officer still has discretion (for example, a citation under Art. 14.06).
+
+---
+
+### Q148 — May/Shall
+**LO:** 10.4 · **Source:** CCP Art. 14.01(a)
+
+Under CCP Art. 14.01, is this permitted (May) or required (Shall)?
+
+A peace officer or any other person _____, without a warrant, arrest an offender when the offense is committed in his presence or within his view, if the offense is one classed as a felony or as an offense against the public peace.
+
+- [x] May
+- [ ] Shall
+
+**Explanation:** CCP Art. 14.01(a) **permits** ("may") a warrantless arrest by anyone — including a private citizen — for a felony or an offense against the public peace committed in their presence or view.
+
+---
+
+### Q149 — May/Shall
+**LO:** 10.4 · **Source:** CCP Art. 14.02
+
+Under CCP Art. 14.02, is this permitted (May) or required (Shall)?
+
+A peace officer _____ arrest, without warrant, when a felony or breach of the peace has been committed in the presence or within the view of a magistrate, and such magistrate verbally orders the arrest of the offender.
+
+- [x] May
+- [ ] Shall
+
+**Explanation:** CCP Art. 14.02: "A peace officer **may** arrest, without warrant..." when a magistrate sees a felony or breach of the peace and verbally orders the arrest.
+
+---
+
+### Q150 — May/Shall
+**LO:** 10.4 · **Source:** CCP Art. 14.03(a)(1)
+
+Under CCP Art. 14.03, is this permitted (May) or required (Shall)?
+
+Any peace officer _____ arrest, without warrant, persons found in suspicious places and under circumstances which reasonably show that such persons have been guilty of some felony, violation of Penal Code Chapter 42, breach of the peace, or public intoxication, or threaten, or are about to commit some offense against the laws.
+
+- [x] May
+- [ ] Shall
+
+**Explanation:** CCP Art. 14.03(a): "Any peace officer **may** arrest, without warrant" — every ground in 14.03(a)(1)-(7) is permissive. Dyar v. State explains the "suspicious places" standard.
+
+---
+
+### Q151 — May/Shall
+**LO:** 10.4 · **Source:** CCP Art. 14.03(a)(2)
+
+Under CCP Art. 14.03, is this permitted (May) or required (Shall)?
+
+Any peace officer _____ arrest, without warrant, persons who the peace officer has probable cause to believe have committed an assault resulting in bodily injury to another person when the officer has probable cause to believe there is danger of further bodily injury to that person.
+
+- [x] May
+- [ ] Shall
+
+**Explanation:** CCP Art. 14.03(a)(2) is one of the permissive ("may") warrantless-arrest grounds.
+
+---
+
+### Q152 — May/Shall
+**LO:** 10.4 · **Source:** CCP Art. 14.03(a)(3)
+
+Under CCP Art. 14.03, is this permitted (May) or required (Shall)?
+
+Any peace officer _____ arrest, without warrant, persons who the officer has probable cause to believe have violated a protective order (Penal Code 25.07), if the offense is NOT committed in the presence of the peace officer.
+
+- [x] May
+- [ ] Shall
+
+**Explanation:** CCP Art. 14.03(a)(3): a protective-order violation outside the officer's presence **may** be arrested on probable cause. Compare 14.03(b): if the violation is committed in the officer's presence, the officer **shall** arrest.
+
+---
+
+### Q153 — May/Shall
+**LO:** 10.4 · **Source:** CCP Art. 14.03(a)(4)
+
+Under CCP Art. 14.03, is this permitted (May) or required (Shall)?
+
+Any peace officer _____ arrest, without warrant, persons who the officer has probable cause to believe have committed an offense involving family violence.
+
+- [x] May
+- [ ] Shall
+
+**Explanation:** CCP Art. 14.03(a)(4) is permissive ("may"). The mandatory-arrest provision in 14.03(b) is limited to protective-order violations committed in the officer's presence.
+
+---
+
+### Q154 — May/Shall
+**LO:** 10.4 · **Source:** CCP Art. 14.03(a)(5)
+
+Under CCP Art. 14.03, is this permitted (May) or required (Shall)?
+
+Any peace officer _____ arrest, without warrant, persons who the officer has probable cause to believe have prevented or interfered with an individual's ability to place a telephone call in an emergency, if the offense is not committed in the officer's presence.
+
+- [x] May
+- [ ] Shall
+
+**Explanation:** CCP Art. 14.03(a)(5) — permissive ("may").
+
+---
+
+### Q155 — May/Shall
+**LO:** 10.4 · **Source:** CCP Art. 14.03(b)
+
+Under CCP Art. 14.03, is this permitted (May) or required (Shall)?
+
+A peace officer _____ arrest, without a warrant, a person the peace officer has probable cause to believe has committed an offense under Penal Code 25.07 (violation of a protective order), if the offense is committed in the presence of the peace officer.
+
+- [ ] May
+- [x] Shall
+
+**Explanation:** "A peace officer **shall** arrest, without a warrant..." CCP Art. 14.03(b) — the one mandatory-arrest provision in Art. 14.03. Outside the officer's presence, 14.03(a)(3) makes it a "may."
+
+---
+
+### Q156 — May/Shall
+**LO:** 10.4 · **Source:** CCP Art. 14.03(c)
+
+Under CCP Art. 14.03, is this permitted (May) or required (Shall)?
+
+If reasonably necessary to verify an allegation of a violation of a protective order or of the commission of an offense involving family violence, a peace officer _____ remain at the scene of the investigation to verify the allegation and to prevent the further commission of the violation or of family violence.
+
+- [ ] May
+- [x] Shall
+
+**Explanation:** CCP Art. 14.03(c): the officer **shall** remain at the scene when reasonably necessary to verify the allegation and prevent further violence.
+
+---
+
+### Q157 — May/Shall
+**LO:** 10.4 · **Source:** CCP Art. 14.03(d)
+
+Under CCP Art. 14.03, is this permitted (May) or required (Shall)?
+
+A peace officer who is outside his jurisdiction _____ arrest, without warrant, a person who commits an offense within the officer's presence or view, if the offense is a felony, a violation of Penal Code Chapter 42 or 49, or a breach of the peace.
+
+- [x] May
+- [ ] Shall
+
+**Explanation:** CCP Art. 14.03(d) — permissive. (Licensed municipal officers also have the broader authority in 14.03(g).)
+
+---
+
+### Q158 — May/Shall
+**LO:** 10.4 · **Source:** CCP Art. 14.03(d)
+
+Under CCP Art. 14.03, is this permitted (May) or required (Shall)?
+
+A peace officer who makes an arrest outside his jurisdiction under Art. 14.03(d) _____, as soon as practicable after making the arrest, notify a law enforcement agency having jurisdiction where the arrest was made.
+
+- [ ] May
+- [x] Shall
+
+**Explanation:** CCP Art. 14.03(d): the arrest itself is a "may," but notifying the local agency is a **shall**. That agency then takes custody and takes the person before a magistrate under Art. 14.06. Art. 14.03(g)(3) has the same duty.
+
+---
+
+### Q159 — May/Shall
+**LO:** 10.4 · **Source:** CCP Art. 14.03(h)(1)
+
+Under CCP Art. 14.03, is this permitted (May) or required (Shall)?
+
+A peace officer who is acting in the lawful discharge of the officer's official duties _____ disarm a person at any time the officer reasonably believes it is necessary for the protection of the person, officer, or another individual.
+
+- [x] May
+- [ ] Shall
+
+**Explanation:** CCP Art. 14.03(h)(1): the officer **may** disarm when reasonably necessary for protection.
+
+---
+
+### Q160 — May/Shall
+**LO:** 10.4 · **Source:** CCP Art. 14.03(h)(1)
+
+Under CCP Art. 14.03, is this permitted (May) or required (Shall)?
+
+After disarming a person, the peace officer _____ return the handgun to the person before discharging the person from the scene if the officer determines the person is not a threat and the person has not committed a violation that results in arrest.
+
+- [ ] May
+- [x] Shall
+
+**Explanation:** CCP Art. 14.03(h)(1): disarming is a "may"; returning the handgun (when the person is not a threat and is not being arrested) is a **shall**.
+
+---
+
+### Q161 — May/Shall
+**LO:** 10.4 · **Source:** CCP Art. 14.031(a)
+
+Under CCP Art. 14.031, is this permitted (May) or required (Shall)?
+
+In lieu of arresting an individual (not a child) who commits public intoxication, a peace officer _____ release the individual if the officer believes detention is unnecessary for the protection of the individual or others and the individual is released to a responsible adult or admitted to a treatment or sobering facility.
+
+- [x] May
+- [ ] Shall
+
+**Explanation:** CCP Art. 14.031(a) — release in lieu of arrest for public intoxication is discretionary ("may").
+
+---
+
+### Q162 — May/Shall
+**LO:** 10.4 · **Source:** CCP Art. 14.035(b)
+
+Under CCP Art. 14.035, is this permitted (May) or required (Shall)?
+
+In lieu of arresting a person with an intellectual or developmental disability who resides in a group home or ICF/IID, a peace officer _____ release the person at the person's residence if the officer believes confinement is unnecessary and made reasonable efforts to consult with the residence staff and the person.
+
+- [x] May
+- [ ] Shall
+
+**Explanation:** CCP Art. 14.035(b) — discretionary ("may").
+
+---
+
+### Q163 — May/Shall
+**LO:** 10.4 · **Source:** CCP Art. 14.04
+
+Under CCP Art. 14.04, is this permitted (May) or required (Shall)?
+
+Where it is shown by satisfactory proof to a peace officer, upon the representation of a credible person, that a felony has been committed, and that the offender is about to escape, so that there is no time to procure a warrant, the peace officer _____, without warrant, pursue and arrest the accused.
+
+- [x] May
+- [ ] Shall
+
+**Explanation:** CCP Art. 14.04: the officer "**may**, without warrant, pursue and arrest the accused."
+
+---
+
+### Q164 — May/Shall
+**LO:** 10.4 · **Source:** CCP Art. 14.051(a)
+
+Under CCP Art. 14.051, is this permitted (May) or required (Shall)?
+
+A peace officer commissioned and authorized by another state to make arrests for felonies who is in fresh pursuit of a person for the purpose of arresting that person for a felony _____ continue the pursuit into this state and arrest the person.
+
+- [x] May
+- [ ] Shall
+
+**Explanation:** CCP Art. 14.051(a) — permissive. "Fresh pursuit" means pursuit without unreasonable delay of a person reasonably suspected of a felony (14.051(b)).
+
+---
+
+### Q165 — May/Shall
+**LO:** 10.4 · **Source:** CCP Art. 14.06(a)
+
+Under CCP Art. 14.06, is this permitted (May) or required (Shall)?
+
+The person making the arrest or the person having custody of the person arrested _____ take the person arrested or have him taken without unnecessary delay, but not later than 48 hours after the arrest, before a magistrate.
+
+- [ ] May
+- [x] Shall
+
+**Explanation:** CCP Art. 14.06(a) — mandatory ("shall"); the same 48-hour rule appears in Art. 15.17(a).
+
+---
+
+### Q166 — May/Shall
+**LO:** 10.4 · **Source:** CCP Art. 14.06(a-1)
+
+Under CCP Art. 14.06, is this permitted (May) or required (Shall)?
+
+On presentation of a person arrested for an offense described by Art. 17.292(a) (family violence and certain sexual, trafficking, and stalking offenses), the person making the arrest or having custody _____ provide to the magistrate the information necessary for the issuance of a magistrate's order for emergency protection.
+
+- [ ] May
+- [x] Shall
+
+**Explanation:** CCP Art. 14.06(a-1) (and Art. 17.292(d-3)) — the arresting or custodial officer **shall** give the magistrate that information.
+
+---
+
+### Q167 — May/Shall
+**LO:** 10.4 · **Source:** CCP Art. 14.06(b)
+
+Under CCP Art. 14.06, is this permitted (May) or required (Shall)?
+
+A peace officer who is charging a person, including a child, with a Class C misdemeanor other than public intoxication _____, instead of taking the person before a magistrate, issue a citation containing written notice of the time and place the person must appear.
+
+- [x] May
+- [ ] Shall
+
+**Explanation:** CCP Art. 14.06(b) — citation in lieu of taking the person before a magistrate is discretionary ("may").
+
+---
+
+### Q168 — May/Shall
+**LO:** 10.4 · **Source:** CCP Art. 14.06(c)
+
+Under CCP Art. 14.06, is this permitted (May) or required (Shall)?
+
+If the person resides in the county where the offense occurred, a peace officer charging the person with certain listed Class A or B misdemeanors (such as possession of 4 ounces or less of marihuana or theft of $100 to $750) _____ issue a citation instead of taking the person before a magistrate.
+
+- [x] May
+- [ ] Shall
+
+**Explanation:** CCP Art. 14.06(c)-(d) — cite-and-release for the listed Class A/B offenses is discretionary ("may"), and only for a county resident.
+
+---
+
+### Q169 — May/Shall
+**LO:** 10.4 · **Source:** CCP Art. 51.13, Sec. 14
+
+Under CCP Art. 51.13, is this permitted (May) or required (Shall)?
+
+The arrest of a person _____ be lawfully made by any peace officer or private person, without a warrant, upon reasonable information that the accused stands charged in the courts of another state with a crime punishable by death or imprisonment for a term exceeding one year.
+
+- [x] May
+- [ ] Shall
+
+**Explanation:** CCP Art. 51.13, Sec. 14 — the arrest is permissive ("may"); once arrested, the accused "must be taken before a judge or magistrate with all practicable speed."
+
+---
+
+### Q170 — May/Shall
+**LO:** 10.7 · **Source:** CCP Art. 15.16(a)
+
+Under CCP Art. 15.16, is this permitted (May) or required (Shall)?
+
+The officer or person executing a warrant of arrest _____ without unnecessary delay take the person or have him taken before the magistrate who issued the warrant or before the magistrate named in the warrant, if the magistrate is in the same county where the person is arrested.
+
+- [ ] May
+- [x] Shall
+
+**Explanation:** CCP Art. 15.16(a) — mandatory. If that magistrate is in another county, the person is taken before a magistrate in the county of arrest.
+
+---
+
+### Q171 — May/Shall
+**LO:** 10.7 · **Source:** CCP Art. 15.16(b)
+
+Under CCP Art. 15.16, is this permitted (May) or required (Shall)?
+
+To provide the Art. 15.17 warnings to the person arrested more quickly, the officer executing the arrest warrant _____ take the person arrested before a magistrate in a county other than the county of arrest.
+
+- [x] May
+- [ ] Shall
+
+**Explanation:** CCP Art. 15.16(b) — an option ("may"), not a requirement.
+
+---
+
+### Q172 — May/Shall
+**LO:** 10.7 · **Source:** CCP Art. 15.17(a)
+
+Under CCP Art. 15.17, is this permitted (May) or required (Shall)?
+
+The person making the arrest or the person having custody of the person arrested _____ without unnecessary delay, but not later than 48 hours after the person is arrested, take the person arrested or have him taken before some magistrate.
+
+- [ ] May
+- [x] Shall
+
+**Explanation:** CCP Art. 15.17(a) — mandatory; the magistrate then gives the required warnings and addresses bail.
+
+---
+
+### Q173 — May/Shall
+**LO:** 10.7 · **Source:** CCP Art. 15.171(b)
+
+Under CCP Art. 15.171, is this permitted (May) or required (Shall)?
+
+As soon as practicable, but not later than the first working day after the date a peace officer arrests a person who is a ward, the peace officer or the person having custody of the ward _____ notify the court having jurisdiction over the ward's guardianship of the ward's arrest.
+
+- [ ] May
+- [x] Shall
+
+**Explanation:** CCP Art. 15.171(b) — mandatory notification of the probate (guardianship) court.
+
+---
+
+### Q174 — May/Shall
+**LO:** 10.7 · **Source:** CCP Art. 15.23
+
+Under CCP Art. 15.23, is this permitted (May) or required (Shall)?
+
+An arrest _____ be made on any day or at any time of the day or night.
+
+- [x] May
+- [ ] Shall
+
+**Explanation:** CCP Art. 15.23 — there is no time-of-day restriction on making an arrest.
+
+---
+
+### Q175 — May/Shall
+**LO:** 10.7 · **Source:** CCP Art. 15.25
+
+Under CCP Art. 15.25, is this permitted (May) or required (Shall)?
+
+In case of felony, the officer _____ break down the door of any house for the purpose of making an arrest, if he be refused admittance after giving notice of his authority and purpose.
+
+- [x] May
+- [ ] Shall
+
+**Explanation:** CCP Art. 15.25 — permissive, and only for a felony, after notice of authority and purpose and refusal of admittance.
+
+---
+
+### Q176 — May/Shall
+**LO:** 10.7 · **Source:** CCP Art. 15.26
+
+Under CCP Art. 15.26, is this permitted (May) or required (Shall)?
+
+In executing a warrant of arrest, it _____ always be made known to the accused under what authority the arrest is made.
+
+- [ ] May
+- [x] Shall
+
+**Explanation:** CCP Art. 15.26 — mandatory. The officer need not have the warrant in hand at the time of arrest.
+
+---
+
+### Q177 — May/Shall
+**LO:** 10.7 · **Source:** CCP Art. 15.26
+
+Under CCP Art. 15.26, is this permitted (May) or required (Shall)?
+
+An officer who does not have the arrest warrant in his possession at the time of arrest _____, upon request, show the warrant to the defendant as soon as possible.
+
+- [ ] May
+- [x] Shall
+
+**Explanation:** CCP Art. 15.26 — on request the officer **shall** show the warrant as soon as possible, and if the officer doesn't have it at the time of arrest, he **shall** tell the defendant the offense charged and that a warrant has been issued.
+
+---
+
+### Q178 — May/Shall
+**LO:** 10.7 · **Source:** CCP Art. 15.27(a)
+
+Under CCP Art. 15.27, is this permitted (May) or required (Shall)?
+
+When a law enforcement agency arrests a person it determines is enrolled in a public primary or secondary school for a listed offense, the head of the agency or a designee _____ orally notify the superintendent or the superintendent's designee within 24 hours after the arrest or before the next school day, whichever is earlier.
+
+- [ ] May
+- [x] Shall
+
+**Explanation:** CCP Art. 15.27(a) — mandatory, followed by written notice within seven days. Applies to any felony and the misdemeanors listed in 15.27(h).
+
+---
+
+### Q179 — May/Shall
+**LO:** 10.9 · **Source:** CCP Art. 18.06(a)
+
+Under CCP Art. 18.06, is this permitted (May) or required (Shall)?
+
+A peace officer to whom a search warrant is delivered _____ execute the warrant without delay and return the warrant to the proper magistrate.
+
+- [ ] May
+- [x] Shall
+
+**Explanation:** CCP Art. 18.06(a) — mandatory.
+
+---
+
+### Q180 — May/Shall
+**LO:** 10.9 · **Source:** CCP Art. 18.06(b)
+
+Under CCP Art. 18.06, is this permitted (May) or required (Shall)?
+
+Before the officer executing a search warrant takes property from the place searched, he _____ prepare a written inventory of the property to be taken.
+
+- [ ] May
+- [x] Shall
+
+**Explanation:** CCP Art. 18.06(b) — mandatory. The officer must also sign the inventory and give a copy to the owner or person in possession.
+
+---
+
+### Q181 — May/Shall
+**LO:** 10.9 · **Source:** CCP Art. 18.06(b)
+
+Under CCP Art. 18.06, is this permitted (May) or required (Shall)?
+
+If neither the owner nor a person in possession of the property is present when the officer executes a search warrant, the officer _____ leave a copy of the warrant and the inventory at the place.
+
+- [ ] May
+- [x] Shall
+
+**Explanation:** CCP Art. 18.06(b) — mandatory.
+
+---
+
+### Q182 — May/Shall
+**LO:** 10.9 · **Source:** CCP Art. 18.08
+
+Under CCP Art. 18.08, is this permitted (May) or required (Shall)?
+
+In the execution of a search warrant, the officer _____ call to his aid any number of citizens in this county, who shall be bound to aid in the execution of the same.
+
+- [x] May
+- [ ] Shall
+
+**Explanation:** CCP Art. 18.08 — the officer **may** call citizens to aid; the citizens called **shall** be bound to help.
+
+---
+
+### Q183 — May/Shall
+**LO:** 10.9 · **Source:** CCP Art. 18.09
+
+Under CCP Art. 18.09, is this permitted (May) or required (Shall)?
+
+When the property which the officer is directed to search for and seize is found, he _____ take possession of the same and carry it before the magistrate.
+
+- [ ] May
+- [x] Shall
+
+**Explanation:** CCP Art. 18.09 — mandatory; he also **shall** arrest any person the warrant directs him to arrest and immediately take that person before the magistrate.
+
+---
+
+### Q184 — May/Shall
+**LO:** 10.9 · **Source:** CCP Art. 18.095
+
+Under CCP Art. 18.095, is this permitted (May) or required (Shall)?
+
+An officer directed under a search warrant to seize a gambling device _____, in the officer's discretion, seize only the programmable main circuit board of the device if that board is what makes it operate as a gambling device.
+
+- [x] May
+- [ ] Shall
+
+**Explanation:** CCP Art. 18.095 — discretionary ("may"); the officer then carries the board before the magistrate and keeps custody of it.
+
+---
+
+### Q185 — May/Shall
+**LO:** 10.9 · **Source:** CCP Art. 18.10(a)
+
+Under CCP Art. 18.10, is this permitted (May) or required (Shall)?
+
+Not later than three whole days after executing a search warrant, the officer _____ return the search warrant to the magistrate, stating how it was executed and delivering a copy of the inventory.
+
+- [ ] May
+- [x] Shall
+
+**Explanation:** CCP Art. 18.10(a) — mandatory. A late return or missing inventory does not by itself bar admission of the evidence under Art. 38.23.
+
+---
+
+### Q186 — May/Shall
+**LO:** 10.9 · **Source:** CCP Art. 18.0215(d)
+
+Under CCP Art. 18.0215, is this permitted (May) or required (Shall)?
+
+Notwithstanding any other law, a peace officer _____ search a person's cellular telephone without a warrant if the owner or possessor of the telephone consents to the search.
+
+- [x] May
+- [ ] Shall
+
+**Explanation:** CCP Art. 18.0215(d) — permissive exceptions: consent, a stolen report by the owner or possessor, a fugitive with a felony warrant, or an immediate life-threatening situation.
+
+---
+
+### Q187 — May/Shall
+**LO:** 10.9 · **Source:** CCP Art. 18.0215(e)
+
+Under CCP Art. 18.0215, is this permitted (May) or required (Shall)?
+
+After searching a cell phone without a warrant because of an immediate life-threatening situation or a felony fugitive, a peace officer _____ apply for a warrant to search the device as soon as practicable.
+
+- [ ] May
+- [x] Shall
+
+**Explanation:** CCP Art. 18.0215(e) says the officer "**must** apply for a warrant" — mandatory, same as "shall." If the judge finds the situation did not exist, the evidence is not admissible.
+
+---
+
+### Q188 — May/Shall
+**LO:** 10.9 · **Source:** CCP Art. 18.021(e)
+
+Under CCP Art. 18.021, is this permitted (May) or required (Shall)?
+
+A search warrant to photograph an injured child under Art. 18.021 _____ be executed by a peace officer of the same sex as the alleged victim or, if the officer is not of the same sex, the officer must be assisted by a person of the same sex as the alleged victim.
+
+- [ ] May
+- [x] Shall
+
+**Explanation:** CCP Art. 18.021(e) — mandatory.
+
+---
+
+### Q189 — May/Shall
+**LO:** 10.12 · **Source:** CCP Art. 17.20(a)
+
+Under CCP Art. 17.20, is this permitted (May) or required (Shall)?
+
+In cases of misdemeanor, the sheriff or other peace officer, or a licensed jailer, _____, whether during the term of the court or in vacation, where the officer has a defendant in custody, take the defendant's bail.
+
+- [x] May
+- [ ] Shall
+
+**Explanation:** CCP Art. 17.20(a) — permissive.
+
+---
+
+### Q190 — May/Shall
+**LO:** 10.12 · **Source:** CCP Art. 17.20(b)
+
+Under CCP Art. 17.20, is this permitted (May) or required (Shall)?
+
+Before taking bail in a misdemeanor case, the sheriff, peace officer, or jailer _____ obtain the defendant's criminal history record information through the DPS statewide telecommunications system and the public safety report system.
+
+- [ ] May
+- [x] Shall
+
+**Explanation:** CCP Art. 17.20(b) — mandatory (with a narrow exception in 17.20(c) for fine-only offenses and 14.06(c) citations).
+
+---
+
+### Q191 — May/Shall
+**LO:** 10.12 · **Source:** CCP Art. 17.29(b)
+
+Under CCP Art. 17.29, is this permitted (May) or required (Shall)?
+
+Before releasing on bail a person arrested for stalking or a person arrested or held without warrant in the prevention of family violence, the law enforcement agency holding the person _____ make a reasonable attempt to give personal notice of the imminent release to the victim or a person the victim designated.
+
+- [ ] May
+- [x] Shall
+
+**Explanation:** CCP Art. 17.29(b) — mandatory reasonable attempt; the agency is not liable for damages arising from compliance or noncompliance (17.29(c)).
+
+---
+
+### Q192 — May/Shall
+**LO:** 10.12 · **Source:** CCP Art. 17.291(b)
+
+Under CCP Art. 17.291, is this permitted (May) or required (Shall)?
+
+When a person has been arrested or held without a warrant in the prevention of family violence and there is probable cause to believe the violence will continue if the person is immediately released, the head of the agency arresting or holding the person _____ hold the person for a period of four hours after bond has been posted.
+
+- [ ] May
+- [x] Shall
+
+**Explanation:** CCP Art. 17.291(b) — mandatory four-hour hold; a magistrate may extend it up to 48 more hours in writing.
+
+---
+
+### Q193 — May/Shall
+**LO:** 10.12 · **Source:** CCP Art. 56A.051(c)
+
+Under CCP Art. 56A.051, is this permitted (May) or required (Shall)?
+
+The sheriff, police, and other law enforcement agencies _____ ensure to the extent practicable that a victim, guardian of a victim, or close relative of a deceased victim is provided the rights granted by this subchapter and, on request, an explanation of those rights.
+
+- [ ] May
+- [x] Shall
+
+**Explanation:** CCP Art. 56A.051(c) — mandatory ("to the extent practicable").
+
+---
