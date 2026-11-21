@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/x-icon" href="../assets/favicon.ico">
+<title>Ch. 15 Offense Ladders — Printable | BPOC Study</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/laymans-theme.css">
+<style>
+  main{max-width:1000px;}
+  .print-bar{display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:0 0 14px;}
+  .print-bar button{font-family:'IBM Plex Mono',monospace; font-size:12px; font-weight:600; color:var(--navy); background:#fff; border:1px solid var(--rule); border-radius:7px; padding:7px 13px; cursor:pointer;}
+  .print-bar button:hover{border-color:var(--brass); color:var(--brass);}
+  .print-bar span{font-size:12px; color:var(--ink-soft);}
+  .print-bar a{color:var(--navy); font-weight:600;}
+
+  /* ---------- the one-page sheet (also what shows on screen) ---------- */
+  .sheet{background:#fff; border:2px solid var(--navy); border-radius:10px; padding:14px 16px 10px;}
+  .sheet-head{display:flex; justify-content:space-between; align-items:flex-end; gap:10px; flex-wrap:wrap; border-bottom:2px solid var(--brass); padding-bottom:6px; margin-bottom:8px;}
+  .sheet-head h2{margin:0; font-family:'IBM Plex Serif',serif; font-size:19px; color:var(--navy);}
+  .sheet-head .key{display:flex; flex-wrap:wrap; gap:3px;}
+  .grp{display:grid; grid-template-columns:150px 1fr; gap:4px 12px; padding:7px 0; border-bottom:1px solid var(--rule); break-inside:avoid;}
+  .grp:last-of-type{border-bottom:none;}
+  .grp-id h3{margin:0; font-family:'IBM Plex Serif',serif; font-size:15px; color:var(--navy); line-height:1.2;}
+  .grp-id .eg{font-size:11px; color:var(--ink-soft); line-height:1.35; margin-top:2px;}
+  .grp-id .gnote{font-size:10.5px; line-height:1.35; margin-top:4px; color:var(--ink);}
+  .rows{display:flex; flex-direction:column; gap:4px; min-width:0;}
+  .row{display:grid; grid-template-columns:86px 1fr; align-items:stretch; gap:6px;}
+  .row-lab{font-family:'IBM Plex Mono',monospace; font-size:10px; font-weight:600; line-height:1.25; color:var(--ink-soft); display:flex; flex-direction:column; justify-content:center;}
+  .row-lab b{color:var(--navy); font-size:11px; letter-spacing:0.04em;}
+  .ladder{display:flex; border:1px solid var(--rule); border-radius:6px; overflow:hidden; min-width:0;}
+  .cell{flex:1; min-width:0; padding:4px 3px; text-align:center; color:#F3EFE4; border-right:1px solid rgba(0,0,0,0.18); line-height:1.2;
+        -webkit-print-color-adjust:exact; print-color-adjust:exact;}
+  .cell:last-child{border-right:none;}
+  .cell .lv{display:block; font-family:'IBM Plex Sans',sans-serif; font-weight:700; font-size:11.5px;}
+  .cell .rg{display:block; font-family:'IBM Plex Mono',monospace; font-size:10.5px; margin-top:1px;}
+  .cell .ex{display:block; font-family:'IBM Plex Mono',monospace; font-size:8.5px; opacity:0.85; margin-top:1px;}
+  .same{font-size:11px; color:var(--ink-soft); border:1px dashed var(--rule); border-radius:6px; padding:6px 8px; display:flex; align-items:center;}
+  /* same colors as the full chart (15-penalty-groups-chart.html) */
+  .cb{background:#7B7660;} .ca{background:#9B7E32;} .sjf{background:#B4712E;} .f3{background:#A6472E;}
+  .f2{background:#8A3A26;} .f1{background:#6E2E1F;} .f1e{background:#4A1F15;}
+  .chip-k{display:inline-block; font-family:'IBM Plex Mono',monospace; font-size:9.5px; font-weight:600; color:#F3EFE4; padding:2px 6px; border-radius:4px; -webkit-print-color-adjust:exact; print-color-adjust:exact;}
+  .sheet-foot{font-size:10px; color:var(--ink-soft); line-height:1.4; margin-top:6px;}
+
+  .cards{display:none;}   /* notecards are print-only */
+  .cell .ls{display:none;}
+  .key-note{font-size:10.5px; color:var(--ink-soft); margin-left:4px;}
+
+  @media (max-width:760px){
+    .grp{grid-template-columns:1fr;}
+    .row{grid-template-columns:1fr;}
+    .ladder{flex-wrap:wrap;}
+    .cell{flex:1 1 30%; border-bottom:1px solid rgba(0,0,0,0.18);}
+  }
+
+  /* ---------- print: one letter page (default) ---------- */
+  @media print{
+    @page{size:letter portrait; margin:0.35in;}
+    body{background:#fff;}
+    header.hero, .print-bar, footer, nav, .site-nav{display:none !important;}
+    main{max-width:none; padding:0; margin:0;}
+    .sheet{border-width:1.5px; padding:6px 9px 4px; border-radius:6px;}
+    .sheet-head{padding-bottom:3px; margin-bottom:2px;}
+    .sheet-head h2{font-size:13pt;}
+    .grp{grid-template-columns:1.75in 1fr; gap:2px 8px; padding:3px 0;}
+    .grp-id h3{font-size:10.5pt;}
+    .grp-id .eg{font-size:7.5pt;}
+    .grp-id .gnote{font-size:7pt; margin-top:1px; line-height:1.25;}
+    .row{grid-template-columns:0.72in 1fr; gap:4px;}
+    .rows{gap:3px;}
+    .row-lab{font-size:6.5pt;} .row-lab b{font-size:7.5pt;}
+    .cell{padding:2px 2px;}
+    .cell .lf{display:none;} .cell .ls{display:inline;}
+    .cell .lv{font-size:8.5pt;} .cell .rg{font-size:7.5pt;} .cell .ex{font-size:6pt;}
+    .key-note{font-size:7pt;}
+    .same{font-size:7.5pt; padding:3px 6px;}
+    .sheet-foot{font-size:6.8pt; margin-top:2px;}
+  }
+
+  /* ---------- print: 3x5 notecards, four per landscape letter sheet ---------- */
+  @media print{
+    body.print-cards main > *:not(.cards){display:none !important;}
+    body.print-cards .cards{display:grid; grid-template-columns:5in 5in; grid-auto-rows:3in; justify-content:center; align-content:start;}
+    .card{width:5in; height:3in; border:1px dashed #888; padding:0.13in 0.16in; overflow:hidden; break-inside:avoid; display:flex; flex-direction:column; gap:4px;}
+    .card .c-head{display:flex; justify-content:space-between; align-items:baseline; gap:6px; border-bottom:2px solid var(--brass); padding-bottom:3px;}
+    .card .c-head h3{margin:0; font-family:'IBM Plex Serif',serif; font-size:13pt; color:var(--navy);}
+    .card .c-head .eg{font-size:7.5pt; color:var(--ink-soft); text-align:right;}
+    .card .c-lab{font-family:'IBM Plex Mono',monospace; font-size:7.5pt; font-weight:600; color:var(--ink-soft); margin-top:2px;}
+    .card .c-lab b{color:var(--navy); font-size:8.5pt;}
+    .card .ladder{border-radius:4px;}
+    .card .cell{padding:3px 1px;}
+    .card .cell .lf{display:none;} .card .cell .ls{display:inline;}
+    .card .cell .lv{font-size:8.5pt;} .card .cell .rg{font-size:7.5pt;} .card .cell .ex{font-size:6pt;}
+    .card .same{font-size:8pt; padding:4px 6px;}
+    .card .gnote{font-size:7.8pt; line-height:1.3; margin-top:auto;}
+    .card .c-foot{font-family:'IBM Plex Mono',monospace; font-size:6pt; letter-spacing:0.06em; text-transform:uppercase; color:var(--ink-soft); text-align:right;}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-top">
+    <div>
+      <p class="hero-eyebrow">Ch. 15 &middot; Controlled Substances Act &middot; Printable</p>
+      <h1>Offense Ladders &mdash; One Page &amp; Notecards</h1>
+      <p class="sub">The color-coded manufacture/delivery and possession ladders for every penalty group (plus marihuana) from the <a href="15-penalty-groups-chart.html" style="color:var(--brass-light)">Penalty Groups &amp; Offense Chart</a>, sized for one letter page or eight 3&times;5 notecards. Checked against HSC 481.112&ndash;481.121.</p>
+    </div>
+    <a class="back" href="../index.html">&larr; Study Hub</a>
+  </div>
+</header>
+
+<main id="mainContent">
+<div class="print-bar">
+  <button type="button" id="printPage">&#128438; Print one page</button>
+  <button type="button" id="printCards">&#128438; Print notecards</button>
+  <span>One page: letter, portrait. Notecards: eight 3&times;5 cards (one per group), four per landscape letter sheet; cut on the dashed lines. Turn on &ldquo;Background graphics&rdquo; in the print dialog if the colors don't print.</span>
+</div>
+
+<div class="sheet" id="sheet"></div>
+<div class="cards" id="cards" aria-hidden="true"></div>
+</main>
+
+<footer>Ch. 15 offense ladders &middot; From HSC Chapter 481 as of the site's Texas Codes copy &middot; Study aid only &mdash; always verify against current statute &middot; Built for study purposes by and for the FWPD Academy class</footer>
+
+<script>
+/* One data set drives both layouts, so the page and the cards can't drift apart.
+   Cell: [class, short level, full level, range, extra]. Classes match the full chart's colors. */
+const LV = {cb:['Class B','Class B Misd.'], ca:['Class A','Class A Misd.'], sjf:['SJF','State Jail Felony'],
+            f3:['F3','Felony, 3rd Degree'], f2:['F2','Felony, 2nd Degree'], f1:['F1','Felony, 1st Degree'], f1e:['F1+','F1 Enhanced']};
+const GROUPS = [
+  {id:'PG 1', eg:'Heroin, cocaine, meth, PCP, GHB, ketamine',
+   md:{cite:'481.112', unit:'grams', cells:[['sjf','< 1'],['f2','1 – < 4'],['f1','4 – < 200'],['f1e','200 – < 400','10–99/life, ≤$100k'],['f1e','≥ 400','15–99/life, ≤$250k']]},
+   po:{cite:'481.115', unit:'grams', cells:[['sjf','< 1'],['f3','1 – < 4'],['f2','4 – < 200'],['f1','200 – < 400'],['f1e','≥ 400','10–99/life, ≤$100k']]},
+   note:'Child under 18 present during manufacture (481.1122): man/del SJF and F2 tiers go up one degree; top tiers rise to 15 / 20 yr minimums.'},
+  {id:'PG 1-A', eg:'LSD, NBOMe compounds',
+   md:{cite:'481.1121', unit:'abuse units', cells:[['sjf','< 20'],['f2','20 – < 80'],['f1','80 – < 4,000'],['f1e','≥ 4,000','15–99/life, ≤$250k']]},
+   po:{cite:'481.1151', unit:'abuse units', cells:[['sjf','< 20'],['f3','20 – < 80'],['f2','80 – < 4,000'],['f1','4,000 – < 8,000'],['f1e','≥ 8,000','15–99/life, ≤$250k']]},
+   note:'Counted in abuse (dosage) units, not weight. Possession has five tiers; man/del has four.'},
+  {id:'PG 1-B', eg:'Fentanyl & analogs (carfentanil, etc.)',
+   md:{cite:'481.1123', unit:'grams', cells:[['f3','< 1'],['f2','1 – < 4'],['f1e','4 – < 200','10–99/life, ≤$20k'],['f1e','200 – < 400','15–99/life, ≤$200k'],['f1e','≥ 400','20–99/life, ≤$500k']]},
+   po:{same:'Possession uses the PG 1 ladder — 481.115 covers PG 1 and 1-B.'},
+   note:'Man/del starts at F3 — two grades above PG 1’s SJF at the same weight.'},
+  {id:'PG 2', eg:'MDMA, psilocybin, mescaline, amphetamine, “bath salts”',
+   md:{cite:'481.113', unit:'grams', cells:[['sjf','< 1'],['f2','1 – < 4'],['f1','4 – < 400'],['f1e','≥ 400','10–99/life, ≤$100k']]},
+   po:{cite:'481.116', unit:'grams', cells:[['sjf','< 1'],['f3','1 – < 4'],['f2','4 – < 400'],['f1e','≥ 400','5–99/life, ≤$50k']]},
+   note:'Amphetamine is PG 2; methamphetamine is PG 1.'},
+  {id:'PG 2-A', eg:'Synthetic cannabinoids (K2 / Spice)',
+   md:{cite:'481.113', unit:'grams', cells:[['sjf','< 1'],['f2','1 – < 4'],['f1','4 – < 400'],['f1e','≥ 400','10–99/life, ≤$100k']]},
+   po:{cite:'481.1161', unit:'oz / lb', cells:[['cb','≤ 2 oz'],['ca','> 2 – 4 oz'],['sjf','> 4 oz – 5 lb'],['f3','> 5 – 50 lb'],['f2','> 50 – 2,000 lb'],['f1e','> 2,000 lb','5–99/life, ≤$50k']]},
+   note:'Man/del shares PG 2’s gram ladder (481.113). Possession is the only PG ladder in ounces/pounds.'},
+  {id:'PG 3', eg:'Xanax, Valium, other benzos, barbiturates, steroids, tramadol',
+   md:{cite:'481.114', unit:'grams', cells:[['sjf','< 28'],['f2','28 – < 200'],['f1','200 – < 400'],['f1e','≥ 400','10–99/life, ≤$100k']]},
+   po:{cite:'481.117', unit:'grams', cells:[['ca','< 28'],['f3','28 – < 200'],['f2','200 – < 400'],['f1e','≥ 400','5–99/life, ≤$50k']]},
+   note:'Same breakpoints as PG 4 (28 / 200 / 400 g); PG 3 possession starts at Class A.'},
+  {id:'PG 4', eg:'Low-dose codeine preparations, buprenorphine',
+   md:{cite:'481.114', unit:'grams', cells:[['sjf','< 28'],['f2','28 – < 200'],['f1','200 – < 400'],['f1e','≥ 400','10–99/life, ≤$100k']]},
+   po:{cite:'481.118', unit:'grams', cells:[['cb','< 28'],['f3','28 – < 200'],['f2','200 – < 400'],['f1e','≥ 400','5–99/life, ≤$50k']]},
+   note:'Man/del shares PG 3’s ladder (481.114). PG 4 possession starts one notch lower, at Class B.'},
+  {id:'Marihuana', eg:'Not a penalty group — its own sections',
+   md:{cite:'481.120', unit:'oz / lb', label:'Delivery', cells:[['cb','≤ ¼ oz','no pay'],['ca','≤ ¼ oz','paid'],['sjf','> ¼ oz – 5 lb'],['f2','> 5 – 50 lb'],['f1','> 50 – 2,000 lb'],['f1e','> 2,000 lb','10–99/life, ≤$100k']]},
+   po:{cite:'481.121', unit:'oz / lb', cells:[['cb','≤ 2 oz'],['ca','> 2 – 4 oz'],['sjf','> 4 oz – 5 lb'],['f3','> 5 – 50 lb'],['f2','> 50 – 2,000 lb'],['f1e','> 2,000 lb','5–99/life, ≤$50k']]},
+   note:'≤ ¼ oz delivery is Class B with no payment, Class A if paid. Hemp (≤ 0.3% delta-9 THC) is not marihuana.'}
+];
+
+function esc(s){ return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+function ladder(l){
+  if(l.same) return `<div class="same">${esc(l.same)}</div>`;
+  return `<div class="ladder">${l.cells.map(([k, rg, ex]) =>
+    `<div class="cell ${k}"><span class="lv"><span class="lf">${esc(LV[k][1])}</span><span class="ls">${esc(LV[k][0])}</span></span><span class="rg">${esc(rg)}</span>${ex ? `<span class="ex">${esc(ex)}</span>` : ''}</div>`).join('')}</div>`;
+}
+function rowLabel(kind, l){
+  const name = kind === 'md' ? (l.label || 'Man / Del') : 'Possession';
+  return `<b>${name}</b>${l.cite ? `HSC ${l.cite}<br>${esc(l.unit)}` : ''}`;
+}
+const KEY = Object.entries(LV).map(([k, v]) => `<span class="chip-k ${k}" title="${v[1]}">${v[0]}</span>`).join('') +
+  '<span class="key-note">SJF = state jail &middot; F3/F2/F1 = felony degree &middot; F1+ = enhanced 1st</span>';
+
+document.getElementById('sheet').innerHTML =
+  `<div class="sheet-head"><h2>Controlled Substances &mdash; Offense Ladders (HSC Ch. 481)</h2><div class="key">${KEY}</div></div>` +
+  GROUPS.map(g => `<div class="grp">
+      <div class="grp-id"><h3>${esc(g.id)}</h3><div class="eg">${esc(g.eg)}</div><div class="gnote">${esc(g.note)}</div></div>
+      <div class="rows">
+        <div class="row"><div class="row-lab">${rowLabel('md', g.md)}</div>${ladder(g.md)}</div>
+        <div class="row"><div class="row-lab">${rowLabel('po', g.po)}</div>${ladder(g.po)}</div>
+      </div></div>`).join('') +
+  `<div class="sheet-foot"><b>Man / Del</b> = manufacture, delivery, or possession with intent to deliver (one ladder for all three). Weights are aggregate, including adulterants and dilutants. <b>F1 Enhanced (F1+)</b> = first degree with a raised minimum and fine (shown as years&ndash;99/life and maximum fine). Drug-free zones (481.134) and other enhancements can raise these. Study aid only &mdash; verify against current statute.</div>`;
+
+let built = false;
+function buildCards(){
+  if(built) return; built = true;
+  const foot = '<div class="c-foot">HSC Ch. 481 offense ladders &middot; BPOC Ch. 15</div>';
+  document.getElementById('cards').innerHTML = GROUPS.map(g => `<div class="card">
+      <div class="c-head"><h3>${esc(g.id)}</h3><span class="eg">${esc(g.eg)}</span></div>
+      <div class="c-lab"><b>${g.md.label || 'Man / Del'}</b> &middot; HSC ${g.md.cite} &middot; ${esc(g.md.unit)}</div>${ladder(g.md)}
+      <div class="c-lab"><b>Possession</b>${g.po.cite ? ` &middot; HSC ${g.po.cite} &middot; ${esc(g.po.unit)}` : ''}</div>${ladder(g.po)}
+      <div class="gnote">${esc(g.note)}</div>${foot}</div>`).join('');
+}
+
+// Notecards print landscape; the one-page sheet prints portrait.
+const pageStyle = document.createElement('style');
+document.head.appendChild(pageStyle);
+function setMode(mode){
+  document.body.classList.toggle('print-cards', mode === 'cards');
+  pageStyle.textContent = mode === 'cards' ? '@media print{@page{size:letter landscape; margin:0.25in;}}' : '';
+  if(mode === 'cards') buildCards();
+}
+document.getElementById('printPage').onclick = () => { setMode('page'); window.print(); };
+document.getElementById('printCards').onclick = () => { setMode('cards'); window.print(); };
+window.addEventListener('afterprint', () => setMode('page'));
+// ?print=cards prints the notecards from the browser's own Print command (and lets them be previewed headlessly).
+if(new URLSearchParams(location.search).get('print') === 'cards') setMode('cards');
+</script>
+<script src="../assets/site-nav.js" defer></script>
+</body>
+</html>
