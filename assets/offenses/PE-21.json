@@ -1,0 +1,408 @@
+{
+ "code": "PE",
+ "ch": "21",
+ "title": "Penal Code Chapter 21 — Sexual Offenses",
+ "rules": [
+  {
+   "sec": "21.01",
+   "title": "Definitions",
+   "text": "\"Sexual contact\": touching the anus, breast, or any part of the genitals of another with intent to arouse or gratify sexual desire. \"Deviate sexual intercourse\": genital-to-mouth or genital-to-anus contact, or penetration of the genitals or anus with an object. \"Sexual intercourse\": penetration of the female sex organ by the male sex organ."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "21.02",
+   "name": "Continuous Sexual Abuse of Young Child or Disabled Individual",
+   "summary": "During a period of 30 or more days, an actor 17 or older commits two or more acts of sexual abuse (aggravated kidnapping for sexual abuse, indecency by contact, sexual assault, aggravated sexual assault, burglary with intent to commit those, sexual performance by a child, sex trafficking, or compelling prostitution) against a child under 14 or a disabled individual.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "The underlying acts of sexual abuse carry their own mental states (mostly intentional or knowing).",
+   "tags": [
+    "child",
+    "disabled",
+    "sexual"
+   ],
+   "grades": [
+    {
+     "lvl": "F1",
+     "when": "Any continuous sexual abuse",
+     "cite": "(h)",
+     "kind": "base",
+     "pun": "life or 25–99 years"
+    }
+   ],
+   "id": "PE-21.02"
+  },
+  {
+   "sec": "21.03",
+   "name": "Continuous Sexual Abuse",
+   "summary": "During a period of 30 or more days, an actor 17 or older commits two or more acts of sexual abuse against two or more victims (any age).",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "The underlying acts of sexual abuse carry their own mental states (mostly intentional or knowing).",
+   "tags": [
+    "sexual"
+   ],
+   "grades": [
+    {
+     "lvl": "F1",
+     "when": "Any continuous sexual abuse of two or more victims",
+     "cite": "(g)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-21.03"
+  },
+  {
+   "sec": "21.07",
+   "name": "Public Lewdness",
+   "summary": "Knowingly engages in sexual intercourse, deviate sexual intercourse, or sexual contact in a public place, or anywhere while reckless about whether someone is present who will be offended or alarmed.",
+   "mental": [
+    "knowingly",
+    "recklessly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "sexual",
+    "public-place"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "The actor is civilly committed as a sexually violent predator",
+     "cite": "(b)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-21.07"
+  },
+  {
+   "sec": "21.08",
+   "name": "Indecent Exposure",
+   "summary": "Exposes the anus or any part of the genitals with intent to arouse or gratify sexual desire, while reckless about whether someone is present who will be offended or alarmed.",
+   "mental": [
+    "intentionally",
+    "recklessly"
+   ],
+   "mentalNote": "Intent to arouse or gratify sexual desire; reckless as to whether another is present.",
+   "tags": [
+    "sexual",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "A",
+     "when": "One prior conviction under this section",
+     "cite": "(b)(1)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Two or more prior convictions under this section",
+     "cite": "(b)(2)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "F3",
+     "when": "The actor is civilly committed as a sexually violent predator",
+     "cite": "(b)(3)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-21.08"
+  },
+  {
+   "sec": "21.09",
+   "name": "Bestiality",
+   "summary": "Knowingly engages in sexual contact with an animal, or possesses, sells, or obtains an animal for that purpose, promotes or observes it, causes or aids another, permits it on premises the actor controls, or does it in front of a child.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "animal",
+    "sexual",
+    "child"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F2",
+     "when": "Committed in the presence of a child under 18, or causes serious bodily injury or death of the animal",
+     "cite": "(b)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-21.09"
+  },
+  {
+   "sec": "21.11",
+   "name": "Indecency with a Child",
+   "summary": "With a child younger than 17 (regardless of knowing the age): engages in sexual contact with the child or causes the child to; or, with intent to arouse or gratify, exposes the actor's anus or genitals knowing the child is present, or causes the child to expose theirs.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "Intent to arouse or gratify sexual desire (part of \"sexual contact\" and of the exposure offense).",
+   "tags": [
+    "child",
+    "sexual"
+   ],
+   "grades": [
+    {
+     "lvl": "F2",
+     "when": "Sexual contact — 21.11(a)(1)",
+     "cite": "(d)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "Exposure — 21.11(a)(2)",
+     "cite": "(d)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-21.11"
+  },
+  {
+   "sec": "21.12",
+   "name": "Improper Relationship between Educator and Student",
+   "summary": "A primary or secondary school employee engages in sexual contact or intercourse with a student enrolled at that school; a certified-position employee does so with a student of another school or a participant in a school-sponsored activity; or engages in online solicitation (33.021) with such a student, regardless of age.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "school",
+    "sexual",
+    "child"
+   ],
+   "grades": [
+    {
+     "lvl": "F2",
+     "when": "Any improper relationship",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-21.12"
+  },
+  {
+   "sec": "21.15",
+   "name": "Invasive Visual Recording",
+   "summary": "Without consent and with intent to invade privacy, photographs, records, broadcasts, or transmits an image of another's intimate area where there is a reasonable expectation it is not subject to public view, or of a person in a bathroom, bedroom, changing room, or similar private place; or knowingly promotes such an image.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "image",
+    "electronic",
+    "sexual"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Any invasive visual recording",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-21.15"
+  },
+  {
+   "sec": "21.16",
+   "name": "Unlawful Disclosure or Promotion of Intimate Visual Material",
+   "summary": "With intent to harm, discloses without consent intimate images of a person that were expected to remain private, the disclosure harms them and reveals their identity; intentionally threatens such disclosure to obtain a benefit; or knowingly promotes such material on a website the actor owns or operates.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "image",
+    "electronic",
+    "threat",
+    "sexual"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Any violation",
+     "cite": "(g)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-21.16"
+  },
+  {
+   "sec": "21.165",
+   "name": "Unlawful Production or Distribution of Certain Sexually Explicit Media",
+   "summary": "Without consent, knowingly produces or distributes \"deep fake\" media appearing to show a person's intimate parts or the person engaging in sexual conduct they did not engage in; or intentionally threatens to do so to coerce, extort, harass, or intimidate. A disclaimer is not a defense.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "image",
+    "electronic",
+    "threat",
+    "sexual",
+    "child",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Threatening to produce or distribute deep fake media",
+     "cite": "(c-1)",
+     "kind": "base"
+    },
+    {
+     "lvl": "A",
+     "when": "Producing or distributing deep fake media",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "A",
+     "when": "Threat, with a prior conviction under this section or depicting a person under 18",
+     "cite": "(c-1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Production or distribution, with a prior conviction under this section or depicting a person under 18",
+     "cite": "(c)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-21.165"
+  },
+  {
+   "sec": "21.17",
+   "name": "Voyeurism",
+   "summary": "With intent to arouse or gratify the actor's sexual desire, observes another (including remotely by electronic means) without consent while they are in a dwelling or structure where they have a reasonable expectation of privacy.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "sexual",
+    "electronic",
+    "child",
+    "prior",
+    "school"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "SJF",
+     "when": "A prior conviction under this section",
+     "cite": "(c)(1)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "SJF",
+     "when": "The victim was a child under 18",
+     "cite": "(c)(2)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Committed on the premises of a postsecondary educational institution",
+     "cite": "(c)(3)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Child victim, and a prior conviction for voyeurism of a child",
+     "cite": "(d)",
+     "kind": "prior"
+    }
+   ],
+   "id": "PE-21.17"
+  },
+  {
+   "sec": "21.18",
+   "name": "Sexual Coercion",
+   "summary": "Intentionally threatens (including by coercion or extortion, by any means) to commit a listed sexual, trafficking, prostitution, homicide, or kidnapping offense to obtain intimate images, sexual conduct, or (for sexual-offense threats) money or something of value.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "sexual",
+    "threat",
+    "image",
+    "electronic",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Base offense",
+     "cite": "(e)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "A prior conviction under this section",
+     "cite": "(e)",
+     "kind": "prior"
+    }
+   ],
+   "id": "PE-21.18"
+  },
+  {
+   "sec": "21.19",
+   "name": "Unlawful Electronic Transmission of Sexually Explicit Visual Material",
+   "summary": "Knowingly sends by electronic means a sexually explicit image (sexual conduct, exposed intimate parts, or covered genitals in a discernibly turgid state) that the recipient didn't request or consent to.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "image",
+    "electronic",
+    "sexual"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-21.19"
+  }
+ ]
+}

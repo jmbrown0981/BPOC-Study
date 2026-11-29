@@ -1,0 +1,305 @@
+{
+ "code": "TN",
+ "ch": "521",
+ "title": "Transportation Code Chapter 521 — Driver's Licenses and Certificates",
+ "rules": [
+  {
+   "sec": "521.461",
+   "title": "General penalty",
+   "text": "A violation of Chapter 521 with no specific penalty is a misdemeanor punishable by a fine up to $200."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "521.021",
+   "name": "No Driver's License",
+   "summary": "Operates a motor vehicle on a highway without holding a Texas driver's license, unless expressly exempt under Chapter 521 (e.g. certain nonresidents with a valid home-state license).",
+   "mental": [],
+   "mentalNote": "The statute names no culpable mental state.",
+   "tags": [
+    "vehicle",
+    "license"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base",
+     "pun": "fine up to $200",
+     "sec": "521.461"
+    }
+   ],
+   "id": "TN-521.021"
+  },
+  {
+   "sec": "521.025",
+   "name": "Failure to Display Driver's License",
+   "summary": "Required to hold a license, fails to have the appropriate class of license in the person's possession while driving, or to display it on demand of a magistrate, court officer, or peace officer.",
+   "mental": [],
+   "mentalNote": "The statute names no culpable mental state.",
+   "tags": [
+    "vehicle",
+    "license",
+    "prior",
+    "sbi",
+    "death",
+    "crash"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base",
+     "pun": "fine up to $200"
+    },
+    {
+     "lvl": "TM",
+     "when": "Second conviction within a year of the first",
+     "cite": "(c)(1)",
+     "kind": "prior",
+     "pun": "fine $25–$200"
+    },
+    {
+     "lvl": "TM",
+     "when": "Third or later conviction within a year of the second",
+     "cite": "(c)(2)",
+     "kind": "prior",
+     "pun": "fine $25–$500 and/or 72 hours to 6 months jail"
+    },
+    {
+     "lvl": "A",
+     "when": "Driving without insurance and causing or being at fault in a collision with serious bodily injury or death",
+     "cite": "(c)(3)",
+     "kind": "circumstance"
+    }
+   ],
+   "note": "Defense: producing in court a license that was valid at the time of the offense (521.025(d)).",
+   "id": "TN-521.025"
+  },
+  {
+   "sec": "521.221",
+   "name": "Driving in Violation of License Restriction or Endorsement",
+   "summary": "Operates a motor vehicle in violation of a restriction on the person's license (e.g. corrective lenses, daylight only, ignition interlock) or without a required endorsement.",
+   "mental": [],
+   "mentalNote": "The statute names no culpable mental state.",
+   "tags": [
+    "vehicle",
+    "license"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base",
+     "pun": "fine up to $200",
+     "sec": "521.461"
+    }
+   ],
+   "id": "TN-521.221"
+  },
+  {
+   "sec": "521.451",
+   "name": "Fictitious or Altered License; Lending or Misusing a License",
+   "summary": "Displays or possesses a driver's license or ID certificate the person knows is fictitious or altered; lends a license or lets another use it; displays another person's license as their own; possesses more than one valid license; or gives false information or a counterfeit document on a license application.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "license",
+    "deception",
+    "identity"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "note": "If the conduct is also misrepresentation of age by a minor (Alcoholic Beverage Code 106.07), it can be prosecuted only under that section (521.451(c)).",
+   "id": "TN-521.451"
+  },
+  {
+   "sec": "521.453",
+   "name": "Fictitious License or Certificate (Under 21)",
+   "summary": "A person under 21 possesses, intending to represent being 21 or older, a document deceptively similar to a driver's license or ID certificate that doesn't display the required \"not a government document\" statement. Officers may confiscate it.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "license",
+    "deception",
+    "alcohol",
+    "child"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Any violation",
+     "cite": "(d)",
+     "kind": "base"
+    }
+   ],
+   "id": "TN-521.453"
+  },
+  {
+   "sec": "521.454",
+   "name": "False Application for License",
+   "summary": "Knowingly swears or affirms falsely before a person authorized to take oaths to any matter required on an application for an original, renewal, or duplicate license or ID certificate.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "license",
+    "deception"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "TN-521.454"
+  },
+  {
+   "sec": "521.455",
+   "name": "Use of Illegal License or Certificate",
+   "summary": "Intentionally or knowingly uses a license or ID certificate obtained through a fictitious or false application to harm or defraud another.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "license",
+    "deception",
+    "identity"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "TN-521.455"
+  },
+  {
+   "sec": "521.456",
+   "name": "Delivery or Manufacture of Counterfeit Instrument",
+   "summary": "Possesses with intent to sell or deliver, manufactures with intent to sell or deliver, or possesses with intent to use, a forged or counterfeit driver's license, ID certificate, permit, certificate, official signature, or other government instrument.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "license",
+    "deception",
+    "identity"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base",
+     "pun": "fine up to $200",
+     "sec": "521.461"
+    }
+   ],
+   "note": "521.456 states no penalty of its own, so the chapter's general penalty applies; the same conduct can also be prosecuted under other laws such as PC 32.21 forgery or 37.10 tampering with a governmental record (521.456(e)).",
+   "id": "TN-521.456"
+  },
+  {
+   "sec": "521.4565",
+   "name": "Conspiring to Manufacture Counterfeit License or Certificate",
+   "summary": "With intent that a counterfeit driver's license or ID certificate be made, agrees with one or more persons to manufacture one, and a party performs an overt act toward it.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "license",
+    "deception",
+    "group",
+    "public-servant"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "Committed by a public servant",
+     "cite": "(c)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "TN-521.4565"
+  },
+  {
+   "sec": "521.457",
+   "name": "Driving While License Invalid",
+   "summary": "Operates a motor vehicle on a highway after the license has been canceled, while it is suspended or revoked, while expired during a suspension, after renewal was denied, or while under an order prohibiting the person from obtaining a license.",
+   "mental": [],
+   "mentalNote": "The statute names no culpable mental state.",
+   "tags": [
+    "vehicle",
+    "license",
+    "prior",
+    "intoxication",
+    "sbi",
+    "death",
+    "crash"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Base offense",
+     "cite": "(e)",
+     "kind": "base"
+    },
+    {
+     "lvl": "B",
+     "when": "A prior conviction for driving while license invalid",
+     "cite": "(f)(1)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "B",
+     "when": "Driving without insurance at the time",
+     "cite": "(f)(2)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "B",
+     "when": "The license was previously suspended for an intoxicated-driving offense",
+     "cite": "(f-1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "A",
+     "when": "Driving without insurance and causing or being at fault in a collision with serious bodily injury or death",
+     "cite": "(f-2)",
+     "kind": "circumstance"
+    }
+   ],
+   "note": "Lack of actual notice of the suspension is an affirmative defense, except for automatic suspensions after certain convictions under 521.341 (521.457(c)–(d)).",
+   "id": "TN-521.457"
+  }
+ ]
+}

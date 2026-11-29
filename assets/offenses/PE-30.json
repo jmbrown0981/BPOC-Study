@@ -1,0 +1,275 @@
+{
+ "code": "PE",
+ "ch": "30",
+ "title": "Penal Code Chapter 30 — Burglary and Criminal Trespass",
+ "rules": [
+  {
+   "sec": "30.01",
+   "title": "Habitation and building",
+   "text": "\"Habitation\": a structure or vehicle adapted for overnight accommodation, including each separately secured or occupied portion and structures attached to it. \"Building\": any enclosed structure intended for use or occupation as a habitation or for some purpose of trade, manufacture, ornament, or use."
+  },
+  {
+   "sec": "30.02",
+   "title": "Enter",
+   "text": "To intrude any part of the body or any physical object connected with the body (30.02(b))."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "30.02",
+   "name": "Burglary",
+   "summary": "Without the owner's effective consent: enters a habitation, or a building not then open to the public, with intent to commit a felony, theft, or assault; remains concealed with that intent; or enters and commits or attempts a felony, theft, or assault.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "Intent to commit a felony, theft, or assault on entry or while concealed; (a)(3) needs no intent at entry.",
+   "tags": [
+    "habitation",
+    "property",
+    "controlled-substance",
+    "smuggling"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Building other than a habitation",
+     "cite": "(c)(1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Commercial building where controlled substances are stored (pharmacy, clinic, hospital, nursing facility, warehouse), with intent to steal a controlled substance",
+     "cite": "(c-1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Building other than a habitation, in the course of smuggling of persons (harboring)",
+     "cite": "(c-2)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F2",
+     "when": "Habitation",
+     "cite": "(c)(2)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F1",
+     "when": "Habitation, and any party entered with intent to commit, or committed or attempted, a felony other than felony theft",
+     "cite": "(d)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-30.02"
+  },
+  {
+   "sec": "30.03",
+   "name": "Burglary of Coin-Operated or Coin Collection Machines",
+   "summary": "Without the owner's effective consent, breaks or enters into a coin-operated or coin collection machine or receptacle with intent to obtain property or services.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "property"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-30.03"
+  },
+  {
+   "sec": "30.04",
+   "name": "Burglary of Vehicles",
+   "summary": "Without the owner's effective consent, breaks into or enters a vehicle or any part of a vehicle with intent to commit any felony or theft. \"Enter\" includes intruding any part of the body or a physical object connected with the body.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "vehicle",
+    "property",
+    "prior",
+    "controlled-substance",
+    "smuggling"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Base offense",
+     "cite": "(d)",
+     "kind": "base"
+    },
+    {
+     "lvl": "A",
+     "when": "One prior conviction under this section — minimum 6 months confinement",
+     "cite": "(d)(1)",
+     "kind": "prior",
+     "pun": "minimum 6 months"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Two or more prior convictions under this section",
+     "cite": "(d)(2)(A)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "SJF",
+     "when": "The vehicle is a rail car",
+     "cite": "(d)(2)(B)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Vehicle of a wholesale prescription drug distributor, with intent to steal a controlled substance",
+     "cite": "(d)(3)(A)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Committed in the course of smuggling of persons (harboring)",
+     "cite": "(d)(3)(B)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-30.04"
+  },
+  {
+   "sec": "30.05",
+   "name": "Criminal Trespass",
+   "summary": "Enters or remains on or in another's property (land, a building, a residential treatment center, or an aircraft or other vehicle) without effective consent, and had notice that entry was forbidden or received notice to depart but didn't. Notice includes oral or written communication, fencing, signs, purple paint marks, or crops under cultivation.",
+   "mental": [],
+   "mentalNote": "30.05 names no mental state; PC 6.02 applies.",
+   "tags": [
+    "habitation",
+    "property",
+    "deadly-weapon",
+    "firearm",
+    "school",
+    "prior",
+    "smuggling"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "On agricultural land within 100 feet of its boundary",
+     "cite": "(d)(2)(A)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "C",
+     "when": "On residential land within 100 feet of a protected freshwater area",
+     "cite": "(d)(2)(B)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "C",
+     "when": "Entered with a firearm or weapon, and the only reason entry was forbidden was the weapon — fine up to $200",
+     "cite": "(d-3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "B",
+     "when": "Base offense",
+     "cite": "(d)(1)",
+     "kind": "base"
+    },
+    {
+     "lvl": "A",
+     "when": "In a habitation or shelter center, on a Superfund site, or in a critical infrastructure facility",
+     "cite": "(d)(3)(A)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "A",
+     "when": "On college property, with a prior conviction for trespassing on college property",
+     "cite": "(d)(3)(B)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "A",
+     "when": "Carries a deadly weapon during the offense",
+     "cite": "(d)(3)(C)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "A",
+     "when": "On the property of or within a residential treatment center",
+     "cite": "(d)(3)(D)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "A",
+     "when": "Weapon-only notice, but the actor was personally told to leave by the owner (or someone with authority) and then failed to depart",
+     "cite": "(d-3)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Committed in the course of smuggling of persons (harboring)",
+     "cite": "(d)(4)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-30.05"
+  },
+  {
+   "sec": "30.06",
+   "name": "Trespass by License Holder with a Concealed Handgun",
+   "summary": "A handgun license holder carries a concealed handgun on another's property without effective consent after receiving notice (oral or written, including a 30.06 sign) that entry with a concealed handgun was forbidden.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "firearm",
+    "property"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Base offense — fine up to $200",
+     "cite": "(d)",
+     "kind": "value"
+    },
+    {
+     "lvl": "A",
+     "when": "After entering, was personally given oral notice to leave and failed to depart",
+     "cite": "(d)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-30.06"
+  },
+  {
+   "sec": "30.07",
+   "name": "Trespass by License Holder with an Openly Carried Handgun",
+   "summary": "A handgun license holder openly carries a handgun on another's property without effective consent after receiving notice (oral or written, including a 30.07 sign) that entry with an openly carried handgun was forbidden.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "firearm",
+    "property"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Base offense — fine up to $200",
+     "cite": "(d)",
+     "kind": "value"
+    },
+    {
+     "lvl": "A",
+     "when": "After entering, was personally given oral notice to leave and failed to depart",
+     "cite": "(d)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-30.07"
+  }
+ ]
+}

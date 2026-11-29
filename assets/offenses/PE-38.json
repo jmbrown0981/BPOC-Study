@@ -1,0 +1,942 @@
+{
+ "code": "PE",
+ "ch": "38",
+ "title": "Penal Code Chapter 38 — Obstructing Governmental Operation",
+ "rules": [
+  {
+   "sec": "38.01",
+   "title": "Definitions",
+   "text": "\"Custody\": under arrest by a peace officer, or under restraint by a public servant under a court order (or by a federal detention facility). \"Escape\": unauthorized departure from custody or failure to return after temporary leave. \"Fugitive from justice\": a person for whom a valid arrest warrant has been issued."
+  },
+  {
+   "sec": "38.08",
+   "title": "Unlawful custody",
+   "text": "It is no defense to escape (38.06) or permitting or facilitating escape (38.07) that the custody was unlawful."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "38.02",
+   "name": "Failure to Identify",
+   "summary": "Intentionally refuses to give name, residence address, or date of birth to a peace officer who has lawfully arrested the person and asked (a); intentionally gives a false or fictitious name, address, or date of birth to an officer who has lawfully arrested or detained the person, or who believes the person is a witness (b); or, as a driver lawfully detained who doesn't display a license, intentionally refuses to give name, license number, address, or date of birth (b-1).",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "peace-officer",
+    "government",
+    "deception",
+    "vehicle"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Refusing to identify after arrest (a), or a detained driver refusing (b-1)",
+     "cite": "(c)(1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "B",
+     "when": "Giving false information — 38.02(b)",
+     "cite": "(c)(2)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "B",
+     "when": "Refusing after arrest (a), and the person was a fugitive from justice",
+     "cite": "(d)(1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "B",
+     "when": "Detained driver refusing (b-1), and gave a false or fictitious name",
+     "cite": "(d-1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "A",
+     "when": "Giving false information (b), and the person was a fugitive from justice",
+     "cite": "(d)(2)",
+     "kind": "circumstance"
+    }
+   ],
+   "note": "Refusing to identify during a detention (not an arrest) is not an offense under (a); giving false information during a detention is.",
+   "id": "PE-38.02"
+  },
+  {
+   "sec": "38.03",
+   "name": "Resisting Arrest, Search, or Transportation",
+   "summary": "Intentionally prevents or obstructs a person known to be a peace officer (or someone acting at an officer's direction) from making an arrest, search, or transportation of the actor or another, by using force against the officer or another. It is no defense that the arrest or search was unlawful.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "Intentionally prevents or obstructs; must know the person is a peace officer (or acting at an officer's direction).",
+   "tags": [
+    "peace-officer",
+    "government",
+    "deadly-weapon"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "Uses a deadly weapon to resist the arrest or search",
+     "cite": "(d)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-38.03"
+  },
+  {
+   "sec": "38.04",
+   "name": "Evading Arrest or Detention",
+   "summary": "Intentionally flees from a person the actor knows is a peace officer or federal special investigator attempting lawfully to arrest or detain the actor.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "Intentionally flees; must know the person is a peace officer attempting lawfully to arrest or detain.",
+   "tags": [
+    "peace-officer",
+    "government",
+    "vehicle",
+    "prior",
+    "sbi",
+    "death",
+    "smuggling"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Base offense (on foot)",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "SJF",
+     "when": "A prior conviction for evading",
+     "cite": "(b)(1)(A)",
+     "kind": "prior",
+     "note": "One of two conflicting versions of 38.04(b) enacted by the Legislature; the site shows both."
+    },
+    {
+     "lvl": "SJF",
+     "when": "Uses a vehicle or watercraft, with no prior evading conviction",
+     "cite": "(b)(1)(B)",
+     "kind": "prior",
+     "note": "One of two conflicting versions of 38.04(b) enacted by the Legislature; the site shows both."
+    },
+    {
+     "lvl": "F3",
+     "when": "Uses a vehicle or watercraft, with a prior evading conviction",
+     "cite": "(b)(2)(A)",
+     "kind": "prior",
+     "note": "One of two conflicting versions of 38.04(b) enacted by the Legislature; the site shows both."
+    },
+    {
+     "lvl": "F3",
+     "when": "Another person suffers serious bodily injury from the officer's attempt to apprehend",
+     "cite": "(b)(2)(B)",
+     "kind": "circumstance",
+     "note": "One of two conflicting versions of 38.04(b) enacted by the Legislature; the site shows both."
+    },
+    {
+     "lvl": "F2",
+     "when": "Another person dies from the officer's attempt to apprehend",
+     "cite": "(b)(3)",
+     "kind": "circumstance",
+     "note": "One of two conflicting versions of 38.04(b) enacted by the Legislature; the site shows both."
+    },
+    {
+     "lvl": "SJF",
+     "when": "A prior conviction for evading",
+     "cite": "(b)#2(1)",
+     "kind": "prior",
+     "note": "The other version of 38.04(b)."
+    },
+    {
+     "lvl": "F3",
+     "when": "Uses a vehicle while in flight",
+     "cite": "(b)#2(2)(A)",
+     "kind": "circumstance",
+     "note": "The other version of 38.04(b)."
+    },
+    {
+     "lvl": "F3",
+     "when": "Another person suffers serious bodily injury from the officer's attempt to apprehend",
+     "cite": "(b)#2(2)(B)",
+     "kind": "circumstance",
+     "note": "The other version of 38.04(b)."
+    },
+    {
+     "lvl": "F3",
+     "when": "Uses a tire deflation device against the officer",
+     "cite": "(b)#2(2)(C)",
+     "kind": "circumstance",
+     "note": "The other version of 38.04(b)."
+    },
+    {
+     "lvl": "F2",
+     "when": "Another person dies from the officer's attempt to apprehend",
+     "cite": "(b)#2(3)(A)",
+     "kind": "circumstance",
+     "note": "The other version of 38.04(b)."
+    },
+    {
+     "lvl": "F2",
+     "when": "Another person suffers serious bodily injury from the actor's tire deflation device",
+     "cite": "(b)#2(3)(B)",
+     "kind": "circumstance",
+     "note": "The other version of 38.04(b)."
+    },
+    {
+     "lvl": "F3",
+     "when": "Committed in the course of smuggling of persons (harboring)",
+     "cite": "(b-1)",
+     "kind": "circumstance"
+    }
+   ],
+   "note": "The Legislature passed two conflicting versions of 38.04(b). One makes using a vehicle a third-degree felony every time and adds tire-deflation-device grades; the other makes a first vehicle evading a state jail felony. Both are shown; check current law before relying on either.",
+   "id": "PE-38.04"
+  },
+  {
+   "sec": "38.05",
+   "name": "Hindering Apprehension or Prosecution",
+   "summary": "With intent to hinder the arrest, prosecution, conviction, or punishment of another (or a juvenile's detention or adjudication), harbors or conceals the other, provides a means of avoiding arrest or escaping, or warns the other of impending discovery or apprehension.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "government"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "The person helped is under arrest for, charged with, or convicted of a felony (including failure to register as a sex offender), or is a juvenile in custody for felony-grade conduct",
+     "cite": "(d)",
+     "kind": "circumstance"
+    }
+   ],
+   "note": "Defense to warning someone (a)(3): the warning was given to bring the person into compliance with the law (38.05(b)).",
+   "id": "PE-38.05"
+  },
+  {
+   "sec": "38.06",
+   "name": "Escape",
+   "summary": "Escapes from custody while under arrest for, lawfully detained for, charged with, or convicted of an offense; in custody under a court order; or detained in a secure juvenile detention facility or by a juvenile probation officer.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "custody",
+    "government",
+    "bodily-injury",
+    "sbi",
+    "deadly-weapon"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "Under arrest for, charged with, or convicted of a felony",
+     "cite": "(c)(1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Confined or detained in a secure correctional facility or law enforcement facility",
+     "cite": "(c)(2)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Committed to a secure TJJD juvenile correctional facility (other than a halfway house)",
+     "cite": "(c)(3)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F2",
+     "when": "Causes bodily injury to effect the escape",
+     "cite": "(d)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F1",
+     "when": "Causes serious bodily injury to effect the escape",
+     "cite": "(e)(1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F1",
+     "when": "Uses or threatens to use a deadly weapon to effect the escape",
+     "cite": "(e)(2)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-38.06"
+  },
+  {
+   "sec": "38.07",
+   "name": "Permitting or Facilitating Escape",
+   "summary": "A correctional facility official or employee knowingly permits or facilitates an escape; or anyone knowingly causes or facilitates the escape of a juvenile in custody or a person involuntarily committed for mental illness or chemical dependency.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "custody",
+    "government",
+    "deadly-weapon"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "The escapee was under arrest for, charged with, or convicted of a felony",
+     "cite": "(d)(1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "The escapee was confined in a non-secure correctional facility after a felony conviction",
+     "cite": "(d)(2)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F2",
+     "when": "The actor or escapee used or threatened a deadly weapon",
+     "cite": "(e)(1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F2",
+     "when": "The escapee was confined in a secure correctional facility after a felony conviction",
+     "cite": "(e)(2)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-38.07"
+  },
+  {
+   "sec": "38.09",
+   "name": "Implements for Escape",
+   "summary": "With intent to facilitate escape, introduces into a correctional facility, or provides a person in custody with, a deadly weapon or anything useful for escape.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "custody",
+    "deadly-weapon"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F2",
+     "when": "The item was a deadly weapon",
+     "cite": "(b)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-38.09"
+  },
+  {
+   "sec": "38.10",
+   "name": "Bail Jumping and Failure to Appear",
+   "summary": "Having been lawfully released from custody on condition of a later appearance, intentionally or knowingly fails to appear as required.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "government"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "The underlying offense is punishable by fine only",
+     "cite": "(e)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "A",
+     "when": "Base offense (underlying offense is a jailable misdemeanor)",
+     "cite": "(d)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "The underlying offense is a felony",
+     "cite": "(f)",
+     "kind": "circumstance"
+    }
+   ],
+   "note": "Affirmative defense: reasonable excuse for the failure to appear (38.10(c)).",
+   "id": "PE-38.10"
+  },
+  {
+   "sec": "38.11",
+   "name": "Prohibited Substances and Items in Correctional or Civil Commitment Facility",
+   "summary": "Provides (or possesses with intent to provide) alcohol, a controlled substance, a dangerous drug, a deadly weapon, a cell phone, money, or tobacco to a person in a correctional facility; takes alcohol or drugs into a facility or onto its property; possesses them or a deadly weapon in a facility; or, while confined, possesses a cell phone.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "custody",
+    "controlled-substance",
+    "deadly-weapon",
+    "electronic",
+    "alcohol",
+    "death"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Base offense",
+     "cite": "(g)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F2",
+     "when": "Providing or bringing in alcohol or drugs, by a correctional facility employee",
+     "cite": "(g-1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F1",
+     "when": "Providing or bringing in drugs, by a facility employee, and an inmate dies from the drug",
+     "cite": "(g-2)",
+     "kind": "circumstance",
+     "pun": "life or 15–99 years; fine up to $250,000"
+    }
+   ],
+   "id": "PE-38.11"
+  },
+  {
+   "sec": "38.111",
+   "name": "Improper Contact with Victim",
+   "summary": "While confined after being charged with or convicted of stalking or a listed sexual or assaultive offense, contacts the victim or a member of the victim's family by letter, phone, or other means (directly or through someone else) without the victim's written consent.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "custody",
+    "family-violence",
+    "sexual"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Base offense",
+     "cite": "(d)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "Confined after conviction of a felony described in (a)",
+     "cite": "(d)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-38.111"
+  },
+  {
+   "sec": "38.112",
+   "name": "Tampering with Electronic Monitoring Device",
+   "summary": "A person required to wear an electronic location monitor (as a condition of community supervision, parole, or release) knowingly removes or disables it or permits another to do so.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "custody",
+    "electronic"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "The person is in the parole super-intensive supervision program",
+     "cite": "(b)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-38.112"
+  },
+  {
+   "sec": "38.113",
+   "name": "Unauthorized Absence from Community Corrections Facility",
+   "summary": "Required to report to a community corrections facility, county correctional center, or assignment site, fails to report or leaves without approval.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "custody"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-38.113"
+  },
+  {
+   "sec": "38.114",
+   "name": "Contraband in Correctional Facility",
+   "summary": "Provides contraband (an item not otherwise prohibited, but forbidden by facility rules) to an inmate, introduces it into a correctional facility, or possesses it while confined.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "custody"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "B",
+     "when": "Committed by a facility employee or volunteer",
+     "cite": "(c)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-38.114"
+  },
+  {
+   "sec": "38.115",
+   "name": "Operation of Unmanned Aircraft over Correctional Facility or Detention Facility",
+   "summary": "Intentionally or knowingly flies a drone over a correctional or detention facility below 400 feet, lets it contact the facility, or lets it come close enough to interfere with or disrupt operations.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "custody",
+    "vehicle",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Base offense",
+     "cite": "(d)",
+     "kind": "base"
+    },
+    {
+     "lvl": "A",
+     "when": "A prior conviction under this section",
+     "cite": "(d)(1)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Used the drone to deliver or introduce contraband",
+     "cite": "(d)(2)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-38.115"
+  },
+  {
+   "sec": "38.12",
+   "name": "Barratry and Solicitation of Professional Employment",
+   "summary": "With intent to obtain an economic benefit, knowingly brings an unauthorized suit or claim, solicits legal or professional employment, or pays or offers anything of value to obtain clients or to have clients solicited (\"ambulance chasing\").",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "deception",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "A licensed professional (attorney, doctor, chiropractor, investigator, etc.) making prohibited solicitations — e.g. to accident victims, or using coercion or false statements — 38.12(d)",
+     "cite": "(g)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Under (d), with a prior conviction under (d)",
+     "cite": "(h)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "F3",
+     "when": "Barratry or solicitation under (a) or (b)",
+     "cite": "(f)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-38.12"
+  },
+  {
+   "sec": "38.122",
+   "name": "Falsely Holding Oneself Out as a Lawyer",
+   "summary": "With intent to obtain an economic benefit, holds oneself out as a lawyer without a current license in good standing.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "deception"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-38.122"
+  },
+  {
+   "sec": "38.123",
+   "name": "Unauthorized Practice of Law",
+   "summary": "With intent to obtain an economic benefit, and without being a licensed lawyer, contracts to represent someone in personal injury or property damage claims, advises them about those claims or settlements, or makes contingency-fee contracts for them.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "deception",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "A prior conviction under (a)",
+     "cite": "(d)",
+     "kind": "prior"
+    }
+   ],
+   "id": "PE-38.123"
+  },
+  {
+   "sec": "38.13",
+   "name": "Hindering Proceedings by Disorderly Conduct",
+   "summary": "Intentionally hinders an official proceeding by noise or violent or tumultuous behavior; or recklessly does so and continues after an explicit official request to stop.",
+   "mental": [
+    "intentionally",
+    "recklessly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "government"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-38.13"
+  },
+  {
+   "sec": "38.14",
+   "name": "Taking or Attempting to Take Weapon from Peace Officer",
+   "summary": "Intentionally or knowingly and with force takes or attempts to take a firearm, nightstick, stun gun, or personal protection chemical dispensing device from a peace officer, federal special investigator, corrections employee, parole or community supervision officer, or commissioned security officer who is lawfully discharging an official duty.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "peace-officer",
+    "firearm",
+    "weapon",
+    "custody",
+    "protected-worker"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Attempted to take the weapon",
+     "cite": "(e)(2)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Took the weapon",
+     "cite": "(e)(1)",
+     "kind": "circumstance"
+    }
+   ],
+   "note": "Defense: the officer was using force against the defendant or another beyond what the law permits (38.14(d)). Knowledge of the officer's status is presumed if in uniform or identified (38.14(c)).",
+   "id": "PE-38.14"
+  },
+  {
+   "sec": "38.15",
+   "name": "Interference with Public Duties",
+   "summary": "With criminal negligence interrupts, disrupts, impedes, or otherwise interferes with a peace officer performing a duty, an EMS worker, a firefighter fighting or investigating a fire, a law enforcement animal, an emergency CB radio transmission, or an animal control officer. Speech alone is a defense (38.15(d)).",
+   "mental": [
+    "criminal negligence"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "peace-officer",
+    "government",
+    "protected-worker",
+    "animal"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-38.15"
+  },
+  {
+   "sec": "38.151",
+   "name": "Interference with Police Service Animals",
+   "summary": "Recklessly taunts, torments, strikes, or throws something at a police service animal; interferes with the animal or its handler; releases it; or injures or kills it (or engages in conduct likely to, such as setting poison or a trap).",
+   "mental": [
+    "recklessly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "peace-officer",
+    "animal"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Taunting, tormenting, or striking the animal",
+     "cite": "(c)(1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "B",
+     "when": "Throwing an object or substance at the animal",
+     "cite": "(c)(2)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "A",
+     "when": "Interfering with or obstructing the animal or handler, releasing it, or (b)(5) conduct",
+     "cite": "(c)(3)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Injuring the animal or conduct likely to injure it",
+     "cite": "(c)(4)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F2",
+     "when": "Killing the animal, conduct likely to kill it, or permanently disabling it as a police service animal",
+     "cite": "(c)(5)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-38.151"
+  },
+  {
+   "sec": "38.152",
+   "name": "Interference with Radio Frequency Licensed to Government Entity",
+   "summary": "Without consent, intentionally interrupts, disrupts, impedes, jams, or interferes with a radio frequency licensed to a law enforcement agency, fire department, or EMS provider.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "government",
+    "electronic",
+    "peace-officer"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "SJF",
+     "when": "With intent to facilitate another offense or to interfere with an emergency response",
+     "cite": "(b)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-38.152"
+  },
+  {
+   "sec": "38.16",
+   "name": "Preventing Execution of Civil Process",
+   "summary": "Intentionally or knowingly prevents, by words or physical action, the execution of any process in a civil case.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "government"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-38.16"
+  },
+  {
+   "sec": "38.17",
+   "name": "Failure to Stop or Report Sexual or Assaultive Offense Against Child",
+   "summary": "Observes a sexual or assaultive offense (or attempt) against a child, fails to assist the child or immediately report it to law enforcement, and could have done either without danger of serious bodily injury or death.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "child",
+    "sexual",
+    "bodily-injury"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-38.17"
+  },
+  {
+   "sec": "38.171",
+   "name": "Failure to Report Felony",
+   "summary": "Observes a felony where a reasonable person would believe serious bodily injury or death resulted, and fails to immediately report it to law enforcement when a reasonable person would believe it hadn't been reported and the actor could report it without danger of serious bodily injury or death.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "sbi",
+    "death",
+    "government"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-38.171"
+  },
+  {
+   "sec": "38.172",
+   "name": "Failure to Report Assault, Neglect, or Omission of Care in Certain Group Homes",
+   "summary": "Having actual knowledge that a group home resident suffered bodily injury from assault, neglect, or an omission in care, fails to report it to law enforcement or DFPS.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "disabled",
+    "elderly",
+    "bodily-injury"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(d)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-38.172"
+  },
+  {
+   "sec": "38.18",
+   "name": "Use of Collision Report Information for Pecuniary Gain",
+   "summary": "Obtains crash report or other information from DPS or a government entity, and it is then used to directly solicit business for pecuniary gain; or employs someone to obtain it for that purpose.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "vehicle",
+    "government"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Any violation",
+     "cite": "(d)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-38.18"
+  },
+  {
+   "sec": "38.19",
+   "name": "Failure to Provide Notice and Report of Death of Resident of Institution",
+   "summary": "A superintendent or general manager of an institution fails to give notice of a resident's death, submit the required death report, or include known material facts in it.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "death",
+    "government"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-38.19"
+  }
+ ]
+}

@@ -1,0 +1,880 @@
+{
+ "code": "PE",
+ "ch": "22",
+ "title": "Penal Code Chapter 22 — Assaultive Offenses",
+ "rules": [
+  {
+   "sec": "22.06",
+   "title": "Consent as a defense",
+   "text": "The victim's effective consent (or the actor's reasonable belief in it) is a defense to assault, aggravated assault, and deadly conduct if the conduct didn't threaten or inflict serious bodily injury, or the victim knew it was a risk of their occupation, recognized medical treatment, or a recognized scientific experiment. Not available for criminal street gang initiation or membership."
+  },
+  {
+   "sec": "22.12",
+   "title": "Unborn children",
+   "text": "Chapter 22 does not apply to conduct against an unborn child by the mother, lawful medical procedures with consent (including assisted reproduction), or lawfully dispensed or prescribed drugs."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "22.01",
+   "name": "Assault",
+   "summary": "Intentionally, knowingly, or recklessly causes bodily injury to another (including a spouse); intentionally or knowingly threatens another with imminent bodily injury; or intentionally or knowingly causes physical contact the actor knows or should reasonably believe the other will regard as offensive or provocative.",
+   "mental": [
+    "intentionally",
+    "knowingly",
+    "recklessly"
+   ],
+   "mentalNote": "Bodily injury may be reckless; threats and offensive contact must be intentional or knowing.",
+   "tags": [
+    "bodily-injury",
+    "fear-threat",
+    "family-violence",
+    "choking",
+    "public-servant-victim",
+    "peace-officer",
+    "protected-worker",
+    "pregnant",
+    "elderly",
+    "disabled",
+    "custody",
+    "prior",
+    "smuggling"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Threat of imminent bodily injury, or offensive or provocative physical contact",
+     "cite": "(c)",
+     "kind": "base",
+     "m": [
+      "intentionally",
+      "knowingly"
+     ]
+    },
+    {
+     "lvl": "B",
+     "when": "Threat or offensive contact against a sports participant (athlete, referee, coach) by a non-participant",
+     "cite": "(c)(2)",
+     "kind": "circumstance",
+     "m": [
+      "intentionally",
+      "knowingly"
+     ]
+    },
+    {
+     "lvl": "A",
+     "when": "Bodily injury",
+     "cite": "(b)",
+     "kind": "base",
+     "m": [
+      "intentionally",
+      "knowingly",
+      "recklessly"
+     ]
+    },
+    {
+     "lvl": "A",
+     "when": "Offensive contact against an elderly or disabled individual",
+     "cite": "(c)(1)",
+     "kind": "circumstance",
+     "m": [
+      "intentionally",
+      "knowingly"
+     ]
+    },
+    {
+     "lvl": "A",
+     "when": "Threat or offensive contact against a pregnant individual to force an abortion",
+     "cite": "(c)(3)",
+     "kind": "circumstance",
+     "m": [
+      "intentionally",
+      "knowingly"
+     ]
+    },
+    {
+     "lvl": "F3",
+     "when": "Bodily injury to a public servant the actor knew was on duty, or in retaliation for official acts",
+     "cite": "(b)(1)",
+     "kind": "circumstance",
+     "m": [
+      "intentionally",
+      "knowingly",
+      "recklessly"
+     ]
+    },
+    {
+     "lvl": "F3",
+     "when": "Bodily injury to a family, household, or dating-relationship member, with a prior family-violence conviction",
+     "cite": "(b)(2)(A)",
+     "kind": "prior",
+     "m": [
+      "intentionally",
+      "knowingly",
+      "recklessly"
+     ]
+    },
+    {
+     "lvl": "F3",
+     "when": "Bodily injury to a family, household, or dating-relationship member by impeding breathing or circulation (choking or blocking nose/mouth)",
+     "cite": "(b)(2)(B)",
+     "kind": "circumstance",
+     "m": [
+      "intentionally",
+      "knowingly",
+      "recklessly"
+     ]
+    },
+    {
+     "lvl": "F3",
+     "when": "Bodily injury to a government contractor or contractor employee working in a correctional or juvenile facility",
+     "cite": "(b)(3)",
+     "kind": "circumstance",
+     "m": [
+      "intentionally",
+      "knowingly",
+      "recklessly"
+     ]
+    },
+    {
+     "lvl": "F3",
+     "when": "Bodily injury to a security officer performing duties",
+     "cite": "(b)(4)",
+     "kind": "circumstance",
+     "m": [
+      "intentionally",
+      "knowingly",
+      "recklessly"
+     ]
+    },
+    {
+     "lvl": "F3",
+     "when": "Bodily injury to emergency services personnel providing emergency services",
+     "cite": "(b)(5)",
+     "kind": "circumstance",
+     "m": [
+      "intentionally",
+      "knowingly",
+      "recklessly"
+     ]
+    },
+    {
+     "lvl": "F3",
+     "when": "Bodily injury to a process server performing duties",
+     "cite": "(b)(6)",
+     "kind": "circumstance",
+     "m": [
+      "intentionally",
+      "knowingly",
+      "recklessly"
+     ]
+    },
+    {
+     "lvl": "F3",
+     "when": "Bodily injury to a pregnant individual to force an abortion",
+     "cite": "(b)(7)",
+     "kind": "circumstance",
+     "m": [
+      "intentionally",
+      "knowingly",
+      "recklessly"
+     ]
+    },
+    {
+     "lvl": "F3",
+     "when": "Bodily injury to a person the actor knows is pregnant",
+     "cite": "(b)(8)",
+     "kind": "circumstance",
+     "m": [
+      "intentionally",
+      "knowingly",
+      "recklessly"
+     ]
+    },
+    {
+     "lvl": "F3",
+     "when": "Bodily injury to hospital personnel on hospital property",
+     "cite": "(b)(9)",
+     "kind": "circumstance",
+     "m": [
+      "intentionally",
+      "knowingly",
+      "recklessly"
+     ]
+    },
+    {
+     "lvl": "F3",
+     "when": "Bodily injury to a utility employee or agent performing duties",
+     "cite": "(b)(10)",
+     "kind": "circumstance",
+     "m": [
+      "intentionally",
+      "knowingly",
+      "recklessly"
+     ]
+    },
+    {
+     "lvl": "F3",
+     "when": "Any assault by a person committed to a civil commitment facility against Texas Civil Commitment Office staff or contractors",
+     "cite": "(b-1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Bodily injury in the course of smuggling under 20.05(a)(2) (harboring or shielding)",
+     "cite": "(b-4)",
+     "kind": "circumstance",
+     "m": [
+      "intentionally",
+      "knowingly",
+      "recklessly"
+     ]
+    },
+    {
+     "lvl": "F2",
+     "when": "Bodily injury to a peace officer or judge the actor knew was on duty, or in retaliation",
+     "cite": "(b-2)",
+     "kind": "circumstance",
+     "m": [
+      "intentionally",
+      "knowingly",
+      "recklessly"
+     ]
+    },
+    {
+     "lvl": "F2",
+     "when": "Family-violence bodily injury by choking, with a prior family-violence conviction",
+     "cite": "(b-3)",
+     "kind": "prior",
+     "m": [
+      "intentionally",
+      "knowingly",
+      "recklessly"
+     ]
+    }
+   ],
+   "note": "A uniform or badge creates a presumption the actor knew the person was a public servant, security officer, utility worker, or emergency services personnel (22.01(d)).",
+   "id": "PE-22.01"
+  },
+  {
+   "sec": "22.011",
+   "name": "Sexual Assault",
+   "summary": "Intentionally or knowingly causes penetration of another's anus or sexual organ, penetration of their mouth by the actor's sexual organ, or their sexual organ to contact or penetrate another's mouth, anus, or sexual organ — without consent; or does any of those acts with a child under 17, regardless of consent or knowing the age. \"Without consent\" includes force, threats, unconsciousness, intoxication, and exploitation by a public servant, therapist, clergy, coach, caregiver, or facility employee (22.011(b)).",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "sexual",
+    "child",
+    "public-servant"
+   ],
+   "grades": [
+    {
+     "lvl": "F2",
+     "when": "Base offense",
+     "cite": "(f)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F1",
+     "when": "The victim was someone the actor could not lawfully marry (bigamy, 25.01) or have sexual intercourse with (prohibited family relationship, 25.02)",
+     "cite": "(f)(1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "A health care provider used donor reproductive material during assisted reproduction without express consent",
+     "cite": "(f)(2)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-22.011"
+  },
+  {
+   "sec": "22.012",
+   "name": "Indecent Assault",
+   "summary": "Without consent and with intent to arouse or gratify sexual desire, touches another's anus, breast, or genitals; touches another with those parts; exposes or tries to expose another's genitals, pubic area, anus, buttocks, or female areola; or causes another to contact blood, seminal fluid, vaginal fluid, saliva, urine, or feces.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "Intent to arouse or gratify sexual desire.",
+   "tags": [
+    "sexual",
+    "elderly",
+    "disabled",
+    "prior",
+    "custody"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "SJF",
+     "when": "A prior conviction under this section",
+     "cite": "(b)(1)(A)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "SJF",
+     "when": "A health care or mental health services provider, during treatment, beyond the scope of accepted practice",
+     "cite": "(b)(1)(B)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "A prior conviction under this section as a health care or mental health provider",
+     "cite": "(b)(2)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "F2",
+     "when": "The victim is an elderly or disabled individual",
+     "cite": "(b)(3)",
+     "kind": "circumstance",
+     "note": "In one 2025 version of (b) only."
+    },
+    {
+     "lvl": "F3",
+     "when": "By a person committed to a civil commitment facility against Texas Civil Commitment Office staff or contractors",
+     "cite": "(b)#2(3)",
+     "kind": "circumstance",
+     "note": "In the other 2025 version of (b) only."
+    }
+   ],
+   "note": "The Legislature passed two conflicting versions of subsection (b) in 2025; their third grade differs. Both are shown.",
+   "id": "PE-22.012"
+  },
+  {
+   "sec": "22.02",
+   "name": "Aggravated Assault",
+   "summary": "Commits assault (22.01) and causes serious bodily injury to another, or uses or exhibits a deadly weapon during the assault.",
+   "mental": [
+    "intentionally",
+    "knowingly",
+    "recklessly"
+   ],
+   "mentalNote": "Same as the underlying assault (22.01): intentionally, knowingly, or recklessly causing the injury.",
+   "tags": [
+    "sbi",
+    "deadly-weapon",
+    "firearm",
+    "family-violence",
+    "public-servant-victim",
+    "peace-officer",
+    "public-servant",
+    "protected-worker",
+    "witness",
+    "vehicle",
+    "custody"
+   ],
+   "grades": [
+    {
+     "lvl": "F2",
+     "when": "Causes serious bodily injury, or uses or exhibits a deadly weapon",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F1",
+     "when": "Uses a deadly weapon and causes serious bodily injury to a family, household, or dating-relationship member",
+     "cite": "(b)(1)(A)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F1",
+     "when": "Uses a deadly weapon and causes a traumatic brain or spine injury resulting in a persistent vegetative state or irreversible paralysis",
+     "cite": "(b)(1)(B)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F1",
+     "when": "Committed by a public servant acting under color of office or employment",
+     "cite": "(b)(2)(A)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F1",
+     "when": "Against a public servant the actor knew was on duty, or in retaliation for official acts",
+     "cite": "(b)(2)(B)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F1",
+     "when": "In retaliation against a witness, prospective witness, informant, or person who reported a crime",
+     "cite": "(b)(2)(C)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F1",
+     "when": "Against a process server performing duties",
+     "cite": "(b)(2)(D)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F1",
+     "when": "Against a security officer performing duties",
+     "cite": "(b)(2)(E)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F1",
+     "when": "By a person committed to a civil commitment facility against Texas Civil Commitment Office staff or contractors",
+     "cite": "(b)(2)(F)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F1",
+     "when": "From inside or en route to or from a motor vehicle, knowingly fires at a habitation, building, or vehicle (reckless as to occupancy), causing injury, damage, or fear of serious bodily injury",
+     "cite": "(b)(3)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F1",
+     "when": "Committed as part of a mass shooting",
+     "cite": "(b)(4)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-22.02"
+  },
+  {
+   "sec": "22.021",
+   "name": "Aggravated Sexual Assault",
+   "summary": "Commits a sexual assault (the same acts as 22.011, without consent or with a child) and an aggravating factor applies: serious bodily injury or attempted murder; placing the victim in fear of, or threatening, death, serious bodily injury, kidnapping, or sex trafficking; a deadly weapon; acting in concert with another; drugging the victim; a victim under 14; or an elderly or disabled victim.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "sexual",
+    "child",
+    "elderly",
+    "disabled",
+    "deadly-weapon",
+    "sbi",
+    "fear-threat",
+    "group",
+    "drugs-to-victim"
+   ],
+   "grades": [
+    {
+     "lvl": "F1",
+     "when": "Causes serious bodily injury or attempts to cause death in the same episode",
+     "cite": "(a)(2)(A)(i)",
+     "kind": "circumstance",
+     "lc": "(e)"
+    },
+    {
+     "lvl": "F1",
+     "when": "By acts or words, places the victim in fear that any person will be killed, seriously injured, kidnapped, or sex trafficked",
+     "cite": "(a)(2)(A)(ii)",
+     "kind": "circumstance",
+     "lc": "(e)"
+    },
+    {
+     "lvl": "F1",
+     "when": "By acts or words in the victim's presence, threatens to cause any person to be killed, seriously injured, kidnapped, or sex trafficked",
+     "cite": "(a)(2)(A)(iii)",
+     "kind": "circumstance",
+     "lc": "(e)"
+    },
+    {
+     "lvl": "F1",
+     "when": "Uses or exhibits a deadly weapon in the same episode",
+     "cite": "(a)(2)(A)(iv)",
+     "kind": "circumstance",
+     "lc": "(e)"
+    },
+    {
+     "lvl": "F1",
+     "when": "Acts in concert with another who sexually assaults the same victim in the same episode",
+     "cite": "(a)(2)(A)(v)",
+     "kind": "circumstance",
+     "lc": "(e)"
+    },
+    {
+     "lvl": "F1",
+     "when": "Gives the victim a substance that impairs their ability to appraise or resist, to facilitate the offense",
+     "cite": "(a)(2)(A)(vi)",
+     "kind": "circumstance",
+     "lc": "(e)"
+    },
+    {
+     "lvl": "F1",
+     "when": "The victim is younger than 14",
+     "cite": "(a)(2)(B)",
+     "kind": "circumstance",
+     "lc": "(e)"
+    },
+    {
+     "lvl": "F1",
+     "when": "The victim is an elderly or disabled individual",
+     "cite": "(a)(2)(C)",
+     "kind": "circumstance",
+     "lc": "(e)"
+    },
+    {
+     "lvl": "F1",
+     "when": "Victim under 10, or under 14 with an (a)(2)(A) aggravating factor",
+     "cite": "(f)",
+     "kind": "circumstance",
+     "match": "25 years",
+     "pun": "minimum 25 years"
+    }
+   ],
+   "id": "PE-22.021"
+  },
+  {
+   "sec": "22.04",
+   "name": "Injury to a Child, Elderly Individual, or Disabled Individual",
+   "summary": "By act (intentionally, knowingly, recklessly, or with criminal negligence) or by omission (intentionally, knowingly, or recklessly, when the actor has a legal duty or has assumed care), causes a child (14 or younger), elderly individual (65+), or disabled individual serious bodily injury, serious mental deficiency or injury, or bodily injury. Covers facility owners, operators, and employees too.",
+   "mental": [
+    "intentionally",
+    "knowingly",
+    "recklessly",
+    "criminal negligence"
+   ],
+   "mentalNote": "The grade depends on the mental state: choose one under \"Mental state\" to see only those grades.",
+   "tags": [
+    "child",
+    "elderly",
+    "disabled",
+    "sbi",
+    "bodily-injury"
+   ],
+   "grades": [
+    {
+     "lvl": "F1",
+     "when": "Serious bodily injury or serious mental deficiency or injury — intentionally or knowingly",
+     "cite": "(e)",
+     "kind": "base",
+     "m": [
+      "intentionally",
+      "knowingly"
+     ]
+    },
+    {
+     "lvl": "F2",
+     "when": "Serious bodily injury or serious mental deficiency or injury — recklessly",
+     "cite": "(e)",
+     "kind": "base",
+     "m": [
+      "recklessly"
+     ]
+    },
+    {
+     "lvl": "F3",
+     "when": "Bodily injury — intentionally or knowingly",
+     "cite": "(f)",
+     "kind": "base",
+     "m": [
+      "intentionally",
+      "knowingly"
+     ]
+    },
+    {
+     "lvl": "F2",
+     "when": "Bodily injury, intentionally or knowingly, to a disabled resident of a state center or licensed ICF by a direct-care employee",
+     "cite": "(f)",
+     "kind": "circumstance",
+     "m": [
+      "intentionally",
+      "knowingly"
+     ]
+    },
+    {
+     "lvl": "SJF",
+     "when": "Bodily injury — recklessly",
+     "cite": "(f)",
+     "kind": "base",
+     "m": [
+      "recklessly"
+     ]
+    },
+    {
+     "lvl": "SJF",
+     "when": "Any injury caused with criminal negligence",
+     "cite": "(g)",
+     "kind": "base",
+     "m": [
+      "criminal negligence"
+     ]
+    }
+   ],
+   "id": "PE-22.04"
+  },
+  {
+   "sec": "22.041",
+   "name": "Abandoning or Endangering a Child, Elderly Individual, or Disabled Individual",
+   "summary": "Having custody, care, or control, intentionally abandons a child, elderly, or disabled individual where it exposes them to an unreasonable risk of harm; or, by act or omission, places them in imminent danger of death, bodily injury, or physical or mental impairment. Endangerment is presumed for methamphetamine or fentanyl manufacture, possession, or use around them (22.041(c-1)).",
+   "mental": [
+    "intentionally",
+    "knowingly",
+    "recklessly",
+    "criminal negligence"
+   ],
+   "mentalNote": "Abandoning must be intentional; endangering may be intentional, knowing, reckless, or criminally negligent.",
+   "tags": [
+    "child",
+    "elderly",
+    "disabled",
+    "controlled-substance"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Abandoning, with intent to return",
+     "cite": "(d)(1)",
+     "kind": "base",
+     "m": [
+      "intentionally"
+     ]
+    },
+    {
+     "lvl": "F3",
+     "when": "Abandoning, without intent to return",
+     "cite": "(d)(2)",
+     "kind": "base",
+     "m": [
+      "intentionally"
+     ]
+    },
+    {
+     "lvl": "F2",
+     "when": "Abandoning under circumstances a reasonable person would believe place them in imminent danger",
+     "cite": "(e)",
+     "kind": "circumstance",
+     "m": [
+      "intentionally"
+     ]
+    },
+    {
+     "lvl": "SJF",
+     "when": "Endangering",
+     "cite": "(f)",
+     "kind": "base",
+     "m": [
+      "intentionally",
+      "knowingly",
+      "recklessly",
+      "criminal negligence"
+     ]
+    }
+   ],
+   "id": "PE-22.041"
+  },
+  {
+   "sec": "22.05",
+   "name": "Deadly Conduct",
+   "summary": "Recklessly engages in conduct that places another in imminent danger of serious bodily injury; or knowingly discharges a firearm at or toward one or more individuals, or at a habitation, building, or vehicle while reckless about whether it is occupied.",
+   "mental": [
+    "knowingly",
+    "recklessly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "firearm",
+    "vehicle",
+    "fear-threat"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Reckless conduct creating imminent danger of serious bodily injury",
+     "cite": "(e)",
+     "kind": "base",
+     "m": [
+      "recklessly"
+     ]
+    },
+    {
+     "lvl": "F3",
+     "when": "Knowingly discharging a firearm at individuals, or at a habitation, building, or vehicle",
+     "cite": "(e)",
+     "kind": "base",
+     "m": [
+      "knowingly"
+     ]
+    }
+   ],
+   "note": "Recklessness and danger are presumed if the actor knowingly pointed a firearm at or toward another, loaded or not (except a peace officer on duty) (22.05(c)).",
+   "id": "PE-22.05"
+  },
+  {
+   "sec": "22.07",
+   "name": "Terroristic Threat",
+   "summary": "Threatens to commit any offense involving violence to a person or property with intent to cause an emergency response, place someone in fear of imminent serious bodily injury, prevent or interrupt use of a building or public place, interrupt public utilities or services, place the public in fear, or influence government.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "Intent to cause the listed result.",
+   "tags": [
+    "fear-threat",
+    "family-violence",
+    "public-servant-victim",
+    "peace-officer"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Intent to cause a reaction by an emergency agency",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "B",
+     "when": "Intent to place a person in fear of imminent serious bodily injury",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "A",
+     "when": "Fear of serious bodily injury, against a family or household member (family violence) or a public servant",
+     "cite": "(c)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Fear of serious bodily injury, against a person the actor knows is a peace officer or judge",
+     "cite": "(c-1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "A",
+     "when": "Intent to prevent or interrupt use of a building, room, public place, workplace, or conveyance",
+     "cite": "(d)",
+     "kind": "base"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Interrupting use of a building or place and causing a pecuniary loss of $1,500 or more",
+     "cite": "(d)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Intent to interrupt public communications, transportation, utilities, or services; place the public in fear; or influence government",
+     "cite": "(e)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-22.07"
+  },
+  {
+   "sec": "22.08",
+   "name": "Aiding Suicide",
+   "summary": "With intent to promote or assist another's suicide, aids or attempts to aid the other to commit or attempt suicide.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "death",
+    "sbi"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "SJF",
+     "when": "The conduct causes suicide, or an attempted suicide resulting in serious bodily injury",
+     "cite": "(b)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-22.08"
+  },
+  {
+   "sec": "22.09",
+   "name": "Tampering with Consumer Product",
+   "summary": "Knowingly or intentionally alters or adds a foreign substance to a consumer product (including food and drugs) to make serious bodily injury probable, knowing it will be sold or given; or threatens to do so to cause fear, affect sales, or cause injury.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "sbi",
+    "fear-threat"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Threatening to tamper",
+     "cite": "(d)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F2",
+     "when": "Tampering",
+     "cite": "(d)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F1",
+     "when": "Tampering, and a person suffers serious bodily injury",
+     "cite": "(d)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-22.09"
+  },
+  {
+   "sec": "22.10",
+   "name": "Leaving a Child in a Vehicle",
+   "summary": "Intentionally or knowingly leaves a child younger than 7 in a motor vehicle for longer than five minutes, not attended by someone 14 or older in the vehicle.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "child",
+    "vehicle"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-22.10"
+  },
+  {
+   "sec": "22.11",
+   "name": "Harassment by Persons in Certain Facilities; Harassment of Public Servant",
+   "summary": "With intent to assault, harass, annoy, alarm, abuse, torment, or embarrass: while confined in a correctional or detention facility, causes another to contact blood, seminal fluid, saliva, urine, feces, or any other fluid; does the same to civil commitment staff; or does it to a public servant the actor knows is on duty, or in retaliation.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "custody",
+    "public-servant-victim",
+    "bodily-fluids"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-22.11"
+  }
+ ]
+}

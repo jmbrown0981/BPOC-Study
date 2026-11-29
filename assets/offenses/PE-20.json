@@ -1,0 +1,334 @@
+{
+ "code": "PE",
+ "ch": "20",
+ "title": "Penal Code Chapter 20 — Kidnapping, Unlawful Restraint, and Smuggling of Persons",
+ "rules": [
+  {
+   "sec": "20.01",
+   "title": "Restrain and abduct",
+   "text": "\"Restrain\": restrict a person's movements without consent, substantially interfering with liberty by moving or confining them — without consent if by force, intimidation, or deception, or (for a child under 14 or an incompetent person) without the parent's or guardian's acquiescence. \"Abduct\": restrain with intent to prevent liberation by hiding the person where they are not likely to be found, or by using or threatening deadly force."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "20.02",
+   "name": "Unlawful Restraint",
+   "summary": "Intentionally or knowingly restrains another person. Detaining or moving someone to make a lawful arrest is not an offense.",
+   "mental": [
+    "intentionally",
+    "knowingly",
+    "recklessly"
+   ],
+   "mentalNote": "The restraint must be intentional or knowing; the third-degree \"substantial risk of serious bodily injury\" grade is reckless.",
+   "tags": [
+    "restraint",
+    "child",
+    "public-servant-victim",
+    "peace-officer",
+    "custody",
+    "sbi"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base",
+     "m": [
+      "intentionally",
+      "knowingly"
+     ]
+    },
+    {
+     "lvl": "SJF",
+     "when": "The person restrained was a child younger than 17",
+     "cite": "(c)(1)",
+     "kind": "circumstance",
+     "m": [
+      "intentionally",
+      "knowingly"
+     ]
+    },
+    {
+     "lvl": "F3",
+     "when": "The actor recklessly exposed the victim to a substantial risk of serious bodily injury",
+     "cite": "(c)(2)(A)",
+     "kind": "circumstance",
+     "m": [
+      "recklessly"
+     ]
+    },
+    {
+     "lvl": "F3",
+     "when": "The victim was a public servant the actor knew was on duty, or the restraint was in retaliation for official acts",
+     "cite": "(c)(2)(B)",
+     "kind": "circumstance",
+     "m": [
+      "intentionally",
+      "knowingly"
+     ]
+    },
+    {
+     "lvl": "F3",
+     "when": "The actor was in custody or committed to a civil commitment facility",
+     "cite": "(c)(2)(C)",
+     "kind": "circumstance",
+     "m": [
+      "intentionally",
+      "knowingly"
+     ]
+    },
+    {
+     "lvl": "F2",
+     "when": "The victim was a peace officer or judge the actor knew was on duty, or in retaliation",
+     "cite": "(c)(3)",
+     "kind": "circumstance",
+     "m": [
+      "intentionally",
+      "knowingly"
+     ]
+    }
+   ],
+   "id": "PE-20.02"
+  },
+  {
+   "sec": "20.03",
+   "name": "Kidnapping",
+   "summary": "Intentionally or knowingly abducts another person.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "restraint"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Any kidnapping",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "note": "Affirmative defense: a relative whose sole intent was to assume lawful control, without intent to use or threaten deadly force (20.03(b)).",
+   "id": "PE-20.03"
+  },
+  {
+   "sec": "20.04",
+   "name": "Aggravated Kidnapping",
+   "summary": "Intentionally or knowingly abducts another with intent to hold for ransom, use as a shield or hostage, facilitate a felony or flight, inflict bodily injury or sexual abuse, terrorize, or interfere with a governmental function; or abducts another and uses or exhibits a deadly weapon.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "restraint",
+    "deadly-weapon",
+    "sexual"
+   ],
+   "grades": [
+    {
+     "lvl": "F1",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F2",
+     "when": "Defendant proves at punishment that the victim was voluntarily released in a safe place",
+     "cite": "(d)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-20.04"
+  },
+  {
+   "sec": "20.05",
+   "name": "Smuggling of Persons",
+   "summary": "Knowingly uses a vehicle, aircraft, watercraft, or other conveyance to transport someone with intent to conceal them from, or flee from, a peace officer or special investigator; encourages or induces someone to enter or remain in the country in violation of federal law by concealing, harboring, or shielding them; or guides two or more people onto agricultural land without the owner's consent.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "smuggling",
+    "vehicle",
+    "child",
+    "firearm",
+    "sbi",
+    "death",
+    "sexual"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base",
+     "pun": "10 years"
+    },
+    {
+     "lvl": "F3",
+     "when": "Third-degree grade where the prosecutor certifies significant cooperation",
+     "cite": "(b-1)",
+     "kind": "circumstance",
+     "match": "third degree",
+     "pun": "minimum 5 years"
+    },
+    {
+     "lvl": "F3",
+     "when": "Defendant proves at punishment a close family relationship to the smuggled person (third degree of consanguinity or affinity)",
+     "cite": "(b-2)",
+     "kind": "circumstance",
+     "pun": "minimum 5 years"
+    },
+    {
+     "lvl": "F2",
+     "when": "Created a substantial likelihood of serious bodily injury or death",
+     "cite": "(b)(1)(A)",
+     "kind": "circumstance",
+     "pun": "minimum 10 years"
+    },
+    {
+     "lvl": "F2",
+     "when": "The smuggled individual was a child under 18",
+     "cite": "(b)(1)(B)",
+     "kind": "circumstance",
+     "pun": "minimum 10 years"
+    },
+    {
+     "lvl": "F2",
+     "when": "Committed for pecuniary benefit",
+     "cite": "(b)(1)(C)",
+     "kind": "circumstance",
+     "pun": "minimum 10 years"
+    },
+    {
+     "lvl": "F2",
+     "when": "The actor, another party, or a smuggled person knowingly possessed a firearm",
+     "cite": "(b)(1)(D)",
+     "kind": "circumstance",
+     "pun": "minimum 10 years"
+    },
+    {
+     "lvl": "F2",
+     "when": "Transporting to flee from a peace officer or special investigator",
+     "cite": "(b)(1)(E)",
+     "kind": "circumstance",
+     "pun": "minimum 10 years"
+    },
+    {
+     "lvl": "F1",
+     "when": "As a direct result, the smuggled person became a victim of sexual assault or aggravated sexual assault",
+     "cite": "(b)(2)(A)",
+     "kind": "circumstance",
+     "pun": "minimum 10 years"
+    },
+    {
+     "lvl": "F1",
+     "when": "The smuggled person suffered serious bodily injury or death",
+     "cite": "(b)(2)(B)",
+     "kind": "circumstance",
+     "pun": "minimum 10 years"
+    }
+   ],
+   "id": "PE-20.05"
+  },
+  {
+   "sec": "20.06",
+   "name": "Continuous Smuggling of Persons",
+   "summary": "During a period of 10 or more days, engages two or more times in conduct that constitutes smuggling of persons (20.05).",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "Each act must be smuggling under 20.05, which requires knowing conduct.",
+   "tags": [
+    "smuggling",
+    "child",
+    "sbi",
+    "death",
+    "sexual"
+   ],
+   "grades": [
+    {
+     "lvl": "F2",
+     "when": "Base offense",
+     "cite": "(e)",
+     "kind": "base",
+     "pun": "minimum 10 years"
+    },
+    {
+     "lvl": "F1",
+     "when": "Conducted with a substantial likelihood of serious bodily injury or death",
+     "cite": "(f)(1)",
+     "kind": "circumstance",
+     "pun": "minimum 10 years"
+    },
+    {
+     "lvl": "F1",
+     "when": "The smuggled individual was a child under 18",
+     "cite": "(f)(2)",
+     "kind": "circumstance",
+     "pun": "minimum 10 years"
+    },
+    {
+     "lvl": "F1",
+     "when": "The smuggled person became a victim of sexual assault or aggravated sexual assault",
+     "cite": "(g)(1)",
+     "kind": "circumstance",
+     "pun": "life or 25–99 years"
+    },
+    {
+     "lvl": "F1",
+     "when": "The smuggled person suffered serious bodily injury or death",
+     "cite": "(g)(2)",
+     "kind": "circumstance",
+     "pun": "life or 25–99 years"
+    }
+   ],
+   "id": "PE-20.06"
+  },
+  {
+   "sec": "20.07",
+   "name": "Operation of Stash House",
+   "summary": "Knowingly uses or lets another use property the actor owns or controls (real estate, building, room, tent, vehicle, boat) to commit or facilitate smuggling, trafficking, or certain prostitution offenses, or rents or leases property intending that use.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "smuggling",
+    "trafficking",
+    "sbi",
+    "death",
+    "sexual"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base",
+     "pun": "minimum 5 years"
+    },
+    {
+     "lvl": "F2",
+     "when": "The property was used for continuous smuggling, continuous trafficking, or compelling prostitution",
+     "cite": "(b)(1)",
+     "kind": "circumstance",
+     "pun": "minimum 5 years"
+    },
+    {
+     "lvl": "F2",
+     "when": "As a direct result, someone became a victim of sexual assault or aggravated sexual assault, or suffered serious bodily injury or death",
+     "cite": "(b)(2)",
+     "kind": "circumstance",
+     "pun": "minimum 5 years"
+    }
+   ],
+   "id": "PE-20.07"
+  }
+ ]
+}

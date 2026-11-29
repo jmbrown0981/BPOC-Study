@@ -1,0 +1,113 @@
+{
+ "code": "TN",
+ "ch": "502",
+ "title": "Transportation Code Chapter 502 — Registration of Vehicles",
+ "rules": [],
+ "offenses": [
+  {
+   "sec": "502.407",
+   "name": "Operation of Vehicle with Expired Registration",
+   "summary": "More than five working days after the registration expires, operates on a public highway a vehicle, trailer, or semitrailer whose plate hasn't been validated with a registration sticker for the current period.",
+   "mental": [],
+   "mentalNote": "The statute names no culpable mental state.",
+   "tags": [
+    "vehicle",
+    "registration"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base",
+     "pun": "fine up to $200",
+     "sec": "502.471",
+     "match": "fine not to exceed"
+    }
+   ],
+   "note": "The court may dismiss if the defendant renews within 20 working days or before the first court appearance and pays a reimbursement fee up to $20 (502.407(b)).",
+   "id": "TN-502.407"
+  },
+  {
+   "sec": "502.472",
+   "name": "Operation of Vehicle Under Improper Registration",
+   "summary": "Operates a motor vehicle that hasn't been registered, or is registered for a class other than the one it belongs to.",
+   "mental": [],
+   "mentalNote": "The statute names no culpable mental state.",
+   "tags": [
+    "vehicle",
+    "registration"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base",
+     "pun": "fine up to $200",
+     "sec": "502.471",
+     "match": "fine not to exceed"
+    }
+   ],
+   "id": "TN-502.472"
+  },
+  {
+   "sec": "502.473",
+   "name": "Operation of Vehicle Without Registration Insignia",
+   "summary": "Operates on a public highway a motor vehicle that doesn't properly display the registration sticker for the current period (or, for a motorcycle, trailer, road tractor, or semitrailer, the required insignia).",
+   "mental": [],
+   "mentalNote": "The statute names no culpable mental state.",
+   "tags": [
+    "vehicle",
+    "registration"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base",
+     "pun": "fine up to $200",
+     "sec": "502.471",
+     "match": "fine not to exceed"
+    }
+   ],
+   "note": "The court may dismiss if the defect is fixed before the first court appearance, or the vehicle was in fact registered, plus a fee up to $10 (502.473(d)).",
+   "id": "TN-502.473"
+  },
+  {
+   "sec": "502.475",
+   "name": "Wrong, Fictitious, Altered, or Obscured Registration Insignia",
+   "summary": "Attaches to or displays on a motor vehicle a registration sticker assigned to a different vehicle, issued under another law, for a different registration period, or fictitious.",
+   "mental": [],
+   "mentalNote": "The statute names no culpable mental state.",
+   "tags": [
+    "vehicle",
+    "registration",
+    "deception"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Wrong vehicle, wrong law, or wrong period",
+     "cite": "(b)",
+     "kind": "base",
+     "pun": "fine up to $200"
+    },
+    {
+     "lvl": "B",
+     "when": "The owner knowingly altered or made the identification marks illegible",
+     "cite": "(b)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "B",
+     "when": "Fictitious registration insignia — 502.475(a)(4)",
+     "cite": "(d)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "TN-502.475"
+  }
+ ]
+}

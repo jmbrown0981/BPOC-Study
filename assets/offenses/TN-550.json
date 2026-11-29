@@ -1,0 +1,145 @@
+{
+ "code": "TN",
+ "ch": "550",
+ "title": "Transportation Code Chapter 550 — Accidents and Accident Reports",
+ "rules": [
+  {
+   "sec": "550.023",
+   "title": "Duty to give information and render aid",
+   "text": "After a collision involving injury, death, or damage to an attended vehicle, the driver must give name, address, vehicle registration number, and liability insurer; show a driver's license if requested; and give injured people reasonable assistance, including transport to medical care when it is apparent it's needed or requested. Failing to do so is punished through 550.021 or 550.022."
+  },
+  {
+   "sec": "550.026",
+   "title": "Immediate report",
+   "text": "A collision causing injury, death, or damage that leaves a vehicle undrivable must be reported by the quickest means to the local police department (in a city), or the sheriff or DPS."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "550.021",
+   "name": "Failure to Stop and Render Aid (Collision Involving Injury or Death)",
+   "summary": "The operator of a vehicle involved in a collision that results or is reasonably likely to result in injury or death fails to immediately stop at or return to the scene, determine whether anyone needs aid, and remain until complying with 550.023: giving name, address, registration, and insurer; showing a driver's license if asked; and providing reasonable assistance, including arranging transport for medical treatment.",
+   "mental": [],
+   "mentalNote": "The statute names no culpable mental state. Courts have held the State must prove the driver knew a collision occurred.",
+   "tags": [
+    "vehicle",
+    "crash",
+    "death",
+    "sbi",
+    "bodily-injury"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Collision causing injury (not serious bodily injury or death)",
+     "cite": "(c)(2)",
+     "kind": "base",
+     "pun": "up to 5 years prison or 1 year jail; and/or fine up to $5,000",
+     "note": "An unclassified offense — punishable as a felony or a misdemeanor."
+    },
+    {
+     "lvl": "F3",
+     "when": "Collision causing serious bodily injury",
+     "cite": "(c)(1)(B)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F2",
+     "when": "Collision causing death",
+     "cite": "(c)(1)(A)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "TN-550.021"
+  },
+  {
+   "sec": "550.022",
+   "name": "Failure to Stop and Give Information (Damage to Attended Vehicle)",
+   "summary": "The operator of a vehicle in a collision that damages only a vehicle that is driven or attended fails to immediately stop at or return to the scene and remain until giving the information required by 550.023; or, on a metropolitan freeway, fails to move vehicles that can be safely driven out of the main lanes (b).",
+   "mental": [],
+   "mentalNote": "The statute names no culpable mental state.",
+   "tags": [
+    "vehicle",
+    "crash",
+    "value"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Damage to all vehicles less than $200",
+     "cite": "(c)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "C",
+     "when": "Failing to move drivable vehicles off a metropolitan freeway",
+     "cite": "(c-1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "B",
+     "when": "Damage to all vehicles $200 or more",
+     "cite": "(c)(2)",
+     "kind": "value"
+    }
+   ],
+   "id": "TN-550.022"
+  },
+  {
+   "sec": "550.024",
+   "name": "Failure to Give Information on Striking Unattended Vehicle",
+   "summary": "The operator of a vehicle that collides with and damages an unattended vehicle fails to stop and either locate the owner or operator and give the striking driver's and owner's names and addresses, or leave a written note with that information and an explanation in a conspicuous place on the vehicle.",
+   "mental": [],
+   "mentalNote": "The statute names no culpable mental state.",
+   "tags": [
+    "vehicle",
+    "crash",
+    "parking",
+    "value"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Damage to all vehicles less than $200",
+     "cite": "(b)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "B",
+     "when": "Damage to all vehicles $200 or more",
+     "cite": "(b)(2)",
+     "kind": "value"
+    }
+   ],
+   "id": "TN-550.024"
+  },
+  {
+   "sec": "550.025",
+   "name": "Failure to Report Striking a Structure, Fixture, or Highway Landscaping",
+   "summary": "The operator of a vehicle in a collision that damages only a structure, fixture, or landscaping on or next to a highway fails to take reasonable steps to notify the owner with the driver's name, address, and registration number, or to show a driver's license if asked.",
+   "mental": [],
+   "mentalNote": "The statute names no culpable mental state.",
+   "tags": [
+    "vehicle",
+    "crash",
+    "property-damage",
+    "value"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Damage to all fixtures and landscaping less than $200",
+     "cite": "(b)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "B",
+     "when": "Damage to all fixtures and landscaping $200 or more",
+     "cite": "(b)(2)",
+     "kind": "value"
+    }
+   ],
+   "id": "TN-550.025"
+  }
+ ]
+}

@@ -1,0 +1,432 @@
+{
+ "code": "PE",
+ "ch": "28",
+ "title": "Penal Code Chapter 28 — Arson, Criminal Mischief, and Other Property Damage or Destruction",
+ "rules": [
+  {
+   "sec": "28.06",
+   "title": "Amount of pecuniary loss",
+   "text": "Loss is the fair market value of destroyed property (or replacement cost if that can't be determined), or the cost of repairing damaged property. Amounts from one scheme or continuing course of conduct may be aggregated."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "28.02",
+   "name": "Arson",
+   "summary": "Starts a fire or causes an explosion with intent to destroy or damage vegetation, a fence, or a structure on open-space land, or any building, habitation, or vehicle (knowing it is in a city, insured, mortgaged, on another's property, or contains another's property, or reckless about endangering life or another's property). Also: recklessly starting a fire while making a controlled substance (a-1), and intentionally starting a fire that recklessly damages another's building or injures someone (a-2).",
+   "mental": [
+    "intentionally",
+    "knowingly",
+    "recklessly"
+   ],
+   "mentalNote": "(a): intent to destroy or damage, with knowledge or recklessness as to the listed circumstance. (a-1): recklessly. (a-2): intentionally starts the fire, recklessly causes the result.",
+   "tags": [
+    "fire-explosive",
+    "habitation",
+    "vehicle",
+    "property-damage",
+    "bodily-injury",
+    "death",
+    "controlled-substance"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Reckless fire or explosion while manufacturing a controlled substance — 28.02(a-1)",
+     "cite": "(e)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Under (a-1), and someone suffered bodily injury or death",
+     "cite": "(e)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Intentional fire that recklessly damages another's building or injures or kills someone — 28.02(a-2)",
+     "cite": "(f)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F2",
+     "when": "Arson under 28.02(a)",
+     "cite": "(d)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F1",
+     "when": "Under (a), and someone suffered bodily injury or death",
+     "cite": "(d)(1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F1",
+     "when": "Under (a), and the property intended to be damaged was a habitation or a place of assembly or worship",
+     "cite": "(d)(2)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-28.02"
+  },
+  {
+   "sec": "28.03",
+   "name": "Criminal Mischief",
+   "summary": "Without the owner's effective consent, intentionally or knowingly damages or destroys the owner's tangible property; tampers with it and causes loss or substantial inconvenience; or makes markings on it.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "property-damage",
+    "value",
+    "habitation",
+    "firearm",
+    "vehicle",
+    "catalytic",
+    "livestock",
+    "atm",
+    "metal",
+    "school"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Pecuniary loss less than $100",
+     "cite": "(b)(1)(A)",
+     "kind": "value"
+    },
+    {
+     "lvl": "C",
+     "when": "Causes substantial inconvenience to others",
+     "cite": "(b)(1)(B)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "B",
+     "when": "Pecuniary loss $100 or more but less than $750",
+     "cite": "(b)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "A",
+     "when": "Pecuniary loss $750 or more but less than $2,500",
+     "cite": "(b)(3)(A)",
+     "kind": "value"
+    },
+    {
+     "lvl": "A",
+     "when": "Impairs, interrupts, or diverts a public water supply",
+     "cite": "(b)(3)(B)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Pecuniary loss $2,500 or more but less than $30,000",
+     "cite": "(b)(4)(A)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Loss under $2,500, to a habitation, caused by a firearm or explosive weapon",
+     "cite": "(b)(4)(B)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Loss under $2,500, to a fence for containing livestock, exotic livestock or poultry, or game animals",
+     "cite": "(b)(4)(C)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Loss under $30,000, and impairs flood control, a dam, public communications, transportation, or gas, or diverts communications or gas",
+     "cite": "(b)(4)(D)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Loss under $30,000 to a motor vehicle damaged while removing or attempting to remove its catalytic converter",
+     "cite": "(b)(4)(E)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Loss $750 to $30,000 to a place of worship or burial, public monument, or community center",
+     "cite": "(f)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Loss $750 to $30,000 to a public or private elementary or secondary school or college",
+     "cite": "(h)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Pecuniary loss $30,000 or more but less than $150,000",
+     "cite": "(b)(5)(A)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Kills one or more head of cattle, bison, or horses (by firearm or any means)",
+     "cite": "(b)(5)(B)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Impairs or interrupts access to an ATM, regardless of loss",
+     "cite": "(b)(5)(C)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Loss under $150,000, and impairs or diverts public power supply",
+     "cite": "(b)(5)(D)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Transportation communications equipment or device, and loss under $150,000",
+     "cite": "(j)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Damages a copper or brass component of a critical infrastructure facility (or connected equipment or wires), impairing the facility",
+     "cite": "(l)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F2",
+     "when": "Pecuniary loss $150,000 or more but less than $300,000",
+     "cite": "(b)(6)(A)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Loss $1,000 to $300,000 to a habitation, committed in the course of criminal trespass",
+     "cite": "(b)(6)(B)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Pecuniary loss $300,000 or more",
+     "cite": "(b)(7)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Livestock damaged by introducing mad cow disease or a similar disease",
+     "cite": "(i)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-28.03"
+  },
+  {
+   "sec": "28.04",
+   "name": "Reckless Damage or Destruction",
+   "summary": "Without the owner's effective consent, recklessly damages or destroys the owner's property.",
+   "mental": [
+    "recklessly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "property-damage"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-28.04"
+  },
+  {
+   "sec": "28.07",
+   "name": "Interference with Railroad Property",
+   "summary": "Throws an object or discharges a firearm or weapon at a train or rail equipment; or, without consent, enters railroad property, or damages, tampers with, or marks railroad property.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "vehicle",
+    "firearm",
+    "property-damage",
+    "value",
+    "bodily-injury"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Entering railroad property without consent — 28.07(b)(2)(A)",
+     "cite": "(d)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "C",
+     "when": "Damaging, tampering with, or marking railroad property, loss under $100",
+     "cite": "(e)",
+     "kind": "value"
+    },
+    {
+     "lvl": "B",
+     "when": "Throwing an object or firing a weapon at a train — 28.07(b)(1)",
+     "cite": "(c)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "B",
+     "when": "Damage: $100 or more but less than $750",
+     "cite": "(e)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "A",
+     "when": "Damage: $750 or more but less than $2,500",
+     "cite": "(e)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Damage: $2,500 or more but less than $30,000",
+     "cite": "(e)(3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Throwing an object or firing at a train and causing bodily injury",
+     "cite": "(c)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Damage: $30,000 or more but less than $150,000",
+     "cite": "(e)(4)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Damage: $150,000 or more but less than $300,000",
+     "cite": "(e)(5)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Damage: $300,000 or more",
+     "cite": "(e)(6)",
+     "kind": "value"
+    }
+   ],
+   "id": "PE-28.07"
+  },
+  {
+   "sec": "28.08",
+   "name": "Graffiti",
+   "summary": "Without the owner's effective consent, intentionally or knowingly makes markings (inscriptions, slogans, drawings, paintings) on the owner's tangible property with paint, an indelible marker, or an etching or engraving device.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "property-damage",
+    "value",
+    "school"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Pecuniary loss less than $100",
+     "cite": "(b)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "B",
+     "when": "Pecuniary loss $100 or more but less than $750",
+     "cite": "(b)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "A",
+     "when": "Pecuniary loss $750 or more but less than $2,500",
+     "cite": "(b)(3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Pecuniary loss $2,500 or more but less than $30,000",
+     "cite": "(b)(4)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Marking on a school, college, place of worship or burial, public monument, or community center, loss under $30,000",
+     "cite": "(d)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Pecuniary loss $30,000 or more but less than $150,000",
+     "cite": "(b)(5)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Pecuniary loss $150,000 or more but less than $300,000",
+     "cite": "(b)(6)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Pecuniary loss $300,000 or more",
+     "cite": "(b)(7)",
+     "kind": "value"
+    }
+   ],
+   "id": "PE-28.08"
+  },
+  {
+   "sec": "28.09",
+   "name": "Damaging Critical Infrastructure Facility",
+   "summary": "Without consent, intentionally or knowingly damages, destroys, vandalizes, or impairs an electrical power facility (generating plant, substation, switching station, control center, or transmission or distribution facility) and causes an extended power outage.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "property-damage",
+    "firearm",
+    "electronic",
+    "fire-explosive"
+   ],
+   "grades": [
+    {
+     "lvl": "F2",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F1",
+     "when": "Damage to the facility of $100,000 or more",
+     "cite": "(c)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Used a firearm, drone, cyber attack, or explosive weapon",
+     "cite": "(c)(2)",
+     "kind": "circumstance"
+    }
+   ],
+   "note": "If a death results, manslaughter becomes a first-degree felony (PC 19.04(b)).",
+   "id": "PE-28.09"
+  }
+ ]
+}

@@ -1,0 +1,992 @@
+{
+ "code": "PE",
+ "ch": "31",
+ "title": "Penal Code Chapter 31 — Theft",
+ "rules": [
+  {
+   "sec": "31.02",
+   "title": "Consolidation of theft offenses",
+   "text": "Theft under 31.03 is one offense covering what used to be separate crimes: theft by false pretext, conversion by a bailee, theft from the person, shoplifting, acquisition by threat, swindling, worthless checks, embezzlement, extortion, and receiving or concealing stolen or embezzled property."
+  },
+  {
+   "sec": "31.06",
+   "title": "Theft by check presumption",
+   "text": "Intent to deprive (or to avoid paying for a service) is presumed when a check bounces and the issuer had no account, or doesn't pay in full within 10 days after notice that it was refused for insufficient funds."
+  },
+  {
+   "sec": "31.08",
+   "title": "Value",
+   "text": "Fair market value at the time and place of the offense, or replacement cost if that can't be determined. For organized retail theft, the merchant's posted sales price including tax. If value can't be reasonably determined, it is deemed $750 to under $2,500 (Class A theft)."
+  },
+  {
+   "sec": "31.09",
+   "title": "Aggregation",
+   "text": "Amounts taken under one scheme or continuing course of conduct, from one source or several, may be added together to grade a single offense."
+  },
+  {
+   "sec": "31.10",
+   "title": "Actor's interest in property",
+   "text": "It is no defense that the actor has an interest in the property if someone else has the right of exclusive possession."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "31.03",
+   "name": "Theft",
+   "summary": "Unlawfully appropriates property with intent to deprive the owner. Appropriation is unlawful if it is without the owner's effective consent, or the actor knows the property was stolen by another (including property law enforcement represented as stolen).",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "Intent to deprive the owner; knowing the property was stolen by another for receiving stolen property (31.03(b)(2)).",
+   "tags": [
+    "property",
+    "value",
+    "firearm",
+    "livestock",
+    "metal",
+    "catalytic",
+    "controlled-substance",
+    "atm",
+    "id-document",
+    "person",
+    "corpse-grave",
+    "ballot",
+    "disaster",
+    "prior",
+    "elderly",
+    "nonprofit",
+    "public-servant",
+    "retail"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Value under $100",
+     "cite": "(e)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "B",
+     "when": "Value $100 to under $750",
+     "cite": "(e)(2)(A)",
+     "kind": "value"
+    },
+    {
+     "lvl": "B",
+     "when": "Value under $100 and a prior theft conviction (any grade)",
+     "cite": "(e)(2)(B)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "B",
+     "when": "A driver's license, commercial driver's license, or personal ID certificate (any state)",
+     "cite": "(e)(2)(C)",
+     "kind": "item"
+    },
+    {
+     "lvl": "A",
+     "when": "Value $750 to under $2,500",
+     "cite": "(e)(3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Value $2,500 to under $30,000, or fewer than 10 head of sheep, swine, or goats under $30,000",
+     "cite": "(e)(4)(A)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Taken from the person of another, or from a human corpse or grave (including a military grave marker) — any value",
+     "cite": "(e)(4)(B)",
+     "kind": "item"
+    },
+    {
+     "lvl": "SJF",
+     "when": "The property is a firearm — any value",
+     "cite": "(e)(4)(C)",
+     "kind": "item"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Value under $2,500 and two or more prior theft convictions (any grade)",
+     "cite": "(e)(4)(D)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "SJF",
+     "when": "An official ballot or official carrier envelope for an election",
+     "cite": "(e)(4)(E)",
+     "kind": "item"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Aluminum, bronze, copper, or brass valued under $20,000",
+     "cite": "(e)(4)(F)",
+     "kind": "item"
+    },
+    {
+     "lvl": "SJF",
+     "when": "A catalytic converter with a replacement cost under $30,000",
+     "cite": "(e)(4)(G)",
+     "kind": "item"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Under $30,000, stolen in a disaster area by someone who got it as a (claimed) disaster volunteer",
+     "cite": "(e)(4)(H)",
+     "kind": "item"
+    },
+    {
+     "lvl": "F3",
+     "when": "Value $30,000 to under $150,000",
+     "cite": "(e)(5)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Cattle, horses, or exotic livestock or fowl in a single transaction, under $150,000",
+     "cite": "(e)(5)(A)",
+     "kind": "item"
+    },
+    {
+     "lvl": "F3",
+     "when": "10 or more head of sheep, swine, or goats in a single transaction, under $150,000",
+     "cite": "(e)(5)(B)",
+     "kind": "item"
+    },
+    {
+     "lvl": "F3",
+     "when": "A controlled substance under $150,000 stolen from a pharmacy, clinic, hospital, nursing facility, warehouse, or a wholesale drug distributor's vehicle",
+     "cite": "(e)(5)(C)",
+     "kind": "item"
+    },
+    {
+     "lvl": "F2",
+     "when": "Value $150,000 to under $300,000",
+     "cite": "(e)(6)(A)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "An ATM, or its contents or components, under $300,000",
+     "cite": "(e)(6)(B)",
+     "kind": "item"
+    },
+    {
+     "lvl": "F1",
+     "when": "Value $300,000 or more",
+     "cite": "(e)(7)",
+     "kind": "value"
+    },
+    {
+     "lvl": "+1",
+     "when": "The actor was a public servant and got the property through that status",
+     "cite": "(f)(1)",
+     "kind": "enhancement",
+     "from": [
+      "C",
+      "B",
+      "A",
+      "SJF",
+      "F3",
+      "F2"
+     ]
+    },
+    {
+     "lvl": "+1",
+     "when": "The actor had a government contract and got the property through it",
+     "cite": "(f)(2)",
+     "kind": "enhancement",
+     "from": [
+      "C",
+      "B",
+      "A",
+      "SJF",
+      "F3",
+      "F2"
+     ]
+    },
+    {
+     "lvl": "+1",
+     "when": "The owner was an elderly individual (65 or older)",
+     "cite": "(f)(3)(A)",
+     "kind": "enhancement",
+     "from": [
+      "C",
+      "B",
+      "A",
+      "SJF",
+      "F3",
+      "F2"
+     ]
+    },
+    {
+     "lvl": "+1",
+     "when": "The owner was a nonprofit organization",
+     "cite": "(f)(3)(B)",
+     "kind": "enhancement",
+     "from": [
+      "C",
+      "B",
+      "A",
+      "SJF",
+      "F3",
+      "F2"
+     ]
+    },
+    {
+     "lvl": "+1",
+     "when": "The actor was a Medicare provider and got the property through that contract",
+     "cite": "(f)(4)",
+     "kind": "enhancement",
+     "from": [
+      "C",
+      "B",
+      "A",
+      "SJF",
+      "F3",
+      "F2"
+     ]
+    },
+    {
+     "lvl": "+1",
+     "when": "During the theft the actor set off a fire exit alarm, disabled an alarm or retail theft detector, or used a shielding/deactivation instrument",
+     "cite": "(f)(5)",
+     "kind": "enhancement",
+     "from": [
+      "C",
+      "B",
+      "A",
+      "SJF",
+      "F3",
+      "F2"
+     ]
+    },
+    {
+     "lvl": "+1",
+     "when": "Catalytic converter, and the actor possessed a firearm during the offense",
+     "cite": "(f-1)",
+     "kind": "enhancement",
+     "from": [
+      "SJF",
+      "F3",
+      "F2"
+     ]
+    },
+    {
+     "lvl": "+1",
+     "when": "Copper or brass taken from a critical infrastructure facility or its connected equipment or wires",
+     "cite": "(f-2)",
+     "kind": "enhancement",
+     "from": [
+      "SJF",
+      "F3",
+      "F2"
+     ]
+    }
+   ],
+   "id": "PE-31.03"
+  },
+  {
+   "sec": "31.04",
+   "name": "Theft of Service",
+   "summary": "With intent to avoid paying for a service the actor knows is provided only for pay: secures the service by deception, threat, or false token; diverts another's services; keeps rental property past the rental period; or agrees to pay and then doesn't after notice demanding payment.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "Intent to avoid payment; presumed when the actor skips out on a hotel or restaurant bill, ignores a 10-day payment demand, or fails to return rental property after notice (31.04(b)).",
+   "tags": [
+    "services",
+    "value",
+    "rental",
+    "deception"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Value of the service under $100",
+     "cite": "(e)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "B",
+     "when": "Value of the service $100 to under $750",
+     "cite": "(e)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "A",
+     "when": "Value of the service $750 to under $2,500",
+     "cite": "(e)(3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Value of the service $2,500 to under $30,000",
+     "cite": "(e)(4)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Value of the service $30,000 to under $150,000",
+     "cite": "(e)(5)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Value of the service $150,000 to under $300,000",
+     "cite": "(e)(6)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Value of the service $300,000 or more",
+     "cite": "(e)(7)",
+     "kind": "value"
+    }
+   ],
+   "id": "PE-31.04"
+  },
+  {
+   "sec": "31.05",
+   "name": "Theft of Trade Secrets",
+   "summary": "Without the owner's effective consent, steals a trade secret, copies an article representing one, or communicates or transmits one.",
+   "mental": [
+    "knowingly"
+   ],
+   "tags": [
+    "trade-secret",
+    "foreign"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F2",
+     "when": "The actor intended to benefit a foreign agent, government, or instrumentality",
+     "cite": "(c)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-31.05",
+   "mentalNote": ""
+  },
+  {
+   "sec": "31.07",
+   "name": "Unauthorized Use of a Vehicle",
+   "summary": "Operates another person's boat, airplane, or motor-propelled vehicle without the owner's effective consent. No intent to deprive is required — that is what separates it from theft.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "tags": [
+    "vehicle"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Any unauthorized operation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-31.07",
+   "mentalNote": ""
+  },
+  {
+   "sec": "31.11",
+   "name": "Tampering with Identification Numbers",
+   "summary": "Removes, alters, or obliterates a serial number or other permanent identification marking on personal property, or possesses, sells, or offers it for sale knowing (or when a reasonable person would have known) the number was tampered with.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "Possession or sale also covers a person who \"a reasonable person in the position of the actor would have known\" (31.11(a)(2)(B)). Affirmative defenses: owner's consent, peace officer on duty, TxDOT/TxDMV-assigned numbers.",
+   "tags": [
+    "serial-number",
+    "vehicle"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(d)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-31.11"
+  },
+  {
+   "sec": "31.12",
+   "name": "Theft of or Tampering with Multichannel Video or Information Services",
+   "summary": "Without the provider's authorization, connects to, attaches a device to, or tampers with cable, satellite, or similar video/information service equipment, or uses an unauthorized access device to get service. Each connection or act is a separate offense.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "tags": [
+    "services",
+    "cable",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "First offense, not for pay",
+     "cite": "(d)",
+     "kind": "base"
+    },
+    {
+     "lvl": "B",
+     "when": "One prior conviction under this section",
+     "cite": "(d)(1)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "A",
+     "when": "Two or more prior convictions under this section",
+     "cite": "(d)(1)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "A",
+     "when": "Committed for remuneration",
+     "cite": "(d)(2)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "A",
+     "when": "For remuneration with two or more priors — minimum $2,000 fine and 180 days",
+     "cite": "(d)(2)",
+     "kind": "prior"
+    }
+   ],
+   "id": "PE-31.12",
+   "mentalNote": ""
+  },
+  {
+   "sec": "31.13",
+   "name": "Manufacture, Distribution, or Advertisement of Multichannel Video or Information Services Device",
+   "summary": "For pay, makes, modifies, imports, exports, distributes, advertises, or offers for sale a device, kit, or plan for decoding a provider's signal, intending to aid a 31.12 offense.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "tags": [
+    "services",
+    "cable"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(d)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-31.13",
+   "mentalNote": ""
+  },
+  {
+   "sec": "31.14",
+   "name": "Sale or Lease of Multichannel Video or Information Services Device",
+   "summary": "Sells or leases a device, kit, or plan for decoding a provider's signal, intending to aid a 31.12 offense.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "tags": [
+    "services",
+    "cable"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(d)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-31.14",
+   "mentalNote": ""
+  },
+  {
+   "sec": "31.15",
+   "name": "Possession, Manufacture, or Distribution of Instruments Used to Commit Retail Theft",
+   "summary": "Possesses a shielding or deactivation instrument (e.g., a foil-lined \"booster bag\") intending to use it to commit theft, or knowingly makes, sells, or distributes one.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "Possession requires intent to use the instrument to commit theft.",
+   "tags": [
+    "retail"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-31.15"
+  },
+  {
+   "sec": "31.16",
+   "name": "Organized Retail Theft",
+   "summary": "Steals from a merchant in concert with others, or on two or more occasions within 180 days; knowingly benefits from another's organized retail theft; or acts with others to overwhelm a merchant's or officer's security response. Value is the posted sales price including tax (31.08(a-1)).",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "Intent to deprive the merchant; presumed if the actor altered or removed tags or detectors, or repackaged merchandise (31.16(b)(2)).",
+   "tags": [
+    "retail",
+    "value",
+    "group"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Total value under $100",
+     "cite": "(d)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "A",
+     "when": "Total value $100 to under $750",
+     "cite": "(d)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Total value $750 to under $2,500",
+     "cite": "(d)(3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Total value $2,500 to under $30,000",
+     "cite": "(d)(4)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Total value $30,000 to under $150,000",
+     "cite": "(d)(5)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Total value $150,000 or more",
+     "cite": "(d)(6)",
+     "kind": "value"
+    }
+   ],
+   "id": "PE-31.16"
+  },
+  {
+   "sec": "31.17",
+   "name": "Unauthorized Acquisition or Transfer of Certain Financial Information",
+   "summary": "Knowing they aren't entitled to it, uses a device (skimmer, camera, scanner, recorder) to capture the information on a check or credit/debit card, or transfers that information to someone else.",
+   "mental": [
+    "knowingly"
+   ],
+   "tags": [
+    "financial",
+    "identity",
+    "electronic"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Obtains the card or check information with a device",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "A",
+     "when": "Transfers the information to a third party",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-31.17",
+   "mentalNote": ""
+  },
+  {
+   "sec": "31.18",
+   "name": "Cargo Theft",
+   "summary": "Receives, possesses, conceals, sells, or disposes of stolen cargo (or cargo represented as stolen); or, as the contracted driver, fails to deliver the cargo or breaks its seal to facilitate that. Cargo under $1,500 is charged as ordinary theft.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "tags": [
+    "cargo",
+    "vehicle",
+    "value",
+    "group"
+   ],
+   "note": "Value includes any vehicle stolen or damaged in the same criminal episode (31.18(d)).",
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Total cargo value $1,500 to under $10,000",
+     "cite": "(c)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Total cargo value $10,000 to under $100,000",
+     "cite": "(c)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Total cargo value $100,000 to under $200,000",
+     "cite": "(c)(3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Total cargo value $200,000 or more",
+     "cite": "(c)(4)",
+     "kind": "value"
+    },
+    {
+     "lvl": "+1",
+     "when": "The actor organized, supervised, financed, or managed others in the activity",
+     "cite": "(e)",
+     "kind": "enhancement",
+     "from": [
+      "SJF",
+      "F3",
+      "F2"
+     ]
+    }
+   ],
+   "id": "PE-31.18",
+   "mentalNote": ""
+  },
+  {
+   "sec": "31.19",
+   "name": "Theft of Petroleum Product or Oil and Gas Equipment",
+   "summary": "Unlawfully appropriates crude oil, natural gas, or condensate (including by tapping a pipeline or tank), or oil and gas equipment, with intent to deprive the owner; or transports, buys, stores, or trades petroleum product outside Railroad Commission authorization.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "Intent to deprive the owner.",
+   "tags": [
+    "oil-gas",
+    "value"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Petroleum product under $10,000",
+     "cite": "(d)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Petroleum product $10,000 to under $100,000",
+     "cite": "(d)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Petroleum product $100,000 or more",
+     "cite": "(d)(3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Oil and gas equipment under $10,000",
+     "cite": "(e)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Oil and gas equipment $10,000 to under $100,000",
+     "cite": "(e)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Oil and gas equipment $100,000 or more",
+     "cite": "(e)(3)",
+     "kind": "value"
+    }
+   ],
+   "id": "PE-31.19"
+  },
+  {
+   "sec": "31.20",
+   "name": "Mail Theft",
+   "summary": "Takes mail (in transit, delivered but not yet received, or left out for pickup) without the addressee's consent, intending to deprive the addressee or to steal a negotiable instrument. Possessing mail from 5+ addressees, or 5+ negotiable instruments, creates a presumption.",
+   "mental": [
+    "intentionally"
+   ],
+   "tags": [
+    "mail",
+    "identity",
+    "count",
+    "elderly",
+    "disabled"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Mail from fewer than 10 addressees",
+     "cite": "(c)(1)",
+     "kind": "count"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Mail from 10 to fewer than 30 addressees",
+     "cite": "(c)(2)",
+     "kind": "count"
+    },
+    {
+     "lvl": "F3",
+     "when": "Mail from 30 or more addressees",
+     "cite": "(c)(3)",
+     "kind": "count"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Containing identifying information, to facilitate identity theft (32.51): fewer than 10 addressees",
+     "cite": "(d)(1)",
+     "kind": "count"
+    },
+    {
+     "lvl": "F3",
+     "when": "Containing identifying information: 10 to fewer than 20 addressees",
+     "cite": "(d)(2)",
+     "kind": "count"
+    },
+    {
+     "lvl": "F2",
+     "when": "Containing identifying information: 20 to fewer than 50 addressees",
+     "cite": "(d)(3)",
+     "kind": "count"
+    },
+    {
+     "lvl": "F1",
+     "when": "Containing identifying information: 50 or more addressees",
+     "cite": "(d)(4)",
+     "kind": "count"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Negotiable instruments, to facilitate a Ch. 32 fraud: 5 or fewer instruments",
+     "cite": "(d-1)(1)",
+     "kind": "count"
+    },
+    {
+     "lvl": "F3",
+     "when": "Negotiable instruments: more than 5 but fewer than 10",
+     "cite": "(d-1)(2)",
+     "kind": "count"
+    },
+    {
+     "lvl": "F2",
+     "when": "Negotiable instruments: 10 to fewer than 50",
+     "cite": "(d-1)(3)",
+     "kind": "count"
+    },
+    {
+     "lvl": "F1",
+     "when": "Negotiable instruments: 50 or more",
+     "cite": "(d-1)(4)",
+     "kind": "count"
+    },
+    {
+     "lvl": "+1",
+     "when": "Identifying-information mail theft, and the actor knew or had reason to believe an addressee was elderly or disabled",
+     "cite": "(e)",
+     "kind": "enhancement",
+     "from": [
+      "SJF",
+      "F3",
+      "F2"
+     ]
+    },
+    {
+     "lvl": "+1",
+     "when": "Negotiable-instrument mail theft, and the actor knew or had reason to believe an addressee was elderly or disabled",
+     "cite": "(e-1)",
+     "kind": "enhancement",
+     "from": [
+      "SJF",
+      "F3",
+      "F2"
+     ]
+    }
+   ],
+   "id": "PE-31.20",
+   "mentalNote": ""
+  },
+  {
+   "sec": "31.21",
+   "name": "Unauthorized Possession of Catalytic Converter",
+   "summary": "Possesses a catalytic converter removed from a motor vehicle without being the vehicle's owner or holding it in the ordinary course of business (e.g., a registered metal recycler).",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "tags": [
+    "catalytic",
+    "vehicle",
+    "firearm",
+    "prior",
+    "group"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Base offense",
+     "cite": "(d)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "A prior conviction under this section",
+     "cite": "(e)(1)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "F3",
+     "when": "Conspiracy to commit criminal mischief or theft involving a catalytic converter",
+     "cite": "(e)(2)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Possessed a firearm during the offense",
+     "cite": "(e)(3)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-31.21",
+   "mentalNote": ""
+  },
+  {
+   "sec": "31.22",
+   "name": "Unauthorized Possession of Certain Copper or Brass Material",
+   "summary": "Possesses copper or brass material without being an authorized possessor (owner, utility, telecom or cable provider, seller, carrier with a bill of lading, registered metal recycler, construction or demolition business, or their agent).",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "tags": [
+    "metal",
+    "firearm",
+    "prior",
+    "group"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Base offense",
+     "cite": "(e)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "The material came from a critical infrastructure facility",
+     "cite": "(f)(1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "A prior conviction under this section, or a prior theft, criminal mischief, conspiracy, or Ch. 71 conviction involving copper or brass",
+     "cite": "(f)(2)(A)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "F3",
+     "when": "Conspiracy or organized criminal activity (Ch. 71) involving copper or brass in connection with the offense",
+     "cite": "(f)(2)(C)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Possessed a firearm during the offense",
+     "cite": "(f)(2)(D)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-31.22",
+   "mentalNote": ""
+  },
+  {
+   "sec": "31.23",
+   "name": "Real Property Theft",
+   "summary": "Brings about (or attempts) a transfer of real property or an interest in it without the owner's consent and with intent to deprive; or sells, transfers, or encumbers real property in exchange for a benefit, without the benefit owner's consent and with intent to deprive.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "Intent to deprive the owner.",
+   "tags": [
+    "real-property",
+    "value",
+    "elderly",
+    "disabled",
+    "nonprofit",
+    "deception"
+   ],
+   "grades": [
+    {
+     "lvl": "F2",
+     "when": "Transfer of the property: market value under $300,000",
+     "cite": "(c)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Transfer of the property: market value $300,000 or more",
+     "cite": "(c)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Sale or encumbrance for a benefit: benefit under $30,000",
+     "cite": "(d)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Sale or encumbrance for a benefit: benefit $30,000 to under $150,000",
+     "cite": "(d)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Sale or encumbrance for a benefit: benefit $150,000 or more",
+     "cite": "(d)(3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "+1",
+     "when": "The owner was elderly, disabled, or a nonprofit, or the property was a residence homestead",
+     "cite": "(e)",
+     "kind": "enhancement",
+     "from": [
+      "F3",
+      "F2"
+     ],
+     "note": "The statute applies the increase to every grade in (c) and (d); it does not say what a first-degree grade increases to."
+    }
+   ],
+   "id": "PE-31.23"
+  }
+ ]
+}

@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+<title>Offense Finder — BPOC Study Reference</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/laymans-theme.css">
+<style>
+  main{max-width:1000px;}
+  /* level colors: same family as the Ch. 15 offense ladders, Class C lightest to Capital darkest */
+  :root{--lv-TM:#5E6E80; --lv-C:#A39C86; --lv-B:#7B7660; --lv-A:#9B7E32; --lv-SJF:#B4712E; --lv-F3:#A6472E; --lv-F2:#8A3A26; --lv-F1:#6E2E1F; --lv-CAP:#2E1510;}
+
+  .search-row{display:flex; gap:10px; margin-top:14px; position:relative; flex-wrap:wrap;}
+  .search-wrap{flex:1 1 300px; position:relative;}
+  .search-wrap input{width:100%; box-sizing:border-box; font-family:'IBM Plex Sans',sans-serif; font-size:15px; padding:11px 14px 11px 38px; border-radius:9px; border:1px solid rgba(255,255,255,0.25); background:rgba(255,255,255,0.08); color:#F3EFE4;}
+  .search-wrap input::placeholder{color:#B9B19C;}
+  .search-wrap .icon{position:absolute; left:12px; top:50%; transform:translateY(-50%); font-size:15px; opacity:0.8;}
+  .hero select{max-width:100%; box-sizing:border-box; font-family:'IBM Plex Sans',sans-serif; font-size:13.5px; padding:10px 12px; border-radius:9px; border:1px solid rgba(255,255,255,0.25); background:rgba(255,255,255,0.08); color:#F3EFE4;}
+  .hero select option{color:#221F19;}
+
+  .filters{background:#fff; border:1px solid var(--rule); border-radius:12px; padding:12px 14px; margin:0 0 14px;}
+  .frow{display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin:4px 0;}
+  .flabel{font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink-soft); min-width:96px;}
+  .fchip{font-family:'IBM Plex Sans',sans-serif; font-size:12.5px; font-weight:600; padding:5px 11px; border-radius:999px; border:1px solid var(--rule); background:#fff; color:var(--ink); cursor:pointer; line-height:1.2;}
+  .fchip:hover{border-color:var(--brass);}
+  .fchip.on{background:var(--navy); border-color:var(--navy); color:#F3EFE4;}
+  .fchip.lv{border-width:2px;}
+  .fchip.lv.on{color:#fff;}
+  .fchip .n{font-family:'IBM Plex Mono',monospace; font-size:10.5px; opacity:0.75; margin-left:3px;}
+  .fchip.empty{opacity:0.45;}
+  details.more{margin-top:6px; border-top:1px dashed var(--rule); padding-top:6px;}
+  details.more summary{cursor:pointer; font-family:'IBM Plex Mono',monospace; font-size:11px; font-weight:700; letter-spacing:0.06em; color:var(--navy);}
+  .tgroup{margin:6px 0 2px;}
+  .tgroup .flabel{display:block; margin-bottom:3px;}
+  .status{display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; margin:0 0 10px; font-size:13px; color:var(--ink-soft);}
+  .status button{font-family:'IBM Plex Mono',monospace; font-size:11.5px; font-weight:600; color:var(--navy); background:#fff; border:1px solid var(--rule); border-radius:7px; padding:5px 11px; cursor:pointer;}
+  .lvdesc{background:var(--paper-dim); border:1px solid var(--rule); border-radius:9px; padding:8px 12px; margin:0 0 12px; font-size:13px;}
+  .lvdesc b{color:var(--navy);}
+
+  .pill{display:inline-block; font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:700; color:#fff; padding:2px 7px; border-radius:6px; white-space:nowrap; vertical-align:1px;}
+  .pill.up{background:#fff; color:var(--navy); border:1px dashed var(--navy);}
+
+  .ocard{background:#fff; border:1px solid var(--rule); border-radius:12px; padding:12px 16px 12px; margin:0 0 12px;}
+  .ohead{display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 10px;}
+  .ohead .sec{font-family:'IBM Plex Mono',monospace; font-weight:700; font-size:13px; color:var(--brass); text-decoration:none; border-bottom:1px dotted var(--brass);}
+  .ohead h3{margin:0; font-family:'IBM Plex Serif',serif; font-size:17px; color:var(--navy); flex:1 1 300px;}
+  .ohead .span{display:flex; gap:3px; align-items:center;}
+  .osum{font-size:13.6px; line-height:1.55; margin:6px 0 6px;}
+  .ometa{display:flex; flex-wrap:wrap; gap:4px 6px; align-items:center; font-size:12px; margin:0 0 8px;}
+  .mtag{font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:700; letter-spacing:0.04em; text-transform:uppercase; color:var(--navy); background:var(--paper-dim); border-radius:6px; padding:2px 7px;}
+  .pun{display:inline-block; font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:700; color:var(--navy); background:var(--paper-dim); border:1px solid var(--rule); border-radius:6px; padding:0 6px; margin-left:4px; white-space:normal; display:inline;}
+  .ometa .lesser{font-size:11.5px; font-style:italic; color:var(--ink-soft);}
+  .mhint{font-size:11.5px; color:var(--ink-soft); font-style:italic; flex-basis:100%;}
+  .hidden-n{font-size:11.5px; color:var(--ink-soft); font-style:italic; margin:4px 0 0;}
+  .mtag.none{background:#fff; border:1px dashed var(--navy);}
+  .mnote{font-size:12.4px; color:var(--ink-soft); margin:-2px 0 8px; line-height:1.45;}
+
+  .grades{display:grid; gap:4px; margin:4px 0 2px;}
+  .gline{display:grid; grid-template-columns:70px 1fr auto; gap:8px; align-items:start; font-size:13.4px; line-height:1.45; padding:4px 6px; border-radius:7px;}
+  .gline:nth-child(even){background:var(--paper);}
+  .gline .pill{justify-self:start; margin-top:1px;}
+  .gline > span{min-width:0; overflow-wrap:anywhere;}
+  .gline .cite{font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--ink-soft); white-space:nowrap; text-decoration:none;}
+  .gline .cite:hover{color:var(--brass);}
+  .gline .via{display:block; font-size:11.5px; color:var(--ink-soft); font-style:italic;}
+  .gline .gnote{display:block; font-size:11.5px; color:var(--ink-soft);}
+  .enh-h{font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink-soft); margin:8px 0 2px;}
+  .onote{font-size:12.4px; color:var(--ink-soft); margin:6px 0 0; line-height:1.45;}
+  mark{background:#F3DFA6; color:inherit; padding:0 1px; border-radius:2px;}
+
+  .rules{background:var(--paper-dim); border:1px solid var(--rule); border-radius:12px; padding:12px 16px; margin:18px 0 6px;}
+  .rules h3{margin:0 0 6px; font-family:'IBM Plex Serif',serif; font-size:16px; color:var(--navy);}
+  .rules dl{margin:0; display:grid; grid-template-columns:150px 1fr; gap:6px 12px; font-size:13.2px; line-height:1.5;}
+  .rules dt{font-weight:600; color:var(--navy);}
+  .rules dt a{font-family:'IBM Plex Mono',monospace; font-size:11.5px; color:var(--brass);}
+  .rules dd{margin:0;}
+  .empty-box{background:#fff; border:1px dashed var(--rule); border-radius:12px; padding:18px; text-align:center; color:var(--ink-soft);}
+  .legend{font-size:12.5px;}
+  .legend table{width:100%; border-collapse:collapse; margin-top:6px;}
+  .legend td{padding:4px 6px; border-bottom:1px solid var(--rule);}
+
+  @media (max-width:640px){
+    .flabel{min-width:0; width:100%;}
+    .gline{grid-template-columns:62px 1fr; }
+    .gline .cite{grid-column:2; justify-self:start;}
+    .rules dl{grid-template-columns:1fr;}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-top">
+    <div>
+      <p class="hero-eyebrow">Fort Worth PD Academy · BPOC Study Reference</p>
+      <h1>Offense Finder</h1>
+      <p class="sub">Filter offenses by classification, culpable mental state, and what was involved. Pick a level to see only the value bracket or circumstance that puts each offense there. Every line cites the subsection it comes from.</p>
+    </div>
+    <a class="back" href="index.html">&larr; Hub</a>
+  </div>
+  <div class="search-row">
+    <div class="search-wrap"><span class="icon">&#128269;</span>
+      <input id="q" type="search" placeholder='Search names, elements, and circumstances (e.g. "firearm", "copper", "rental")' autocomplete="off">
+    </div>
+    <select id="src" aria-label="Which offenses to search"></select>
+  </div>
+</header>
+
+<main>
+  <div class="filters" id="filters">
+    <div class="frow" id="lvRow"><span class="flabel">Level</span></div>
+    <div class="frow" id="mRow"><span class="flabel">Mental state</span></div>
+    <details class="more" id="more"><summary>What was involved &mdash; victim, property, circumstances</summary><div id="tagGroups"></div></details>
+  </div>
+  <div class="status"><span id="count"></span><span><button type="button" id="clear">Clear filters</button></span></div>
+  <div id="lvdesc"></div>
+  <div id="results"><div class="empty-box">Loading&hellip;</div></div>
+  <div id="rules"></div>
+  <details class="rules legend"><summary><b>Punishment ranges (Penal Code Ch. 12)</b></summary><table id="legend"></table></details>
+</main>
+
+<footer>Offense Finder &middot; Built from the site's Texas Codes copy and checked with tools/check_offenses.py &middot; Study aid only &mdash; always verify against current statute &middot; Built for study purposes by and for the FWPD Academy class</footer>
+
+<script>
+/* Data: assets/offenses/index.json lists the datasets (one file per chapter or offense group).
+   Grade line: {lvl, when, cite, kind, m?, pun?, note?}. A "+1" line is an enhancement: one level higher than any of its "from" levels.
+   m: the mental states that grade applies to (hidden when a different mental state is filtered). pun: special punishment term. */
+const DIR = 'assets/offenses/';
+let IDX = null, LEVELS = [], LVL = {}, TAGS = {}, OFF = [], RULES = [];
+const st = {lvl:'', q:'', m:new Set(), t:new Set(), src:''};
+
+function esc(s){ return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function words(q){ return q.toLowerCase().split(/\s+/).filter(Boolean); }
+function hl(text, ws){
+  let h = esc(text);
+  ws.forEach(w => { if(w.length < 3) return; h = h.replace(new RegExp('(' + esc(w).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi'), '<mark>$1</mark>'); });
+  return h;
+}
+function pill(lvl, label){ return `<span class="pill" style="background:var(--lv-${lvl})" title="${esc(LVL[lvl].name)}">${esc(label || LVL[lvl].short)}</span>`; }
+function nextLevel(l){ const i = LEVELS.findIndex(x => x.id === l); return i >= 0 && i < LEVELS.length - 1 ? LEVELS[i + 1].id : null; }
+function secUrl(o, sec){ return `codes.html?code=${o.code}&sec=${encodeURIComponent(sec || o.sec)}`; }
+const NO_MENTAL = 'The statute names no culpable mental state. Under PC 6.02(b)-(c) one is still required unless the definition plainly dispenses with it, and intent, knowledge, or recklessness suffices.';
+const CODE_LABEL = {PE: 'PC', HS: 'HSC', TN: 'TC', CR: 'CCP', AG: 'AG', GO: 'GO'};
+
+/* a grade line tied to particular mental states drops out when the mental-state filter excludes them */
+/* Mental-state filter, PC 6.02(d)-(e): states rank intentional > knowing > reckless > criminal negligence, and proof of a
+   higher state proves a lower one. So selecting a state shows everything requiring that state or a lower one.
+   With several selected, the highest one sets the bar. */
+let M_RANK = {};
+function proven(list){
+  if(!st.m.size || !list || !list.length) return true;
+  const top = Math.min(...[...st.m].map(m => M_RANK[m]));
+  return list.some(m => M_RANK[m] >= top);
+}
+function exact(list){ return !st.m.size || !list || !list.length || list.some(m => st.m.has(m)); }
+const LESSER = 'Requires a lower mental state than the one selected; proof of the higher state proves it (PC 6.02(e)).';
+function gradeOk(g){ return proven(g.m); }
+/* which grade lines put an offense at level L (direct grades, then enhancements landing on L) */
+function linesAt(o, L){
+  const direct = o.grades.filter(g => g.lvl === L && gradeOk(g));
+  const up = o.grades.filter(g => g.lvl === '+1' && gradeOk(g) && (g.from || []).some(f => nextLevel(f) === L));
+  return {direct, up};
+}
+function levelSpan(o){
+  const idx = o.grades.filter(g => g.lvl !== '+1').map(g => LEVELS.findIndex(x => x.id === g.lvl));
+  let max = Math.max(...idx);
+  o.grades.filter(g => g.lvl === '+1').forEach(g => (g.from || []).forEach(f => { const n = LEVELS.findIndex(x => x.id === nextLevel(f)); if(n > max) max = n; }));
+  return [LEVELS[Math.min(...idx)].id, LEVELS[max].id];
+}
+function haystack(o){
+  return [o.sec, o.name, o.summary, o.mentalNote, o.mental.length ? '' : 'no mental state stated', o.note || '', ...o.tags.map(t => TAGS[t] ? TAGS[t].label : t),
+          ...o.grades.map(g => g.when + ' ' + (g.note || ''))].join(' • ').toLowerCase();
+}
+
+function matches(o){
+  if(st.src && o.ds !== st.src) return false;
+  if(st.lvl){ const r = linesAt(o, st.lvl); if(!r.direct.length && !r.up.length) return false; }
+  // an offense whose statute names no culpable mental state (mental: []) matches any mental-state filter:
+  // under PC 6.02(b)-(c) one is still required, and intent, knowledge, or recklessness suffices
+  if(!proven(o.mental)) return false;
+  for(const t of st.t) if(!o.tags.includes(t)) return false;
+  const ws = words(st.q);
+  if(ws.length){ const h = o._hay; if(!ws.every(w => h.includes(w))) return false; }
+  return true;
+}
+
+function gradeLine(o, g, ws, via){
+  const sec = g.sec || o.sec;   // an enhancement can live in another section (e.g. HSC 481.134 drug-free zones)
+  const cite = `<a class="cite" href="${secUrl(o, sec)}" target="bpoc-codes" title="Open ${esc(o.code)} ${esc(sec)} in Texas Codes">${esc(sec)}${esc((g.cite || '').replace(/#\d+/, ''))}${/#(\d+)/.test(g.cite || '') ? ` <span title="The Legislature enacted more than one version of this subsection">v${(g.cite.match(/#(\d+)/))[1]}</span>` : ''}</a>`;
+  const lv = g.lvl === '+1' ? `<span class="pill up" title="One level higher">+1</span>` : pill(g.lvl);
+  return `<div class="gline">${lv}<span>${hl(g.when, ws)}${g.pun ? `<span class="pun" title="Punishment set by this subsection">${esc(g.pun)}</span>` : ''}${via ? `<span class="via">${via}</span>` : ''}${!exact(g.m) ? `<span class="via">${LESSER}</span>` : ''}${g.note ? `<span class="gnote">${esc(g.note)}</span>` : ''}</span>${cite}</div>`;
+}
+
+function card(o){
+  const ws = words(st.q);
+  const [lo, hi] = levelSpan(o);
+  let body = '';
+  if(st.lvl){
+    const {direct, up} = linesAt(o, st.lvl);
+    body += `<div class="grades">${direct.map(g => gradeLine(o, g, ws)).join('')}${up.map(g => {
+      const froms = g.from.filter(f => nextLevel(f) === st.lvl).map(f => LVL[f].name).join(', ');
+      return gradeLine(o, g, ws, `Increases a ${froms} to ${LVL[st.lvl].name}`);
+    }).join('')}</div>`;
+  } else {
+    const base = o.grades.filter(g => g.lvl !== '+1' && gradeOk(g));
+    const enh = o.grades.filter(g => g.lvl === '+1' && gradeOk(g));
+    base.sort((a, b) => LEVELS.findIndex(x => x.id === a.lvl) - LEVELS.findIndex(x => x.id === b.lvl));
+    body += `<div class="grades">${base.map(g => gradeLine(o, g, ws)).join('')}</div>`;
+    const nh = o.grades.length - base.length - enh.length;
+    if(nh) body += `<p class="hidden-n">${nh} grade${nh === 1 ? '' : 's'} needing a higher mental state hidden by the mental-state filter.</p>`;
+    if(enh.length){
+      body += `<div class="enh-h">One level higher if&hellip;</div><div class="grades">${enh.map(g =>
+        gradeLine(o, g, ws, 'Applies to ' + g.from.map(f => LVL[f].short).join(', ') + ' grades')).join('')}</div>`;
+    }
+  }
+  return `<article class="ocard" id="${esc(o.id)}">
+    <div class="ohead"><a class="sec" href="${secUrl(o)}" target="bpoc-codes" title="Open in Texas Codes">${esc(CODE_LABEL[o.code] || o.code)} ${esc(o.sec)}</a>
+      <h3>${hl(o.name, ws)}</h3><span class="span">${pill(lo)}${lo !== hi ? '<span>&ndash;</span>' + pill(hi) : ''}</span></div>
+    <p class="osum">${hl(o.summary, ws)}</p>
+    <div class="ometa">${o.mental.length ? o.mental.map(m => `<span class="mtag">${esc(m)}</span>`).join('') : `<span class="mtag none" title="The statute doesn't name a culpable mental state (PC 6.02(b)-(c)). Shown under every mental-state filter.">No mental state stated</span>`}${!exact(o.mental) ? `<span class="lesser">${LESSER}</span>` : ''}</div>
+    ${o.mentalNote ? `<p class="mnote">${hl(o.mentalNote, ws)}</p>` : ''}
+    ${body}
+    ${o.note ? `<p class="onote">${esc(o.note)}</p>` : ''}
+  </article>`;
+}
+
+function render(){
+  const list = OFF.filter(matches);
+  // chip counts reflect the other filters, so an empty chip means "nothing more to find there"
+  const save = {lvl: st.lvl};
+  document.querySelectorAll('#lvRow .fchip').forEach(b => {
+    const L = b.dataset.lvl; st.lvl = L; const n = L ? OFF.filter(matches).length : null; st.lvl = save.lvl;
+    if(L){ b.querySelector('.n').textContent = n; b.classList.toggle('empty', !n); }
+    b.classList.toggle('on', (L || '') === st.lvl);
+    if(L){ b.style.background = b.classList.contains('on') ? `var(--lv-${L})` : '#fff'; b.style.color = b.classList.contains('on') ? '#fff' : 'var(--ink)'; }
+  });
+  document.querySelectorAll('#mRow .fchip').forEach(b => b.classList.toggle('on', st.m.has(b.dataset.m)));
+  document.getElementById('mhint').hidden = !st.m.size;
+  document.querySelectorAll('#tagGroups .fchip').forEach(b => {
+    const t = b.dataset.t, on = st.t.has(t);
+    b.classList.toggle('on', on);
+    if(!on){ st.t.add(t); const n = OFF.filter(matches).length; st.t.delete(t); b.querySelector('.n').textContent = n; b.classList.toggle('empty', !n); }
+    else b.querySelector('.n').textContent = '';
+  });
+  const nf = (st.lvl ? 1 : 0) + st.m.size + st.t.size + (st.q.trim() ? 1 : 0);
+  document.getElementById('count').textContent = `${list.length} offense${list.length === 1 ? '' : 's'}` + (nf ? ' match' : '') +
+    (st.t.size ? ` · involving ${[...st.t].map(t => TAGS[t].label).join(' + ')}` : '');
+  document.getElementById('lvdesc').innerHTML = st.lvl ? `<div class="lvdesc">${pill(st.lvl)} <b>${esc(LVL[st.lvl].name)}</b> &mdash; ${esc(LVL[st.lvl].range)} (${esc(LVL[st.lvl].cite)}). Each offense shows only what makes it ${esc(LVL[st.lvl].name.toLowerCase())}.</div>` : '';
+  document.getElementById('results').innerHTML = list.length ? list.map(card).join('') :
+    `<div class="empty-box">No offenses match these filters. Remove a filter, or try a different word.</div>`;
+  const shownDs = new Set(list.map(o => o.ds));
+  document.getElementById('rules').innerHTML = RULES.filter(r => shownDs.has(r.ds) && r.rules.length).map(r =>
+    `<section class="rules"><h3>Rules that apply across ${esc(r.title)}</h3><dl>${r.rules.map(x =>
+      `<dt>${esc(x.title)} <a href="codes.html?code=${r.code}&sec=${encodeURIComponent(x.sec)}" target="bpoc-codes">${esc(x.sec)}</a></dt><dd>${esc(x.text)}</dd>`).join('')}</dl></section>`).join('');
+  writeUrl();
+}
+
+function writeUrl(){
+  const p = new URLSearchParams();
+  if(st.lvl) p.set('lvl', st.lvl);
+  if(st.q.trim()) p.set('q', st.q.trim());
+  if(st.m.size) p.set('m', [...st.m].join(','));
+  if(st.t.size) p.set('t', [...st.t].join(','));
+  if(st.src) p.set('src', st.src);
+  history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : ''));
+}
+function readUrl(){
+  const p = new URLSearchParams(location.search);
+  st.lvl = LVL[p.get('lvl')] ? p.get('lvl') : '';
+  st.q = p.get('q') || '';
+  (p.get('m') || '').split(',').filter(Boolean).forEach(m => st.m.add(m));
+  (p.get('t') || '').split(',').filter(t => TAGS[t]).forEach(t => st.t.add(t));
+  st.src = p.get('src') || '';
+}
+
+async function init(){
+  IDX = await fetch(DIR + 'index.json', {cache:'no-cache'}).then(r => r.json());
+  LEVELS = IDX.levels; LEVELS.forEach(l => LVL[l.id] = l);
+  IDX.tagGroups.forEach(g => g.tags.forEach(t => TAGS[t.id] = t));
+  const sets = await Promise.all(IDX.datasets.map(d => fetch(DIR + d.file, {cache:'no-cache'}).then(r => r.json()).then(x => ({d, x}))));
+  sets.forEach(({d, x}) => {
+    RULES.push({ds: d.id, code: x.code, title: x.title, rules: x.rules || []});
+    x.offenses.forEach(o => { o.code = o.code || x.code; o.ds = d.id; o.mentalNote = o.mentalNote || (o.mental.length ? '' : NO_MENTAL); o._hay = haystack(o); OFF.push(o); });
+  });
+  readUrl();
+
+  const lvRow = document.getElementById('lvRow');
+  lvRow.insertAdjacentHTML('beforeend', `<button type="button" class="fchip" data-lvl="">All levels</button>` +
+    LEVELS.map(l => `<button type="button" class="fchip lv" data-lvl="${l.id}" style="border-color:var(--lv-${l.id})" title="${esc(l.name)}: ${esc(l.range)}">${esc(l.short)}<span class="n"></span></button>`).join(''));
+  lvRow.addEventListener('click', e => { const b = e.target.closest('.fchip'); if(!b) return; st.lvl = b.dataset.lvl === st.lvl ? '' : b.dataset.lvl; render(); });
+
+  const mRow = document.getElementById('mRow');
+  IDX.mental.forEach((m, i) => M_RANK[m.id] = i);   // index.json lists them highest to lowest (PC 6.02(d))
+  mRow.insertAdjacentHTML('beforeend', IDX.mental.map(m => `<button type="button" class="fchip" data-m="${esc(m.id)}">${esc(m.label)}</button>`).join('') +
+    `<span class="mhint" id="mhint" hidden>Also shows offenses and grades requiring a lower mental state &mdash; proof of a higher state proves a lower one (PC 6.02(e)).</span>`);
+  mRow.addEventListener('click', e => { const b = e.target.closest('.fchip'); if(!b) return; const m = b.dataset.m; st.m.has(m) ? st.m.delete(m) : st.m.add(m); render(); });
+
+  const used = new Set(OFF.flatMap(o => o.tags));
+  document.getElementById('tagGroups').innerHTML = IDX.tagGroups.map(g => {
+    const ts = g.tags.filter(t => used.has(t.id));
+    return ts.length ? `<div class="tgroup"><span class="flabel">${esc(g.label)}</span><div class="frow">${ts.map(t =>
+      `<button type="button" class="fchip" data-t="${esc(t.id)}">${esc(t.label)}<span class="n"></span></button>`).join('')}</div></div>` : '';
+  }).join('');
+  document.getElementById('tagGroups').addEventListener('click', e => { const b = e.target.closest('.fchip'); if(!b) return; const t = b.dataset.t; st.t.has(t) ? st.t.delete(t) : st.t.add(t); render(); });
+  if(st.t.size) document.getElementById('more').open = true;
+
+  const src = document.getElementById('src');
+  src.innerHTML = `<option value="">All sources</option>` + IDX.datasets.map(d => `<option value="${esc(d.id)}">${esc(d.label)}</option>`).join('');
+  src.value = st.src; src.addEventListener('change', () => { st.src = src.value; render(); });
+  const q = document.getElementById('q'); q.value = st.q;
+  let t = null; q.addEventListener('input', () => { clearTimeout(t); t = setTimeout(() => { st.q = q.value; render(); }, 150); });
+  document.getElementById('clear').onclick = () => { st.lvl = ''; st.q = ''; q.value = ''; st.m.clear(); st.t.clear(); render(); };
+  document.getElementById('legend').innerHTML = LEVELS.map(l => `<tr><td>${pill(l.id)}</td><td><b>${esc(l.name)}</b></td><td>${esc(l.range)}</td><td>${esc(l.cite)}</td></tr>`).join('');
+  render();
+}
+init().catch(err => { document.getElementById('results').innerHTML = `<div class="empty-box"><b>Couldn't load the offense data.</b> ${esc(err.message)}</div>`; });
+</script>
+<script src="assets/site-nav.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+{
+ "code": "TN",
+ "ch": "544",
+ "title": "Transportation Code Chapter 544 — Traffic Signs, Signals, and Markings",
+ "rules": [],
+ "offenses": [
+  {
+   "sec": "544.004",
+   "name": "Failure to Comply with Traffic-Control Device",
+   "summary": "Fails to obey an official traffic-control device (sign, signal, or marking) unless directed otherwise by an officer or flagger, or operating an emergency vehicle under its exceptions.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "id": "TN-544.004"
+  },
+  {
+   "sec": "544.005",
+   "name": "Interference with Traffic-Control Device or Railroad Sign",
+   "summary": "Without lawful authority, alters, damages, knocks down, or removes (or attempts to) a traffic-control device or railroad sign or signal, or its inscription or insignia.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "property-damage"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "id": "TN-544.005"
+  },
+  {
+   "sec": "544.0055",
+   "name": "Traffic-Control Signal Preemption Device",
+   "summary": "Uses, sells, offers for sale, buys, or possesses for use or sale a device designed to interfere with or change a traffic signal (e.g. an emergency-vehicle signal changer). Possession creates a presumption of possession for use or sale.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "vehicle",
+    "electronic"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Any violation",
+     "cite": "(d)",
+     "kind": "base"
+    }
+   ],
+   "note": "Exceptions for authorized users such as emergency vehicles are in 544.0055(e).",
+   "id": "TN-544.0055"
+  },
+  {
+   "sec": "544.007",
+   "name": "Disregarding a Traffic-Control Signal (Red Light)",
+   "summary": "Fails to obey a traffic signal: proceeding on red (other than a permitted turn after stopping and yielding), failing to yield on green or a green arrow, or entering on yellow unlawfully.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    },
+    {
+     "lvl": "TM",
+     "when": "Failure to yield caused a collision in which someone other than the driver suffered bodily injury",
+     "cite": "(1)",
+     "kind": "circumstance",
+     "sec": "542.4045",
+     "pun": "fine $500–$2,000"
+    },
+    {
+     "lvl": "TM",
+     "when": "Failure to yield caused a collision in which someone other than the driver suffered serious bodily injury",
+     "cite": "(2)",
+     "kind": "circumstance",
+     "sec": "542.4045",
+     "pun": "fine $1,000–$4,000"
+    }
+   ],
+   "id": "TN-544.007"
+  },
+  {
+   "sec": "544.010",
+   "name": "Stop Sign and Yield Sign Violation",
+   "summary": "Fails to stop at a stop sign at the marked stop line (or before the crosswalk or intersection), or, at a yield sign, fails to slow or stop as safety requires.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    },
+    {
+     "lvl": "TM",
+     "when": "Failure to yield caused a collision in which someone other than the driver suffered bodily injury",
+     "cite": "(1)",
+     "kind": "circumstance",
+     "sec": "542.4045",
+     "pun": "fine $500–$2,000"
+    },
+    {
+     "lvl": "TM",
+     "when": "Failure to yield caused a collision in which someone other than the driver suffered serious bodily injury",
+     "cite": "(2)",
+     "kind": "circumstance",
+     "sec": "542.4045",
+     "pun": "fine $1,000–$4,000"
+    }
+   ],
+   "id": "TN-544.010"
+  }
+ ]
+}

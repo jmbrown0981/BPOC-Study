@@ -1,0 +1,519 @@
+{
+ "code": "PE",
+ "ch": "46",
+ "title": "Penal Code Chapter 46 — Weapons",
+ "rules": [
+  {
+   "sec": "46.01",
+   "title": "Weapon definitions",
+   "text": "\"Handgun\": a firearm designed to be fired with one hand. \"Location-restricted knife\": a blade over 5½ inches. \"Club\": an instrument designed to inflict serious injury by striking (blackjack, nightstick, mace, tomahawk). \"Firearm\": a device designed to expel a projectile using explosion or burning, excluding antiques and certain replicas."
+  },
+  {
+   "sec": "46.15",
+   "title": "Nonapplicability",
+   "text": "46.02 and 46.03 don't apply to peace officers, parole and community supervision officers, qualified retired officers, licensed judges and prosecutors, and others listed in 46.15(a). 46.02 also doesn't apply to someone traveling, hunting or fishing, on duty as military, a commissioned security officer on duty, and others listed in 46.15(b)."
+  },
+  {
+   "sec": "46.035",
+   "title": "Former license-holder section",
+   "text": "46.035 (unlawful carrying by a license holder) was repealed in 2023; its rules now appear in 46.03(a-2)–(a-4) and Government Code 411."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "46.02",
+   "name": "Unlawful Carrying Weapons",
+   "summary": "Intentionally, knowingly, or recklessly carries a handgun while under 21 or within five years of a conviction for bodily-injury assault, deadly conduct, terroristic threat, or disorderly conduct by firing or displaying a gun, when not on own premises or in/en route to own vehicle (a); carries a handgun in own vehicle in plain view (unless 21+ or licensed and holstered), while engaged in criminal activity, or while prohibited from possessing a firearm (a-1); a person under 18 carries a location-restricted knife off premises and unsupervised (a-4); intentionally displays a handgun in plain view in a public place, unless holstered (a-5); carries a handgun while intoxicated off own property (a-6); or carries a handgun while prohibited under 46.04 (a-7).",
+   "mental": [
+    "intentionally",
+    "knowingly",
+    "recklessly"
+   ],
+   "mentalNote": "(a), (a-1), (a-4), (a-7): intentionally, knowingly, or recklessly. (a-5): intentionally displays. (a-6) names none.",
+   "tags": [
+    "firearm",
+    "weapon",
+    "vehicle",
+    "child",
+    "intoxication",
+    "public-place",
+    "prior",
+    "school-zone"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Person under 18 carrying a location-restricted knife — 46.02(a-4)",
+     "cite": "(d)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "A",
+     "when": "Any other subsection — underage or recently convicted carry, vehicle carry violations, displaying in public, carrying while intoxicated",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "Carrying while prohibited by 46.04(b) or (c) (family-violence assault conviction, or subject to a protective order) — 46.02(a-7)",
+     "cite": "(e)(2)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F2",
+     "when": "Carrying while a felon prohibited by 46.04(a) — 46.02(a-7) — minimum 5 years",
+     "cite": "(e)(1)",
+     "kind": "circumstance",
+     "pun": "minimum 5 years"
+    },
+    {
+     "lvl": "+1",
+     "when": "Within 300 feet of a school, or at an official school function or UIL event, and the actor knew it",
+     "cite": "(a)",
+     "sec": "46.11",
+     "kind": "enhancement",
+     "match": "next highest category",
+     "from": [
+      "C",
+      "A",
+      "F3",
+      "F2"
+     ]
+    }
+   ],
+   "id": "PE-46.02"
+  },
+  {
+   "sec": "46.03",
+   "name": "Places Weapons Prohibited",
+   "summary": "Intentionally, knowingly, or recklessly possesses or goes with a firearm, location-restricted knife, club, or prohibited weapon: at a school or college (and school buses, events); a polling place; a court; a racetrack; an airport secured area; near an execution site on execution day; a 51% bar; a high school, college, or pro sporting event; a correctional or civil commitment facility; a hospital or nursing facility; a mental hospital; an amusement park; or a noticed open government meeting. License holders also may not intentionally display a visible handgun in plain view in certain places (a-2), or carry on private college campuses or prohibited areas of public campuses that gave notice (a-3), (a-4).",
+   "mental": [
+    "intentionally",
+    "knowingly",
+    "recklessly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "firearm",
+    "weapon",
+    "school",
+    "custody",
+    "government",
+    "alcohol",
+    "public-place",
+    "school-zone"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Location-restricted knife, anywhere other than a school",
+     "cite": "(g-1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "A",
+     "when": "Sporting event (a)(8), civil commitment facility (a)(10), hospital or nursing facility (a)(11), amusement park (a)(13), or license-holder violations (a-2)–(a-4)",
+     "cite": "(g-2)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Base offense — school, polling place, court, racetrack, airport, execution site, 51% bar, correctional facility, mental hospital, or government meeting",
+     "cite": "(g)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "Location-restricted knife at a school or college — (a)(1)",
+     "cite": "(g-1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "+1",
+     "when": "Within 300 feet of a school, or at an official school function or UIL event, and the actor knew it",
+     "cite": "(a)",
+     "sec": "46.11",
+     "kind": "enhancement",
+     "match": "next highest category",
+     "from": [
+      "C",
+      "A",
+      "F3"
+     ],
+     "note": "Doesn't apply to carrying at the school itself under 46.03(a)(1)."
+    }
+   ],
+   "id": "PE-46.03"
+  },
+  {
+   "sec": "46.04",
+   "name": "Unlawful Possession of Firearm",
+   "summary": "A felon possesses a firearm within five years after release from confinement or supervision, or anywhere other than where the person lives after that (a); a criminal street gang member carries a handgun in a vehicle or watercraft (a-1); a person convicted of family-violence Class A assault possesses a firearm within five years after release (b); or a person subject to a protective order or magistrate's order possesses a firearm (c).",
+   "mental": [
+    "intentionally",
+    "knowingly",
+    "recklessly"
+   ],
+   "mentalNote": "46.04(a), (b), (c) name no mental state (PC 6.02 applies); (a-1) is intentionally, knowingly, or recklessly.",
+   "tags": [
+    "firearm",
+    "prior",
+    "family-violence",
+    "group",
+    "vehicle",
+    "government",
+    "school-zone"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Gang member carrying in a vehicle (a-1), family-violence misdemeanant (b), or subject to a protective order (c)",
+     "cite": "(e)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Felon in possession — 46.04(a)",
+     "cite": "(e)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "+1",
+     "when": "Within 300 feet of a school, or at an official school function or UIL event, and the actor knew it",
+     "cite": "(a)",
+     "sec": "46.11",
+     "kind": "enhancement",
+     "match": "next highest category",
+     "from": [
+      "A",
+      "F3"
+     ]
+    }
+   ],
+   "id": "PE-46.04"
+  },
+  {
+   "sec": "46.041",
+   "name": "Unlawful Possession of Metal or Body Armor by Felon",
+   "summary": "A person convicted of a felony possesses metal or body armor (anything designed to protect against bullets or other weapons).",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "prior",
+    "weapon",
+    "school-zone"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "+1",
+     "when": "Within 300 feet of a school, or at an official school function or UIL event, and the actor knew it",
+     "cite": "(a)",
+     "sec": "46.11",
+     "kind": "enhancement",
+     "match": "next highest category",
+     "from": [
+      "F3"
+     ]
+    }
+   ],
+   "id": "PE-46.041"
+  },
+  {
+   "sec": "46.05",
+   "name": "Prohibited Weapons",
+   "summary": "Intentionally or knowingly possesses, manufactures, transports, repairs, or sells an unregistered explosive weapon or machine gun, armor-piercing ammunition, a chemical dispensing device, a zip gun, a tire deflation device, or an improvised explosive device.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "weapon",
+    "firearm",
+    "fire-explosive",
+    "school-zone"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Tire deflation device — 46.05(a)(5)",
+     "cite": "(e)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Any other prohibited weapon",
+     "cite": "(e)",
+     "kind": "base"
+    },
+    {
+     "lvl": "+1",
+     "when": "Within 300 feet of a school, or at an official school function or UIL event, and the actor knew it",
+     "cite": "(a)",
+     "sec": "46.11",
+     "kind": "enhancement",
+     "match": "next highest category",
+     "from": [
+      "SJF",
+      "F3"
+     ]
+    }
+   ],
+   "note": "Explosive weapons and machine guns are covered only if not registered in the National Firearms Registration and Transfer Record (or otherwise exempt).",
+   "id": "PE-46.05"
+  },
+  {
+   "sec": "46.06",
+   "name": "Unlawful Transfer of Certain Weapons",
+   "summary": "Transfers a handgun knowing the recipient intends to use it unlawfully; intentionally or knowingly transfers a firearm, club, or location-restricted knife to a child under 18 (written parental permission is a defense); sells a firearm or ammunition to an intoxicated person; knowingly sells to a felon within five years of release; transfers a handgun to someone known to be under a protective order; knowingly receives a handgun while under a protective order; or, while prohibited, lies on a firearm purchase form.",
+   "mental": [
+    "intentionally",
+    "knowingly",
+    "recklessly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "firearm",
+    "weapon",
+    "child",
+    "intoxication",
+    "prior",
+    "family-violence",
+    "deception",
+    "school-zone"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Base offense",
+     "cite": "(d)",
+     "kind": "base"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Transferring a handgun to a child under 18 — (a)(2)",
+     "cite": "(d)(1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "A prohibited person making a material false statement on a firearm purchase form — (a)(7)",
+     "cite": "(d)(2)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "+1",
+     "when": "Within 300 feet of a school, or at an official school function or UIL event, and the actor knew it",
+     "cite": "(a)",
+     "sec": "46.11",
+     "kind": "enhancement",
+     "match": "next highest category",
+     "from": [
+      "A",
+      "SJF"
+     ]
+    }
+   ],
+   "id": "PE-46.06"
+  },
+  {
+   "sec": "46.08",
+   "name": "Hoax Bombs",
+   "summary": "Knowingly manufactures, sells, buys, transports, or possesses a hoax bomb (a device that looks like an explosive) with intent to make someone believe it is a real explosive or incendiary device, or to cause an emergency response.",
+   "mental": [
+    "knowingly",
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "weapon",
+    "fire-explosive",
+    "deception",
+    "fear-threat",
+    "school-zone"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "+1",
+     "when": "Within 300 feet of a school, or at an official school function or UIL event, and the actor knew it",
+     "cite": "(a)",
+     "sec": "46.11",
+     "kind": "enhancement",
+     "match": "next highest category",
+     "from": [
+      "A"
+     ]
+    }
+   ],
+   "id": "PE-46.08"
+  },
+  {
+   "sec": "46.09",
+   "name": "Components of Explosives",
+   "summary": "Knowingly possesses components of an explosive weapon with intent to combine them into an explosive weapon for use in a criminal endeavor.",
+   "mental": [
+    "knowingly",
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "weapon",
+    "fire-explosive",
+    "school-zone"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "+1",
+     "when": "Within 300 feet of a school, or at an official school function or UIL event, and the actor knew it",
+     "cite": "(a)",
+     "sec": "46.11",
+     "kind": "enhancement",
+     "match": "next highest category",
+     "from": [
+      "F3"
+     ]
+    }
+   ],
+   "id": "PE-46.09"
+  },
+  {
+   "sec": "46.10",
+   "name": "Deadly Weapon in Penal Institution",
+   "summary": "While confined in a penal institution, intentionally, knowingly, or recklessly carries, possesses, or conceals a deadly weapon.",
+   "mental": [
+    "intentionally",
+    "knowingly",
+    "recklessly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "deadly-weapon",
+    "custody",
+    "school-zone"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Any violation",
+     "cite": "(d)",
+     "kind": "base"
+    },
+    {
+     "lvl": "+1",
+     "when": "Within 300 feet of a school, or at an official school function or UIL event, and the actor knew it",
+     "cite": "(a)",
+     "sec": "46.11",
+     "kind": "enhancement",
+     "match": "next highest category",
+     "from": [
+      "F3"
+     ]
+    }
+   ],
+   "id": "PE-46.10"
+  },
+  {
+   "sec": "46.13",
+   "name": "Making a Firearm Accessible to a Child",
+   "summary": "A child (under 17) gains access to a readily dischargeable firearm because the person, with criminal negligence, failed to secure it or left it where the person knew or should have known the child would get it.",
+   "mental": [
+    "criminal negligence"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "firearm",
+    "child",
+    "death",
+    "sbi",
+    "school-zone"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Base offense",
+     "cite": "(d)",
+     "kind": "base"
+    },
+    {
+     "lvl": "A",
+     "when": "The child discharges the firearm and causes death or serious bodily injury",
+     "cite": "(e)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "+1",
+     "when": "Within 300 feet of a school, or at an official school function or UIL event, and the actor knew it",
+     "cite": "(a)",
+     "sec": "46.11",
+     "kind": "enhancement",
+     "match": "next highest category",
+     "from": [
+      "C",
+      "A"
+     ]
+    }
+   ],
+   "note": "Affirmative defenses: access supervised by someone over 18 for hunting or sport, lawful defense by the child, the child got access by trespassing, or the actor was engaged in agriculture (46.13(c)).",
+   "id": "PE-46.13"
+  },
+  {
+   "sec": "46.14",
+   "name": "Firearm Smuggling",
+   "summary": "Knowingly engages in the business of transporting or transferring firearms the person knows were acquired illegally, on more than one occasion or for profit.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "firearm",
+    "smuggling",
+    "school-zone"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F2",
+     "when": "Three or more firearms in a single criminal episode",
+     "cite": "(b)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "+1",
+     "when": "Within 300 feet of a school, or at an official school function or UIL event, and the actor knew it",
+     "cite": "(a)",
+     "sec": "46.11",
+     "kind": "enhancement",
+     "match": "next highest category",
+     "from": [
+      "F3",
+      "F2"
+     ]
+    }
+   ],
+   "id": "PE-46.14"
+  }
+ ]
+}

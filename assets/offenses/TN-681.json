@@ -1,0 +1,90 @@
+{
+ "code": "TN",
+ "ch": "681",
+ "title": "Transportation Code Chapter 681 — Privileged Parking (Disabled Parking)",
+ "rules": [],
+ "offenses": [
+  {
+   "sec": "681.011",
+   "name": "Disabled Parking Violation",
+   "summary": "Parks (stands) a vehicle in a space designated for persons with disabilities without disabled plates or a placard; parks with plates or a placard when not authorized (e.g. the person with a disability isn't being transported); or blocks an access aisle, curb ramp, or other accessibility improvement.",
+   "mental": [],
+   "mentalNote": "The statute names no culpable mental state.",
+   "tags": [
+    "vehicle",
+    "parking",
+    "disabled",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "First offense",
+     "cite": "(g)",
+     "kind": "base",
+     "pun": "fine $500–$750"
+    },
+    {
+     "lvl": "TM",
+     "when": "One prior conviction",
+     "cite": "(h)",
+     "kind": "prior",
+     "pun": "fine $550–$800 and 10 hours community service"
+    },
+    {
+     "lvl": "TM",
+     "when": "Two prior convictions",
+     "cite": "(i)",
+     "kind": "prior",
+     "pun": "fine $550–$800 and 20–30 hours community service"
+    },
+    {
+     "lvl": "TM",
+     "when": "Three prior convictions",
+     "cite": "(j)",
+     "kind": "prior",
+     "pun": "fine $800–$1,100 and 30–50 hours community service"
+    },
+    {
+     "lvl": "TM",
+     "when": "Four or more prior convictions",
+     "cite": "(k)",
+     "kind": "prior",
+     "pun": "fine $1,250 and 50 hours community service"
+    }
+   ],
+   "note": "The Legislature passed two versions of the repeat-offense subsections (h)–(j) with slightly different fines and community service hours; the ranges shown are from one version.",
+   "id": "TN-681.011"
+  },
+  {
+   "sec": "681.0111",
+   "name": "Counterfeit or Altered Disabled Parking Placard",
+   "summary": "Without authorization manufactures, sells, or possesses a placard deceptively similar to a disabled parking placard, or alters a genuine one (a); or knowingly parks in a disabled space with a counterfeit or altered placard (b).",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "vehicle",
+    "parking",
+    "disabled",
+    "deception"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Parking with a counterfeit or altered placard — (b)",
+     "cite": "(c)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "A",
+     "when": "Making, selling, possessing, or altering a placard — (a)",
+     "cite": "(c)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "TN-681.0111"
+  }
+ ]
+}

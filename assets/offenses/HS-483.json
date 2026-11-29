@@ -1,0 +1,123 @@
+{
+ "code": "HS",
+ "ch": "483",
+ "title": "Health & Safety Code Chapter 483 — Dangerous Drugs",
+ "rules": [
+  {
+   "sec": "483.001",
+   "title": "Dangerous drug",
+   "text": "A drug or device that is unsafe for self-medication and is not in Schedules I–V or Penalty Groups 1–4 of Chapter 481. It includes anything that bears or must bear \"Rx only,\" \"Caution: federal law prohibits dispensing without prescription,\" or the veterinarian-only legend (483.001(2))."
+  },
+  {
+   "sec": "483.053",
+   "title": "Preparatory offenses",
+   "text": "Penal Code Title 4 (attempt, conspiracy, solicitation) applies to these offenses."
+  },
+  {
+   "sec": "483.071",
+   "title": "Exceptions and burden",
+   "text": "The State doesn't have to negate exceptions in the charging instrument; the defendant must prove an exception, such as a valid prescription."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "483.041",
+   "name": "Possession of Dangerous Drug",
+   "summary": "Possesses a dangerous drug without getting it from a pharmacist filling a prescription or from a practitioner; or possesses a dangerous drug for the purpose of selling it. \"Dangerous drug\": a prescription-only (\"Rx only\") drug or device that isn't a controlled substance.",
+   "mental": [],
+   "tags": [
+    "dangerous-drug",
+    "prescription",
+    "possession"
+   ],
+   "note": "Doesn't apply to pharmacies, practitioners, hospitals, government employees on duty, carriers, and others listed in 483.041(c). Good Samaritan overdose defense applies to possession under (a) (483.041(e)).",
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Possession without a valid prescription",
+     "cite": "(d)",
+     "kind": "base"
+    },
+    {
+     "lvl": "A",
+     "when": "Possession for the purpose of selling",
+     "cite": "(d)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "HS-483.041",
+   "mentalNote": ""
+  },
+  {
+   "sec": "483.042",
+   "name": "Delivery or Offer of Delivery of Dangerous Drug",
+   "summary": "Delivers or offers to deliver a dangerous drug other than a pharmacist filling a valid prescription or a practitioner (or authorized nurse or PA) in the course of practice, with the required label. \"Deliver\": sell, dispense, give away, or supply in any other manner.",
+   "mental": [],
+   "tags": [
+    "dangerous-drug",
+    "prescription",
+    "delivery"
+   ],
+   "note": "An offer to sell must be corroborated by someone other than the person offered, or by evidence other than their statement (483.042(c)).",
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Any delivery or offer to deliver",
+     "cite": "(d)",
+     "kind": "base"
+    }
+   ],
+   "id": "HS-483.042",
+   "mentalNote": ""
+  },
+  {
+   "sec": "483.043",
+   "name": "Manufacture of Dangerous Drug",
+   "summary": "Manufactures a dangerous drug without legal authorization.",
+   "mental": [],
+   "tags": [
+    "dangerous-drug",
+    "manufacture"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Any unauthorized manufacture",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "HS-483.043",
+   "mentalNote": ""
+  },
+  {
+   "sec": "483.045",
+   "name": "Forging or Altering Prescription",
+   "summary": "Forges a prescription or increases the quantity on one; issues a prescription with a forged or fictitious signature; obtains or tries to obtain a dangerous drug with a forged, fictitious, or altered prescription or a fraudulent phone call; or possesses a dangerous drug obtained that way.",
+   "mental": [],
+   "tags": [
+    "dangerous-drug",
+    "prescription",
+    "deception",
+    "possession",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "A",
+     "when": "A prior conviction under Chapter 483",
+     "cite": "(b)",
+     "kind": "prior"
+    }
+   ],
+   "id": "HS-483.045",
+   "mentalNote": ""
+  }
+ ]
+}

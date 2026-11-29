@@ -1,0 +1,407 @@
+{
+ "code": "PE",
+ "ch": "49",
+ "title": "Penal Code Chapter 49 — Intoxication and Alcoholic Beverage Offenses",
+ "rules": [
+  {
+   "sec": "49.01",
+   "title": "Intoxicated",
+   "text": "Not having the normal use of mental or physical faculties by reason of alcohol, a controlled substance, a drug, a dangerous drug, a combination, or any other substance; or having an alcohol concentration of 0.08 or more (per 210 liters of breath, 100 mL of blood, or 67 mL of urine)."
+  },
+  {
+   "sec": "49.11",
+   "title": "No mental state",
+   "text": "Proof of a culpable mental state is not required for Chapter 49 offenses, except open container (49.031)."
+  },
+  {
+   "sec": "49.10",
+   "title": "No defense",
+   "text": "Being entitled to use the alcohol, drug, or other substance (e.g. a prescription) is not a defense."
+  },
+  {
+   "sec": "49.09",
+   "title": "Enhancements",
+   "text": "One prior intoxicated-operation conviction makes DWI, FWI, BWI, or the amusement-ride offense a Class A misdemeanor (minimum 30 days). Two priors, or one prior intoxication manslaughter, make it a third-degree felony — including DWI or BWI with a child passenger."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "49.02",
+   "name": "Public Intoxication",
+   "summary": "Appears in a public place while intoxicated to the degree that the person may endanger the person or another.",
+   "mental": [],
+   "mentalNote": "No culpable mental state is required for Chapter 49 offenses (49.11), except open container (49.031).",
+   "tags": [
+    "intoxication",
+    "alcohol",
+    "public-place"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "note": "A person under 21 is punished as a minor under Alcoholic Beverage Code 106.071 (49.02(e)).",
+   "id": "PE-49.02"
+  },
+  {
+   "sec": "49.031",
+   "name": "Possession of Alcoholic Beverage in Motor Vehicle",
+   "summary": "Knowingly possesses an open container of alcohol in the passenger area of a motor vehicle on a public highway, whether the vehicle is moving, stopped, or parked.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "intoxication",
+    "alcohol",
+    "vehicle"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Any violation",
+     "cite": "(d)",
+     "kind": "base"
+    }
+   ],
+   "note": "Exception: the defendant was a passenger in a bus, taxi, limo, or other vehicle for hire, or in the living quarters of a motor home or RV (49.031(c)).",
+   "id": "PE-49.031"
+  },
+  {
+   "sec": "49.04",
+   "name": "Driving While Intoxicated",
+   "summary": "Is intoxicated while operating a motor vehicle in a public place. \"Intoxicated\": not having the normal use of mental or physical faculties because of alcohol, a drug, or another substance, or having a 0.08 alcohol concentration or more.",
+   "mental": [],
+   "mentalNote": "No culpable mental state is required for Chapter 49 offenses (49.11), except open container (49.031).",
+   "tags": [
+    "intoxication",
+    "alcohol",
+    "vehicle",
+    "prior",
+    "school-zone"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Base offense — minimum 72 hours",
+     "cite": "(b)",
+     "kind": "base",
+     "pun": "minimum 72 hours"
+    },
+    {
+     "lvl": "B",
+     "when": "Open container of alcohol in the driver's immediate possession — minimum 6 days",
+     "cite": "(c)",
+     "kind": "circumstance",
+     "pun": "minimum 6 days"
+    },
+    {
+     "lvl": "A",
+     "when": "Blood, breath, or urine analysis showed 0.15 alcohol concentration or more",
+     "cite": "(d)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Driving in a school crossing zone while the reduced speed limit applies",
+     "cite": "(e)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "A",
+     "when": "One prior conviction for an intoxicated-operation offense (DWI, BWI, FWI, amusement ride, intoxication assault or manslaughter) — minimum 30 days",
+     "cite": "(a)",
+     "kind": "prior",
+     "sec": "49.09",
+     "pun": "minimum 30 days"
+    },
+    {
+     "lvl": "F3",
+     "when": "Two prior intoxicated-operation convictions, or one prior intoxication manslaughter",
+     "cite": "(b)",
+     "kind": "prior",
+     "sec": "49.09"
+    }
+   ],
+   "id": "PE-49.04"
+  },
+  {
+   "sec": "49.045",
+   "name": "Driving While Intoxicated with Child Passenger",
+   "summary": "Is intoxicated while operating a motor vehicle in a public place, with a passenger younger than 15.",
+   "mental": [],
+   "mentalNote": "No culpable mental state is required for Chapter 49 offenses (49.11), except open container (49.031).",
+   "tags": [
+    "intoxication",
+    "alcohol",
+    "vehicle",
+    "child",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "Two prior intoxicated-operation convictions, or one prior intoxication manslaughter",
+     "cite": "(b)",
+     "kind": "prior",
+     "sec": "49.09"
+    }
+   ],
+   "id": "PE-49.045"
+  },
+  {
+   "sec": "49.05",
+   "name": "Flying While Intoxicated",
+   "summary": "Is intoxicated while operating an aircraft.",
+   "mental": [],
+   "mentalNote": "No culpable mental state is required for Chapter 49 offenses (49.11), except open container (49.031).",
+   "tags": [
+    "intoxication",
+    "alcohol",
+    "vehicle",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Base offense — minimum 72 hours",
+     "cite": "(b)",
+     "kind": "base",
+     "pun": "minimum 72 hours"
+    },
+    {
+     "lvl": "A",
+     "when": "One prior conviction for an intoxicated-operation offense (DWI, BWI, FWI, amusement ride, intoxication assault or manslaughter) — minimum 30 days",
+     "cite": "(a)",
+     "kind": "prior",
+     "sec": "49.09",
+     "pun": "minimum 30 days"
+    },
+    {
+     "lvl": "F3",
+     "when": "Two prior intoxicated-operation convictions, or one prior intoxication manslaughter",
+     "cite": "(b)",
+     "kind": "prior",
+     "sec": "49.09"
+    }
+   ],
+   "id": "PE-49.05"
+  },
+  {
+   "sec": "49.06",
+   "name": "Boating While Intoxicated",
+   "summary": "Is intoxicated while operating a watercraft.",
+   "mental": [],
+   "mentalNote": "No culpable mental state is required for Chapter 49 offenses (49.11), except open container (49.031).",
+   "tags": [
+    "intoxication",
+    "alcohol",
+    "vehicle",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Base offense — minimum 72 hours",
+     "cite": "(b)",
+     "kind": "base",
+     "pun": "minimum 72 hours"
+    },
+    {
+     "lvl": "A",
+     "when": "One prior conviction for an intoxicated-operation offense (DWI, BWI, FWI, amusement ride, intoxication assault or manslaughter) — minimum 30 days",
+     "cite": "(a)",
+     "kind": "prior",
+     "sec": "49.09",
+     "pun": "minimum 30 days"
+    },
+    {
+     "lvl": "F3",
+     "when": "Two prior intoxicated-operation convictions, or one prior intoxication manslaughter",
+     "cite": "(b)",
+     "kind": "prior",
+     "sec": "49.09"
+    }
+   ],
+   "id": "PE-49.06"
+  },
+  {
+   "sec": "49.061",
+   "name": "Boating While Intoxicated with Child Passenger",
+   "summary": "Is intoxicated while operating a watercraft with a passenger younger than 15.",
+   "mental": [],
+   "mentalNote": "No culpable mental state is required for Chapter 49 offenses (49.11), except open container (49.031).",
+   "tags": [
+    "intoxication",
+    "alcohol",
+    "vehicle",
+    "child",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "Two prior intoxicated-operation convictions, or one prior intoxication manslaughter",
+     "cite": "(b)",
+     "kind": "prior",
+     "sec": "49.09"
+    }
+   ],
+   "id": "PE-49.061"
+  },
+  {
+   "sec": "49.065",
+   "name": "Assembling or Operating an Amusement Ride While Intoxicated",
+   "summary": "Is intoxicated while operating an amusement ride or assembling a mobile amusement ride.",
+   "mental": [],
+   "mentalNote": "No culpable mental state is required for Chapter 49 offenses (49.11), except open container (49.031).",
+   "tags": [
+    "intoxication",
+    "alcohol",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Base offense — minimum 72 hours",
+     "cite": "(b)",
+     "kind": "base",
+     "pun": "minimum 72 hours"
+    },
+    {
+     "lvl": "B",
+     "when": "Open container of alcohol in immediate possession — minimum 6 days",
+     "cite": "(c)",
+     "kind": "circumstance",
+     "pun": "minimum 6 days"
+    },
+    {
+     "lvl": "A",
+     "when": "One prior conviction for an intoxicated-operation offense (DWI, BWI, FWI, amusement ride, intoxication assault or manslaughter) — minimum 30 days",
+     "cite": "(a)",
+     "kind": "prior",
+     "sec": "49.09",
+     "pun": "minimum 30 days"
+    },
+    {
+     "lvl": "F3",
+     "when": "Two prior intoxicated-operation convictions, or one prior intoxication manslaughter",
+     "cite": "(b)",
+     "kind": "prior",
+     "sec": "49.09"
+    }
+   ],
+   "id": "PE-49.065"
+  },
+  {
+   "sec": "49.07",
+   "name": "Intoxication Assault",
+   "summary": "By accident or mistake, while operating a motor vehicle in a public place, an aircraft, a watercraft, or an amusement ride while intoxicated (or assembling a mobile ride while intoxicated), by reason of that intoxication causes serious bodily injury to another.",
+   "mental": [],
+   "mentalNote": "No culpable mental state is required for Chapter 49 offenses (49.11), except open container (49.031).",
+   "tags": [
+    "intoxication",
+    "alcohol",
+    "vehicle",
+    "sbi",
+    "peace-officer",
+    "protected-worker"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F2",
+     "when": "Serious bodily injury to a firefighter or EMS personnel on duty",
+     "cite": "(b-1)(1)",
+     "kind": "circumstance",
+     "sec": "49.09"
+    },
+    {
+     "lvl": "F2",
+     "when": "Traumatic brain injury resulting in a persistent vegetative state",
+     "cite": "(b-4)",
+     "kind": "circumstance",
+     "sec": "49.09"
+    },
+    {
+     "lvl": "F1",
+     "when": "Serious bodily injury to a peace officer or judge on duty",
+     "cite": "(b-1)(2)",
+     "kind": "circumstance",
+     "sec": "49.09"
+    }
+   ],
+   "id": "PE-49.07"
+  },
+  {
+   "sec": "49.08",
+   "name": "Intoxication Manslaughter",
+   "summary": "Operates a motor vehicle in a public place, an aircraft, a watercraft, or an amusement ride (or assembles a mobile ride) while intoxicated, and by reason of that intoxication causes the death of another by accident or mistake.",
+   "mental": [],
+   "mentalNote": "No culpable mental state is required for Chapter 49 offenses (49.11), except open container (49.031).",
+   "tags": [
+    "intoxication",
+    "alcohol",
+    "vehicle",
+    "death",
+    "peace-officer",
+    "protected-worker",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "F2",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F1",
+     "when": "Caused the death of a peace officer, judge, firefighter, or EMS personnel on duty",
+     "cite": "(b-2)(1)",
+     "kind": "circumstance",
+     "sec": "49.09"
+    },
+    {
+     "lvl": "F1",
+     "when": "Caused the death of more than one person in the same transaction",
+     "cite": "(b-2)(2)",
+     "kind": "circumstance",
+     "sec": "49.09",
+     "note": "S.B. 745 (2025) version of (b-2)."
+    },
+    {
+     "lvl": "F1",
+     "when": "A prior intoxicated-operation conviction, and the actor was in the country in violation of Penal Code Chapter 51 (illegal entry)",
+     "cite": "(b-2)#2(2)",
+     "kind": "prior",
+     "sec": "49.09",
+     "note": "H.B. 2017 (2025) version of (b-2)."
+    }
+   ],
+   "note": "The Legislature passed two versions of 49.09(b-2) in 2025 (S.B. 745 and H.B. 2017); both are shown.",
+   "id": "PE-49.08"
+  }
+ ]
+}
