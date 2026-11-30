@@ -141,7 +141,7 @@ function hl(text, ws){
 }
 function pill(lvl, label){ return `<span class="pill" style="background:var(--lv-${lvl})" title="${esc(LVL[lvl].name)}">${esc(label || LVL[lvl].short)}</span>`; }
 function nextLevel(l){ const i = LEVELS.findIndex(x => x.id === l); return i >= 0 && i < LEVELS.length - 1 ? LEVELS[i + 1].id : null; }
-function secUrl(o, sec){ return `codes.html?code=${o.code}&sec=${encodeURIComponent(sec || o.sec)}`; }
+function secUrl(o, sec){ return `codes.html?code=${o.code}&sec=${encodeURIComponent((sec || o.sec).replace(/#\d+$/, ''))}`; }
 const NO_MENTAL = 'The statute names no culpable mental state. Under PC 6.02(b)-(c) one is still required unless the definition plainly dispenses with it, and intent, knowledge, or recklessness suffices.';
 const CODE_LABEL = {PE: 'PC', HS: 'HSC', TN: 'TC', CR: 'CCP', AG: 'AG', GO: 'GO'};
 
@@ -167,8 +167,10 @@ function linesAt(o, L){
 function levelSpan(o){
   const idx = o.grades.filter(g => g.lvl !== '+1').map(g => LEVELS.findIndex(x => x.id === g.lvl));
   let max = Math.max(...idx);
-  o.grades.filter(g => g.lvl === '+1').forEach(g => (g.from || []).forEach(f => { const n = LEVELS.findIndex(x => x.id === nextLevel(f)); if(n > max) max = n; }));
-  return [LEVELS[Math.min(...idx)].id, LEVELS[max].id];
+  let min = Math.min(...idx);
+  // enhancement targets count too; for offenses graded relative to a predicate (EOCA, terrorism) they set the low end
+  o.grades.filter(g => g.lvl === '+1').forEach(g => (g.from || []).forEach(f => { const n = LEVELS.findIndex(x => x.id === nextLevel(f)); if(n > max) max = n; if(n >= 0 && n < min) min = n; }));
+  return [LEVELS[min].id, LEVELS[max].id];
 }
 function haystack(o){
   return [o.sec, o.name, o.summary, o.mentalNote, o.mental.length ? '' : 'no mental state stated', o.note || '', ...o.tags.map(t => TAGS[t] ? TAGS[t].label : t),
@@ -188,7 +190,7 @@ function matches(o){
 }
 
 function gradeLine(o, g, ws, via){
-  const sec = g.sec || o.sec;   // an enhancement can live in another section (e.g. HSC 481.134 drug-free zones)
+  const sec = (g.sec || o.sec).replace(/#\d+$/, '');   // an enhancement can live in another section (e.g. HSC 481.134 drug-free zones)
   const cite = `<a class="cite" href="${secUrl(o, sec)}" target="bpoc-codes" title="Open ${esc(o.code)} ${esc(sec)} in Texas Codes">${esc(sec)}${esc((g.cite || '').replace(/#\d+/, ''))}${/#(\d+)/.test(g.cite || '') ? ` <span title="The Legislature enacted more than one version of this subsection">v${(g.cite.match(/#(\d+)/))[1]}</span>` : ''}</a>`;
   const lv = g.lvl === '+1' ? `<span class="pill up" title="One level higher">+1</span>` : pill(g.lvl);
   return `<div class="gline">${lv}<span>${hl(g.when, ws)}${g.pun ? `<span class="pun" title="Punishment set by this subsection">${esc(g.pun)}</span>` : ''}${via ? `<span class="via">${via}</span>` : ''}${!exact(g.m) ? `<span class="via">${LESSER}</span>` : ''}${g.note ? `<span class="gnote">${esc(g.note)}</span>` : ''}</span>${cite}</div>`;
@@ -217,7 +219,7 @@ function card(o){
     }
   }
   return `<article class="ocard" id="${esc(o.id)}">
-    <div class="ohead"><a class="sec" href="${secUrl(o)}" target="bpoc-codes" title="Open in Texas Codes">${esc(CODE_LABEL[o.code] || o.code)} ${esc(o.sec)}</a>
+    <div class="ohead"><a class="sec" href="${secUrl(o)}" target="bpoc-codes" title="Open in Texas Codes">${esc(CODE_LABEL[o.code] || o.code)} ${esc(o.sec.replace(/#\d+$/, ''))}</a>
       <h3>${hl(o.name, ws)}</h3><span class="span">${pill(lo)}${lo !== hi ? '<span>&ndash;</span>' + pill(hi) : ''}</span></div>
     <p class="osum">${hl(o.summary, ws)}</p>
     <div class="ometa">${o.mental.length ? o.mental.map(m => `<span class="mtag">${esc(m)}</span>`).join('') : `<span class="mtag none" title="The statute doesn't name a culpable mental state (PC 6.02(b)-(c)). Shown under every mental-state filter.">No mental state stated</span>`}${!exact(o.mental) ? `<span class="lesser">${LESSER}</span>` : ''}</div>

@@ -589,11 +589,74 @@
    "label": "Penal Code Ch. 31 — Theft"
   },
   {
+   "id": "PE-32",
+   "code": "PE",
+   "ch": "32",
+   "file": "PE-32.json",
+   "label": "Penal Code Ch. 32 — Fraud"
+  },
+  {
+   "id": "PE-33",
+   "code": "PE",
+   "ch": "33",
+   "file": "PE-33.json",
+   "label": "Penal Code Ch. 33 — Computer Crimes"
+  },
+  {
+   "id": "PE-33A",
+   "code": "PE",
+   "ch": "33A",
+   "file": "PE-33A.json",
+   "label": "Penal Code Ch. 33A — Telecommunications Crimes"
+  },
+  {
+   "id": "PE-34",
+   "code": "PE",
+   "ch": "34",
+   "file": "PE-34.json",
+   "label": "Penal Code Ch. 34 — Money Laundering"
+  },
+  {
+   "id": "PE-35",
+   "code": "PE",
+   "ch": "35",
+   "file": "PE-35.json",
+   "label": "Penal Code Ch. 35 — Insurance Fraud"
+  },
+  {
+   "id": "PE-35A",
+   "code": "PE",
+   "ch": "35A",
+   "file": "PE-35A.json",
+   "label": "Penal Code Ch. 35A — Medicaid Fraud"
+  },
+  {
+   "id": "PE-36",
+   "code": "PE",
+   "ch": "36",
+   "file": "PE-36.json",
+   "label": "Penal Code Ch. 36 — Bribery & Corrupt Influence"
+  },
+  {
+   "id": "PE-37",
+   "code": "PE",
+   "ch": "37",
+   "file": "PE-37.json",
+   "label": "Penal Code Ch. 37 — Perjury & Falsification"
+  },
+  {
    "id": "PE-38",
    "code": "PE",
    "ch": "38",
    "file": "PE-38.json",
    "label": "Penal Code Ch. 38 — Obstructing Governmental Operation"
+  },
+  {
+   "id": "PE-39",
+   "code": "PE",
+   "ch": "39",
+   "file": "PE-39.json",
+   "label": "Penal Code Ch. 39 — Abuse of Office"
   },
   {
    "id": "PE-42",
@@ -603,6 +666,13 @@
    "label": "Penal Code Ch. 42 — Disorderly Conduct"
   },
   {
+   "id": "PE-43",
+   "code": "PE",
+   "ch": "43",
+   "file": "PE-43.json",
+   "label": "Penal Code Ch. 43 — Public Indecency"
+  },
+  {
    "id": "PE-46",
    "code": "PE",
    "ch": "46",
@@ -610,11 +680,60 @@
    "label": "Penal Code Ch. 46 — Weapons"
   },
   {
+   "id": "PE-47",
+   "code": "PE",
+   "ch": "47",
+   "file": "PE-47.json",
+   "label": "Penal Code Ch. 47 — Gambling"
+  },
+  {
+   "id": "PE-48",
+   "code": "PE",
+   "ch": "48",
+   "file": "PE-48.json",
+   "label": "Penal Code Ch. 48 — Conduct Affecting Public Health"
+  },
+  {
    "id": "PE-49",
    "code": "PE",
    "ch": "49",
    "file": "PE-49.json",
    "label": "Penal Code Ch. 49 — Intoxication & Alcoholic Beverage"
+  },
+  {
+   "id": "PE-50",
+   "code": "PE",
+   "ch": "50",
+   "file": "PE-50.json",
+   "label": "Penal Code Ch. 50 — Fireworks"
+  },
+  {
+   "id": "PE-51",
+   "code": "PE",
+   "ch": "51",
+   "file": "PE-51.json",
+   "label": "Penal Code Ch. 51 — Illegal Entry"
+  },
+  {
+   "id": "PE-71",
+   "code": "PE",
+   "ch": "71",
+   "file": "PE-71.json",
+   "label": "Penal Code Ch. 71 — Organized Crime"
+  },
+  {
+   "id": "PE-72",
+   "code": "PE",
+   "ch": "72",
+   "file": "PE-72.json",
+   "label": "Penal Code Ch. 72 — Racketeering"
+  },
+  {
+   "id": "PE-76",
+   "code": "PE",
+   "ch": "76",
+   "file": "PE-76.json",
+   "label": "Penal Code Ch. 76 — Terrorism"
   },
   {
    "id": "HS-481",

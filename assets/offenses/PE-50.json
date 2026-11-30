@@ -1,0 +1,46 @@
+{
+ "code": "PE",
+ "ch": "50",
+ "title": "Penal Code Chapter 50 — Unlawful Use of Fireworks",
+ "rules": [],
+ "offenses": [
+  {
+   "sec": "50.02",
+   "name": "Unlawful Use of Fireworks",
+   "summary": "Explodes or ignites fireworks with intent to interfere with a law enforcement officer's lawful performance of an official duty, or to flee from a person the actor knows is a law enforcement officer lawfully attempting an arrest or detention.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "fire-explosive",
+    "peace-officer",
+    "sbi",
+    "weapon"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Base offense (consumer fireworks)",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F2",
+     "when": "Involves fireworks other than consumer fireworks",
+     "cite": "(c)",
+     "kind": "circumstance",
+     "match": "second degree felony"
+    },
+    {
+     "lvl": "F1",
+     "when": "Causes serious bodily injury to a law enforcement officer the actor knows is one, on duty or in retaliation",
+     "cite": "(d)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-50.02"
+  }
+ ]
+}

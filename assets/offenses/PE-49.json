@@ -87,14 +87,14 @@
    "grades": [
     {
      "lvl": "B",
-     "when": "Base offense — minimum 72 hours",
+     "when": "Base offense",
      "cite": "(b)",
      "kind": "base",
      "pun": "minimum 72 hours"
     },
     {
      "lvl": "B",
-     "when": "Open container of alcohol in the driver's immediate possession — minimum 6 days",
+     "when": "Open container of alcohol in the driver's immediate possession",
      "cite": "(c)",
      "kind": "circumstance",
      "pun": "minimum 6 days"
@@ -113,7 +113,7 @@
     },
     {
      "lvl": "A",
-     "when": "One prior conviction for an intoxicated-operation offense (DWI, BWI, FWI, amusement ride, intoxication assault or manslaughter) — minimum 30 days",
+     "when": "One prior conviction for an intoxicated-operation offense (DWI, BWI, FWI, amusement ride, intoxication assault or manslaughter)",
      "cite": "(a)",
      "kind": "prior",
      "sec": "49.09",
@@ -174,14 +174,14 @@
    "grades": [
     {
      "lvl": "B",
-     "when": "Base offense — minimum 72 hours",
+     "when": "Base offense",
      "cite": "(b)",
      "kind": "base",
      "pun": "minimum 72 hours"
     },
     {
      "lvl": "A",
-     "when": "One prior conviction for an intoxicated-operation offense (DWI, BWI, FWI, amusement ride, intoxication assault or manslaughter) — minimum 30 days",
+     "when": "One prior conviction for an intoxicated-operation offense (DWI, BWI, FWI, amusement ride, intoxication assault or manslaughter)",
      "cite": "(a)",
      "kind": "prior",
      "sec": "49.09",
@@ -212,14 +212,14 @@
    "grades": [
     {
      "lvl": "B",
-     "when": "Base offense — minimum 72 hours",
+     "when": "Base offense",
      "cite": "(b)",
      "kind": "base",
      "pun": "minimum 72 hours"
     },
     {
      "lvl": "A",
-     "when": "One prior conviction for an intoxicated-operation offense (DWI, BWI, FWI, amusement ride, intoxication assault or manslaughter) — minimum 30 days",
+     "when": "One prior conviction for an intoxicated-operation offense (DWI, BWI, FWI, amusement ride, intoxication assault or manslaughter)",
      "cite": "(a)",
      "kind": "prior",
      "sec": "49.09",
@@ -279,21 +279,21 @@
    "grades": [
     {
      "lvl": "B",
-     "when": "Base offense — minimum 72 hours",
+     "when": "Base offense",
      "cite": "(b)",
      "kind": "base",
      "pun": "minimum 72 hours"
     },
     {
      "lvl": "B",
-     "when": "Open container of alcohol in immediate possession — minimum 6 days",
+     "when": "Open container of alcohol in immediate possession",
      "cite": "(c)",
      "kind": "circumstance",
      "pun": "minimum 6 days"
     },
     {
      "lvl": "A",
-     "when": "One prior conviction for an intoxicated-operation offense (DWI, BWI, FWI, amusement ride, intoxication assault or manslaughter) — minimum 30 days",
+     "when": "One prior conviction for an intoxicated-operation offense (DWI, BWI, FWI, amusement ride, intoxication assault or manslaughter)",
      "cite": "(a)",
      "kind": "prior",
      "sec": "49.09",

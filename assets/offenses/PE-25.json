@@ -299,9 +299,7 @@
    "sec": "25.08",
    "name": "Sale or Purchase of Child",
    "summary": "Having custody of a child under 18, offers or agrees to accept something of value for delivering the child for adoption or custody; or offers or agrees to give something of value to obtain a child that way (outside lawful adoption expenses).",
-   "mental": [
-    "knowingly"
-   ],
+   "mental": [],
    "mentalNote": "",
    "tags": [
     "child",

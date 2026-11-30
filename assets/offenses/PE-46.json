@@ -61,7 +61,7 @@
     },
     {
      "lvl": "F2",
-     "when": "Carrying while a felon prohibited by 46.04(a) — 46.02(a-7) — minimum 5 years",
+     "when": "Carrying while a felon prohibited by 46.04(a) — 46.02(a-7)",
      "cite": "(e)(1)",
      "kind": "circumstance",
      "pun": "minimum 5 years"

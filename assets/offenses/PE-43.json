@@ -1,0 +1,790 @@
+{
+ "code": "PE",
+ "ch": "43",
+ "title": "Penal Code Chapter 43 — Public Indecency",
+ "rules": [
+  {
+   "sec": "43.01",
+   "title": "Definitions",
+   "text": "\"Sexual conduct\" for prostitution includes deviate sexual intercourse, sexual contact, and sexual intercourse."
+  },
+  {
+   "sec": "43.06",
+   "title": "Accomplice witness",
+   "text": "A party to a prostitution offense may be required to testify, can't then be prosecuted for the offense testified about, and a conviction may rest on the uncorroborated testimony of a party."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "43.02",
+   "name": "Prostitution",
+   "summary": "Knowingly offers or agrees to receive a fee from another to engage in sexual conduct.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "sexual",
+    "prior",
+    "trafficking"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "A",
+     "when": "One or two prior convictions under (a)",
+     "cite": "(c)(1)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Three or more prior convictions under (a)",
+     "cite": "(c)(2)",
+     "kind": "prior"
+    }
+   ],
+   "note": "Defense: the actor did it because they were a victim of trafficking or compelling prostitution (43.02(d)).",
+   "id": "PE-43.02"
+  },
+  {
+   "sec": "43.021",
+   "name": "Solicitation of Prostitution",
+   "summary": "Knowingly offers or agrees to pay a fee to another for the purpose of engaging in sexual conduct with that person or another (the \"buyer\" offense).",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "sexual",
+    "prior",
+    "child"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "A prior conviction for solicitation (or buyer-side prostitution before 2021)",
+     "cite": "(b)(1)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "F2",
+     "when": "The other person is under 18, represented as under 18, or believed to be under 18 — regardless of knowing the age",
+     "cite": "(b)(2)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-43.021"
+  },
+  {
+   "sec": "43.03",
+   "name": "Promotion of Prostitution",
+   "summary": "Other than as a prostitute receiving pay for personal services, knowingly receives money or property under an agreement to share in prostitution proceeds, or solicits another to engage in sexual conduct with someone for compensation (pimping).",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "sexual",
+    "prior",
+    "child",
+    "trafficking"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F2",
+     "when": "A prior conviction under this section",
+     "cite": "(b)(1)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "F1",
+     "when": "Involving a person under 18, regardless of knowing the age",
+     "cite": "(b)(2)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-43.03"
+  },
+  {
+   "sec": "43.031",
+   "name": "Online Promotion of Prostitution",
+   "summary": "Owns, manages, or operates an interactive computer service or website with intent to promote another's prostitution or facilitate prostitution or solicitation.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "sexual",
+    "electronic",
+    "prior",
+    "child",
+    "trafficking"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F2",
+     "when": "A prior conviction under this section or 43.041",
+     "cite": "(b)(1)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "F2",
+     "when": "Involving a person under 18",
+     "cite": "(b)(2)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-43.031"
+  },
+  {
+   "sec": "43.032",
+   "name": "Continuous Promotion of Prostitution",
+   "summary": "During a period of 30 or more days, engages two or more times in conduct that constitutes promotion of prostitution (43.03).",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "Each act must be promotion of prostitution under 43.03 (knowingly).",
+   "tags": [
+    "sexual",
+    "continuous",
+    "trafficking"
+   ],
+   "grades": [
+    {
+     "lvl": "F1",
+     "when": "Any violation",
+     "cite": "(e)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-43.032"
+  },
+  {
+   "sec": "43.04",
+   "name": "Aggravated Promotion of Prostitution",
+   "summary": "Knowingly owns, invests in, finances, controls, supervises, or manages a prostitution enterprise that uses two or more prostitutes.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "sexual",
+    "group",
+    "trafficking"
+   ],
+   "grades": [
+    {
+     "lvl": "F1",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-43.04"
+  },
+  {
+   "sec": "43.041",
+   "name": "Aggravated Online Promotion of Prostitution",
+   "summary": "Owns, manages, or operates an interactive computer service or website with intent to promote the prostitution of five or more persons or facilitate five or more persons to engage in prostitution.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "sexual",
+    "electronic",
+    "group",
+    "prior",
+    "child",
+    "trafficking"
+   ],
+   "grades": [
+    {
+     "lvl": "F2",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F1",
+     "when": "A prior conviction under this section",
+     "cite": "(b)(1)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "F1",
+     "when": "Involving two or more persons under 18",
+     "cite": "(b)(2)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-43.041"
+  },
+  {
+   "sec": "43.05",
+   "name": "Compelling Prostitution",
+   "summary": "Knowingly causes another by force, threat, coercion, or fraud to commit prostitution; or causes by any means a child under 18, or a disabled individual, to commit prostitution, regardless of knowing the age or disability.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "sexual",
+    "child",
+    "disabled",
+    "trafficking",
+    "threat"
+   ],
+   "grades": [
+    {
+     "lvl": "F1",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-43.05"
+  },
+  {
+   "sec": "43.22",
+   "name": "Obscene Display or Distribution",
+   "summary": "Intentionally or knowingly displays or distributes an obscene photograph, drawing, or similar visual representation or other obscene material, and is reckless about whether a person is present who will be offended or alarmed.",
+   "mental": [
+    "intentionally",
+    "knowingly",
+    "recklessly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "sexual",
+    "image",
+    "public-place"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-43.22"
+  },
+  {
+   "sec": "43.23",
+   "name": "Obscenity",
+   "summary": "Knowing its content and character, wholesale promotes (or possesses to wholesale promote) obscene material or an obscene device (a); or promotes or possesses with intent to promote obscene material or devices, or produces, directs, or participates in an obscene performance (c).",
+   "mental": [
+    "knowingly",
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "sexual",
+    "image",
+    "child"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Promoting obscene material or an obscene performance — (c)",
+     "cite": "(d)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Wholesale promotion — (a)",
+     "cite": "(b)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F2",
+     "when": "The obscene material depicts a child under 18, an image virtually indistinguishable from one, or an image modified to be an identifiable child",
+     "cite": "(h)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-43.23"
+  },
+  {
+   "sec": "43.231",
+   "name": "Promotion or Possession of Child-Like Sex Doll",
+   "summary": "Knowingly promotes, possesses with intent to promote, or possesses a child-like sex doll (an anatomically correct doll or robot with the features of a child).",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "sexual",
+    "child"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Possession — (b)(3)",
+     "cite": "(e)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Possession with intent to promote — (b)(2)",
+     "cite": "(d)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F2",
+     "when": "Promotion — (b)(1)",
+     "cite": "(c)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-43.231"
+  },
+  {
+   "sec": "43.235",
+   "name": "Possession, Promotion, or Production of Certain Visual Material Appearing to Depict Child",
+   "summary": "Knowingly possesses, accesses with intent to view, or promotes obscene visual material depicting what appears to be a child under 18 (including AI-generated or animated material); or uses an image of an actual child to train an artificial intelligence model to produce such material.",
+   "mental": [
+    "knowingly",
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "sexual",
+    "child",
+    "image",
+    "electronic",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "One prior conviction under this section or 43.23, 43.26, 43.261, or 43.262",
+     "cite": "(c)(1)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "F2",
+     "when": "Two or more prior convictions under those sections",
+     "cite": "(c)(2)",
+     "kind": "prior"
+    }
+   ],
+   "id": "PE-43.235"
+  },
+  {
+   "sec": "43.24",
+   "name": "Sale, Distribution, or Display of Harmful Material to Minor",
+   "summary": "Knowing material is harmful to minors: knowingly sells, distributes, or exhibits it to a minor; displays it while reckless about whether a minor is present who will be offended; or hires or uses a minor to do either.",
+   "mental": [
+    "knowingly",
+    "recklessly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "sexual",
+    "child",
+    "image"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Base offense",
+     "cite": "(d)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "Hiring or using a minor to do it — (b)(3)",
+     "cite": "(d)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-43.24"
+  },
+  {
+   "sec": "43.25",
+   "name": "Sexual Performance by a Child",
+   "summary": "Knowing the character and content, employs, authorizes, or induces a child under 18 to engage in sexual conduct or a sexual performance; a parent or guardian consents to it (b); or knowing its character, produces, directs, or promotes a performance including sexual conduct by a child (d).",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "sexual",
+    "child",
+    "image"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Producing, directing, or promoting the performance — (d)",
+     "cite": "(e)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F2",
+     "when": "Under (d), and the child is younger than 14",
+     "cite": "(e)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F2",
+     "when": "Employing, authorizing, or inducing the child — (b)",
+     "cite": "(c)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F1",
+     "when": "Under (b), and the child is younger than 14",
+     "cite": "(c)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-43.25"
+  },
+  {
+   "sec": "43.251",
+   "name": "Employment Harmful to Children",
+   "summary": "Employs, authorizes, or induces a child under 18 to work in a sexually oriented commercial activity, or in a business that permits or requires a child to work nude or topless.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "43.251 names no mental state of its own; knowing conduct is generally charged.",
+   "tags": [
+    "sexual",
+    "child"
+   ],
+   "grades": [
+    {
+     "lvl": "F2",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F1",
+     "when": "The child is younger than 14",
+     "cite": "(c)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-43.251"
+  },
+  {
+   "sec": "43.26",
+   "name": "Possession or Promotion of Child Pornography",
+   "summary": "Intentionally or knowingly possesses, or accesses with intent to view, visual material depicting a child under 18 engaging in sexual conduct, knowing or when the person should have known the child was under 18 (a-1); possesses AI- or computer-generated material depicting a child (a-2); or promotes or possesses with intent to promote such material (e), (e-1).",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "sexual",
+    "child",
+    "image",
+    "electronic",
+    "prior",
+    "count",
+    "school"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Possessing computer-generated child material — (a-2)",
+     "cite": "(c-3)",
+     "kind": "circumstance",
+     "note": "S.B. 1621 (2025) version of 43.26."
+    },
+    {
+     "lvl": "F3",
+     "when": "Possession or access to view — (a-1)",
+     "cite": "(c-1)",
+     "kind": "circumstance",
+     "note": "S.B. 1621 (2025) version of 43.26."
+    },
+    {
+     "lvl": "F3",
+     "when": "Computer-generated material, with one prior conviction or 10–49 depictions",
+     "cite": "(c-3)(1)",
+     "kind": "prior",
+     "note": "S.B. 1621 (2025) version of 43.26."
+    },
+    {
+     "lvl": "F3",
+     "when": "Promoting computer-generated child material — (e-1)",
+     "cite": "(g-1)",
+     "kind": "circumstance",
+     "note": "S.B. 1621 (2025) version of 43.26."
+    },
+    {
+     "lvl": "F2",
+     "when": "Possession, with one prior conviction under Chapter 43 or a sex-offender-registration offense, or 10–49 depictions",
+     "cite": "(c-1)(1)",
+     "kind": "prior",
+     "note": "S.B. 1621 (2025) version of 43.26."
+    },
+    {
+     "lvl": "F2",
+     "when": "Computer-generated material, with two or more priors or 50+ depictions",
+     "cite": "(c-3)(2)",
+     "kind": "prior",
+     "note": "S.B. 1621 (2025) version of 43.26."
+    },
+    {
+     "lvl": "F2",
+     "when": "Computer-generated material, by a child-care or youth-facility employee or displayed in a school library",
+     "cite": "(c-3)(3)",
+     "kind": "circumstance",
+     "pun": "minimum 10 years",
+     "note": "S.B. 1621 (2025) version of 43.26."
+    },
+    {
+     "lvl": "F2",
+     "when": "Promotion or possession with intent to promote — (e)",
+     "cite": "(g)#2",
+     "kind": "circumstance",
+     "note": "S.B. 1621 (2025) version of 43.26."
+    },
+    {
+     "lvl": "F2",
+     "when": "Promoting computer-generated material, with a prior, 10+ depictions, or a depiction of a child under 10",
+     "cite": "(g-1)(1)",
+     "kind": "prior",
+     "note": "S.B. 1621 (2025) version of 43.26."
+    },
+    {
+     "lvl": "F2",
+     "when": "Promoting computer-generated material with 50+ depictions",
+     "cite": "(g-1)(2)",
+     "kind": "circumstance",
+     "pun": "minimum 10 years",
+     "note": "S.B. 1621 (2025) version of 43.26."
+    },
+    {
+     "lvl": "F1",
+     "when": "Possession, with two or more priors, 50+ depictions, or depicting sexual assault of a child",
+     "cite": "(c-1)(2)",
+     "kind": "prior",
+     "note": "S.B. 1621 (2025) version of 43.26."
+    },
+    {
+     "lvl": "F1",
+     "when": "Possession by a child-care, residential treatment, or state-funded youth facility employee, or displayed in a school library",
+     "cite": "(c-1)(3)",
+     "kind": "circumstance",
+     "pun": "life or 25–99 years",
+     "note": "S.B. 1621 (2025) version of 43.26."
+    },
+    {
+     "lvl": "F1",
+     "when": "Promotion, with a prior conviction, 10–49 depictions, or a depiction of a child under 10",
+     "cite": "(g)#2(1)",
+     "kind": "prior",
+     "note": "S.B. 1621 (2025) version of 43.26."
+    },
+    {
+     "lvl": "F1",
+     "when": "Promotion of 50+ depictions or depicting sexual assault of a child",
+     "cite": "(g)#2(2)",
+     "kind": "circumstance",
+     "pun": "minimum 15 years",
+     "note": "S.B. 1621 (2025) version of 43.26."
+    },
+    {
+     "lvl": "+1",
+     "when": "The material depicts a child younger than 10 (possession under (a-1), second- or third-degree grades)",
+     "cite": "(c-2)(1)",
+     "kind": "enhancement",
+     "from": [
+      "F3",
+      "F2"
+     ],
+     "note": "S.B. 1621 (2025) version of 43.26."
+    },
+    {
+     "lvl": "F3",
+     "when": "Possession — fewer than 10 depictions",
+     "cite": "(d)(1)",
+     "kind": "count",
+     "note": "H.B. 1778 (2025) version of 43.26."
+    },
+    {
+     "lvl": "F2",
+     "when": "Possession — 10 or more but fewer than 50 depictions",
+     "cite": "(d)(2)",
+     "kind": "count",
+     "note": "H.B. 1778 (2025) version of 43.26."
+    },
+    {
+     "lvl": "F1",
+     "when": "Possession — 50 or more depictions, or depicting sexual assault of a child",
+     "cite": "(d)(3)",
+     "kind": "circumstance",
+     "note": "H.B. 1778 (2025) version of 43.26."
+    },
+    {
+     "lvl": "F1",
+     "when": "Possession by a child-care or youth-facility employee",
+     "cite": "(d)(4)",
+     "kind": "circumstance",
+     "pun": "life or 25–99 years",
+     "note": "H.B. 1778 (2025) version of 43.26."
+    },
+    {
+     "lvl": "F1",
+     "when": "Promotion or possession with intent to promote (minimum 15 years with 50+ depictions and a prior)",
+     "cite": "(g)",
+     "kind": "prior",
+     "note": "H.B. 1778 (2025) version of 43.26."
+    }
+   ],
+   "note": "The Legislature amended 43.26 twice in 2025 (S.B. 1621 and H.B. 1778) with different punishment schemes. Both are shown with labels; confirm current law with the prosecutor.",
+   "id": "PE-43.26"
+  },
+  {
+   "sec": "43.261",
+   "name": "Electronic Transmission of Certain Visual Material Depicting Minor",
+   "summary": "A minor intentionally or knowingly sends by electronic means to another minor visual material depicting a minor (including the actor) engaging in sexual conduct, that the actor or another minor produced (b)(1); or possesses such material produced by a minor (b)(2) (\"sexting\" between minors).",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "sexual",
+    "child",
+    "image",
+    "electronic",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Sending the material — (b)(1)",
+     "cite": "(c)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "C",
+     "when": "Possessing the material — (b)(2)",
+     "cite": "(d)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "B",
+     "when": "Sending, with intent to harass, annoy, alarm, abuse, torment, embarrass, or offend, or with one prior conviction",
+     "cite": "(c)(1)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "B",
+     "when": "Possessing, with one prior conviction under this section",
+     "cite": "(d)(1)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "A",
+     "when": "Sending, with a prior conviction for harassing transmission or two or more priors",
+     "cite": "(c)(2)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "A",
+     "when": "Possessing, with two or more prior convictions",
+     "cite": "(d)(2)",
+     "kind": "prior"
+    }
+   ],
+   "note": "Defenses cover material shared only between minors in a dating relationship within two years of age or spouses, and material received unsolicited and destroyed within a reasonable time (43.261(e)–(f)).",
+   "id": "PE-43.261"
+  },
+  {
+   "sec": "43.262",
+   "name": "Possession or Promotion of Lewd Visual Material Depicting Child",
+   "summary": "Knowingly possesses, accesses with intent to view, or promotes visual material that depicts the lewd exhibition of the genitals or pubic area of a child under 18 (clothed or unclothed), appeals to the prurient interest in sex, and has no serious literary, artistic, political, or scientific value.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "sexual",
+    "child",
+    "image",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "One prior conviction under this section or 43.26",
+     "cite": "(c)(1)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "F2",
+     "when": "Two or more prior convictions under this section or 43.26",
+     "cite": "(c)(2)",
+     "kind": "prior"
+    }
+   ],
+   "id": "PE-43.262"
+  },
+  {
+   "sec": "43.28",
+   "name": "Certain Sexually Oriented Performances Prohibited",
+   "summary": "Engages in a sexually oriented performance (with or without pay) on public property where it could reasonably be expected to be viewed by a child, or in the presence of anyone under 18.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "sexual",
+    "child",
+    "public-place"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-43.28"
+  }
+ ]
+}

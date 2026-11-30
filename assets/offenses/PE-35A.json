@@ -1,0 +1,108 @@
+{
+ "code": "PE",
+ "ch": "35A",
+ "title": "Penal Code Chapter 35A — Health Care Fraud",
+ "rules": [],
+ "offenses": [
+  {
+   "sec": "35A.02",
+   "name": "Health Care Fraud",
+   "summary": "Knowingly makes false statements or conceals information to get Medicaid or other health care program benefits or payments; converts a benefit received for another; pays or takes kickbacks; presents claims for services by unlicensed or excluded providers, unnecessary services, or services not provided; conspires to defraud the program; obstructs an attorney general investigation; or uses false records to avoid paying money owed to the program.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "deception",
+    "financial",
+    "value",
+    "count",
+    "government"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Health care program payment or benefit: Less than $100",
+     "cite": "(b)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "B",
+     "when": "Health care program payment or benefit: $100 or more but less than $750",
+     "cite": "(b)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "A",
+     "when": "Health care program payment or benefit: $750 or more but less than $2,500",
+     "cite": "(b)(3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Health care program payment or benefit: $2,500 or more but less than $30,000",
+     "cite": "(b)(4)(A)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Obstructing an attorney general investigation — (a)(11)",
+     "cite": "(b)(4)(B)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "The amount can't reasonably be determined",
+     "cite": "(b)(4)(C)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Health care program payment or benefit: $30,000 or more but less than $150,000",
+     "cite": "(b)(5)(A)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "More than 25 but fewer than 50 fraudulent claims",
+     "cite": "(b)(5)(B)",
+     "kind": "count"
+    },
+    {
+     "lvl": "F2",
+     "when": "Health care program payment or benefit: $150,000 or more but less than $300,000",
+     "cite": "(b)(6)(A)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "50 or more fraudulent claims",
+     "cite": "(b)(6)(B)",
+     "kind": "count"
+    },
+    {
+     "lvl": "F1",
+     "when": "Health care program payment or benefit: $300,000 or more",
+     "cite": "(b)(7)",
+     "kind": "value"
+    },
+    {
+     "lvl": "+1",
+     "when": "The actor was a high managerial agent (other than the $300,000+ grade)",
+     "cite": "(e)",
+     "kind": "enhancement",
+     "from": [
+      "C",
+      "B",
+      "A",
+      "SJF",
+      "F3",
+      "F2"
+     ],
+     "match": "next highest category"
+    }
+   ],
+   "id": "PE-35A.02"
+  }
+ ]
+}

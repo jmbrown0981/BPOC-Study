@@ -1,0 +1,137 @@
+{
+ "code": "PE",
+ "ch": "48",
+ "title": "Penal Code Chapter 48 — Conduct Affecting Public Health",
+ "rules": [],
+ "offenses": [
+  {
+   "sec": "48.01",
+   "name": "Smoking Tobacco",
+   "summary": "Possesses a burning tobacco product, smokes tobacco, or uses an e-cigarette in a public primary or secondary school, or in an elevator, enclosed theater, library, museum, hospital, transit or intrastate bus, plane, or train that is a public place.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "public-place",
+    "school"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Any violation",
+     "cite": "(f)",
+     "kind": "base"
+    }
+   ],
+   "note": "Defense: the place didn't prominently display a reasonably sized notice that smoking is prohibited (48.01(b)).",
+   "id": "PE-48.01"
+  },
+  {
+   "sec": "48.015",
+   "name": "Prohibitions Relating to Certain Cigarettes",
+   "summary": "Knowing or having reason to know it, acquires, holds, possesses, or transports for sale or distribution, or imports for sale, cigarettes that don't comply with federal requirements or can't lawfully be stamped under Tax Code 154.0415 (gray-market cigarettes).",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "retail"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-48.015"
+  },
+  {
+   "sec": "48.02",
+   "name": "Purchase or Sale of Human Organs",
+   "summary": "Knowingly or intentionally offers to buy or sell, acquires, receives, sells, or transfers a human organ for valuable consideration.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "property"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Any violation",
+     "cite": "(d)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-48.02"
+  },
+  {
+   "sec": "48.03",
+   "name": "Purchase or Sale of Human Fetal Tissue",
+   "summary": "Knowingly offers to buy or sell, acquires, receives, sells, or transfers human fetal tissue for economic benefit.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "property"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-48.03"
+  },
+  {
+   "sec": "48.04",
+   "name": "Purchase or Sale of Adult Stem Cells for Certain Investigational Treatments",
+   "summary": "Knowingly offers to buy or sell, acquires, receives, sells, or transfers adult stem cells for valuable consideration for use in an investigational treatment, outside what the law permits.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "property"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(e)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-48.04"
+  },
+  {
+   "sec": "48.05",
+   "name": "Prohibited Camping",
+   "summary": "Intentionally or knowingly camps in a public place without the effective consent of the officer or agency with legal duty or authority to manage it.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "public-place"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Any violation",
+     "cite": "(e)",
+     "kind": "base"
+    }
+   ],
+   "note": "Consent from a political subdivision is effective only for listed purposes such as recreation (48.05(d)).",
+   "id": "PE-48.05"
+  }
+ ]
+}

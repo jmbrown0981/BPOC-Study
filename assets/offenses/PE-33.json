@@ -1,0 +1,401 @@
+{
+ "code": "PE",
+ "ch": "33",
+ "title": "Penal Code Chapter 33 — Computer Crimes",
+ "rules": [
+  {
+   "sec": "33.01",
+   "title": "Definitions",
+   "text": "\"Access\" means to approach, instruct, communicate with, store data in, retrieve or intercept data from, alter data or software in, or otherwise make use of any resource of a computer, network, program, or system. Consent is not effective if induced by deception or given by someone not authorized."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "33.02",
+   "name": "Breach of Computer Security",
+   "summary": "Knowingly accesses a computer, network, or system without the owner's effective consent (a); or, with intent to defraud or harm or to alter, damage, or delete property, knowingly accesses one without consent or beyond authorization (b-1).",
+   "mental": [
+    "knowingly",
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "electronic",
+    "value",
+    "identity",
+    "prior",
+    "government"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Unauthorized access — 33.02(a)",
+     "cite": "(b)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Under (a), with two or more prior convictions under Chapter 33",
+     "cite": "(b)(1)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Under (a), the system is owned by the government or a critical infrastructure facility",
+     "cite": "(b)(2)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "C",
+     "when": "With intent to defraud or harm (b-1) — aggregate amount involved: Less than $100",
+     "cite": "(b-2)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "B",
+     "when": "With intent to defraud or harm (b-1) — aggregate amount involved: $100 or more but less than $750",
+     "cite": "(b-2)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "A",
+     "when": "With intent to defraud or harm (b-1) — aggregate amount involved: $750 or more but less than $2,500",
+     "cite": "(b-2)(3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "With intent to defraud or harm (b-1) — aggregate amount involved: $2,500 or more but less than $30,000",
+     "cite": "(b-2)(4)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "With intent to defraud or harm (b-1) — aggregate amount involved: $30,000 or more but less than $150,000",
+     "cite": "(b-2)(5)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Under (b-1), $150,000 or more but less than $300,000",
+     "cite": "(b-2)(6)(A)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Under (b-1), any amount under $300,000, and the system is government-owned or critical infrastructure",
+     "cite": "(b-2)(6)(B)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Under (b-1), obtains another's identifying information by accessing one system",
+     "cite": "(b-2)(6)(C)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F1",
+     "when": "Under (b-1), $300,000 or more",
+     "cite": "(b-2)(7)(A)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Under (b-1), obtains another's identifying information by accessing more than one system",
+     "cite": "(b-2)(7)(B)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-33.02"
+  },
+  {
+   "sec": "33.021",
+   "name": "Online Solicitation of a Minor",
+   "summary": "A person 17 or older, with intent to commit a listed sexual offense, communicates in a sexually explicit manner with, or distributes sexually explicit material to, a minor (b); or, over the internet, text, or other electronic means, knowingly solicits a minor to meet with the intent that the minor engage in sexual contact, intercourse, or deviate sexual intercourse (c). \"Minor\" includes someone the actor believes is under 17 (e.g. an undercover officer).",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "electronic",
+    "child",
+    "sexual",
+    "school"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Sexually explicit communication or material — 33.021(b)",
+     "cite": "(f)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F2",
+     "when": "Under (b), and the minor is (or is believed to be) younger than 14",
+     "cite": "(f)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F2",
+     "when": "Soliciting a minor to meet for sex — 33.021(c)",
+     "cite": "(f)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "+1",
+     "when": "Committed during school hours, and the actor knew or should have known the minor was enrolled in school",
+     "cite": "(f-1)",
+     "kind": "enhancement",
+     "from": [
+      "F3",
+      "F2"
+     ]
+    }
+   ],
+   "note": "It is not a defense to (c) that the meeting did not occur (33.021(d)).",
+   "id": "PE-33.021"
+  },
+  {
+   "sec": "33.022",
+   "name": "Electronic Access Interference",
+   "summary": "Other than a network or online service provider acting for a legitimate business purpose, intentionally interrupts or suspends another's access to a computer system or network without effective consent (e.g. a denial-of-service attack).",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "electronic"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base",
+     "match": "third degree felony"
+    }
+   ],
+   "id": "PE-33.022"
+  },
+  {
+   "sec": "33.023",
+   "name": "Electronic Data Tampering",
+   "summary": "Intentionally alters data as it passes between computers through deception and without a legitimate business purpose (b); or intentionally introduces ransomware onto a computer, network, or system through deception and without a legitimate business purpose (c).",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "electronic",
+    "value",
+    "sbi",
+    "death"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Base offense",
+     "cite": "(d)",
+     "kind": "base"
+    },
+    {
+     "lvl": "C",
+     "when": "With intent to defraud or harm — aggregate amount: Less than $100",
+     "cite": "(d-1)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "B",
+     "when": "With intent to defraud or harm — aggregate amount: $100 or more but less than $750",
+     "cite": "(d-1)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "A",
+     "when": "With intent to defraud or harm — aggregate amount: $750 or more but less than $2,500",
+     "cite": "(d-1)(3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "With intent to defraud or harm — aggregate amount: $2,500 or more but less than $30,000",
+     "cite": "(d-1)(4)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "With intent to defraud or harm — aggregate amount: $30,000 or more but less than $150,000",
+     "cite": "(d-1)(5)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "With intent to defraud or harm — aggregate amount: $150,000 or more but less than $300,000",
+     "cite": "(d-1)(6)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "With intent to defraud or harm — aggregate amount: $300,000 or more",
+     "cite": "(d-1)(7)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Knowingly restricted access to privileged information — less than $2,500",
+     "cite": "(d-2)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Privileged information — $2,500 to $30,000, or a client or patient suffered harm",
+     "cite": "(d-2)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Privileged information — $30,000 to $150,000, or a client or patient suffered bodily injury",
+     "cite": "(d-2)(3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Privileged information — $150,000 or more, or a client or patient suffered serious bodily injury or death",
+     "cite": "(d-2)(4)",
+     "kind": "value"
+    }
+   ],
+   "id": "PE-33.023"
+  },
+  {
+   "sec": "33.024",
+   "name": "Unlawful Decryption",
+   "summary": "Intentionally decrypts encrypted private information through deception and without a legitimate business purpose.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "electronic",
+    "value",
+    "identity",
+    "sbi",
+    "death"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "C",
+     "when": "With intent to defraud or harm — aggregate amount: Less than $100",
+     "cite": "(b-1)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "B",
+     "when": "With intent to defraud or harm — aggregate amount: $100 or more but less than $750",
+     "cite": "(b-1)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "A",
+     "when": "With intent to defraud or harm — aggregate amount: $750 or more but less than $2,500",
+     "cite": "(b-1)(3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "With intent to defraud or harm — aggregate amount: $2,500 or more but less than $30,000",
+     "cite": "(b-1)(4)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "With intent to defraud or harm — aggregate amount: $30,000 or more but less than $150,000",
+     "cite": "(b-1)(5)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "With intent to defraud or harm — aggregate amount: $150,000 or more but less than $300,000",
+     "cite": "(b-1)(6)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "With intent to defraud or harm — aggregate amount: $300,000 or more",
+     "cite": "(b-1)(7)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Knowingly decrypted privileged information — less than $2,500",
+     "cite": "(b-2)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Privileged information — $2,500 to $30,000, or a client or patient suffered harm",
+     "cite": "(b-2)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Privileged information — $30,000 to $150,000, or a client or patient suffered bodily injury",
+     "cite": "(b-2)(3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Privileged information — $150,000 or more, or a client or patient suffered serious bodily injury or death",
+     "cite": "(b-2)(4)",
+     "kind": "value"
+    }
+   ],
+   "id": "PE-33.024"
+  },
+  {
+   "sec": "33.07",
+   "name": "Online Impersonation",
+   "summary": "Without consent and intending to harm, defraud, intimidate, or threaten, uses another person's name or persona to create a web page or post or send messages on a social networking site or other website (a); or sends an email, text, or similar message referencing another's name, phone number, or identifying information, without consent, intending the recipient to believe that person sent it and intending to harm or defraud (b).",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "electronic",
+    "identity",
+    "deception",
+    "threat"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Message or text impersonation — 33.07(b)",
+     "cite": "(c)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Creating a web page or posting on a website as another person — 33.07(a)",
+     "cite": "(c)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Under (b), with intent to solicit a response by emergency personnel",
+     "cite": "(c)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-33.07"
+  }
+ ]
+}

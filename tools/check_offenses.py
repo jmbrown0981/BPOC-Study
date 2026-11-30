@@ -109,7 +109,12 @@ def main():
             if not chfile.exists():
                 errors.append(f"{where}: no statute file {chfile.relative_to(ROOT)}")
                 continue
-            items = {i.get("n"): i for i in load(chfile)["items"] if "n" in i}
+            items, seen = {}, {}
+            for i in load(chfile)["items"]:   # a section number enacted more than once becomes "32.56#2", "32.56#3", ...
+                if "n" in i:
+                    seen[i["n"]] = seen.get(i["n"], 0) + 1
+                    items[i["n"] if seen[i["n"]] == 1 else f'{i["n"]}#{seen[i["n"]]}'] = i
+                    if seen[i["n"]] == 1: items[f'{i["n"]}#1'] = i
             if sec not in items:
                 errors.append(f"{where}: section not found in {chfile.relative_to(ROOT)}")
                 continue
@@ -165,7 +170,7 @@ def main():
                         errors.append(f"{where} {g['cite']}: unknown grade mental state '{m}'")
                 if lvl == "+1":
                     for f in g.get("from", []):
-                        if f not in have:
+                        if f not in have and not g.get("rel"):   # rel: graded relative to a predicate offense
                             warnings.append(f"{where} {g['cite']}: enhancement 'from' level {f} isn't one of this offense's grades")
                     if not g.get("from"):
                         errors.append(f"{where} {g['cite']}: enhancement has no 'from' levels")
