@@ -1,0 +1,191 @@
+{
+ "code": "PE",
+ "ch": "33A",
+ "title": "Penal Code Chapter 33A — Telecommunications Crimes",
+ "rules": [],
+ "offenses": [
+  {
+   "sec": "33A.02",
+   "name": "Unauthorized Use of Telecommunications Service",
+   "summary": "An officer, employee, agent, or contractor of a telecommunications provider knowingly and without authority uses or diverts telecommunications service for the person's own benefit or another's.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "electronic",
+    "services",
+    "value",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Value of the service used or diverted: Less than $500",
+     "cite": "(b)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "A",
+     "when": "Value of the service used or diverted: $500 or more but less than $1,500",
+     "cite": "(b)(2)(A)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Value of the service used or diverted: $1,500 or more but less than $20,000",
+     "cite": "(b)(3)(A)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Value of the service used or diverted: $20,000 or more but less than $100,000",
+     "cite": "(b)(4)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Value of the service used or diverted: $100,000 or more but less than $200,000",
+     "cite": "(b)(5)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Value of the service used or diverted: $200,000 or more",
+     "cite": "(b)(6)",
+     "kind": "value"
+    },
+    {
+     "lvl": "A",
+     "when": "Less than $500, with a prior conviction under Chapter 33A",
+     "cite": "(b)(2)(B)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Less than $1,500, with two or more prior convictions under Chapter 33A",
+     "cite": "(b)(3)(B)",
+     "kind": "prior"
+    }
+   ],
+   "id": "PE-33A.02"
+  },
+  {
+   "sec": "33A.03",
+   "name": "Manufacture, Possession, or Delivery of Unlawful Telecommunications Device",
+   "summary": "Manufactures, possesses, delivers, offers, or advertises a counterfeit telecommunications device or one intended to obtain service without paying or to conceal the origin or destination of a communication; or plans or instructions for making one.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "electronic",
+    "services",
+    "deception"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-33A.03"
+  },
+  {
+   "sec": "33A.04",
+   "name": "Theft of Telecommunications Service",
+   "summary": "Knowingly obtains or attempts to obtain telecommunications service, to avoid a lawful charge, by using an access device without authority, a counterfeit device, an unlawful telecommunications device, or a fraudulent scheme or false identification.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "electronic",
+    "services",
+    "value",
+    "prior",
+    "deception"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Value of the service obtained or attempted: Less than $500",
+     "cite": "(b)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "A",
+     "when": "Value of the service obtained or attempted: $500 or more but less than $1,500",
+     "cite": "(b)(2)(A)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Value of the service obtained or attempted: $1,500 or more but less than $20,000",
+     "cite": "(b)(3)(A)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Value of the service obtained or attempted: $20,000 or more but less than $100,000",
+     "cite": "(b)(4)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Value of the service obtained or attempted: $100,000 or more but less than $200,000",
+     "cite": "(b)(5)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Value of the service obtained or attempted: $200,000 or more",
+     "cite": "(b)(6)",
+     "kind": "value"
+    },
+    {
+     "lvl": "A",
+     "when": "Less than $500, with a prior conviction under Chapter 33A",
+     "cite": "(b)(2)(B)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Less than $1,500, with two or more prior convictions under Chapter 33A",
+     "cite": "(b)(3)(B)",
+     "kind": "prior"
+    }
+   ],
+   "id": "PE-33A.04"
+  },
+  {
+   "sec": "33A.05",
+   "name": "Publication of Telecommunications Access Device",
+   "summary": "With criminal negligence publishes a telecommunications access device (e.g. account or calling card numbers) or counterfeit device that may be used to avoid a lawful charge.",
+   "mental": [
+    "criminal negligence"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "electronic",
+    "services",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "A prior conviction under Chapter 33A",
+     "cite": "(b)",
+     "kind": "prior"
+    }
+   ],
+   "id": "PE-33A.05"
+  }
+ ]
+}

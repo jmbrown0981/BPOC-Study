@@ -1,0 +1,104 @@
+{
+ "code": "PE",
+ "ch": "20A",
+ "title": "Penal Code Chapter 20A — Trafficking of Persons",
+ "rules": [
+  {
+   "sec": "20A.04",
+   "title": "Accomplice witness",
+   "text": "A party to a trafficking offense may be required to testify; a person who testifies is not an accomplice whose testimony must be corroborated if they were a victim of the offense, and immunity provisions apply."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "20A.02",
+   "name": "Trafficking of Persons",
+   "summary": "Knowingly traffics a person for forced labor or services, or for prostitution-related conduct through force, fraud, or coercion; traffics a child or disabled individual for forced labor, sexual abuse, prostitution, or child pornography (regardless of knowing the age); or benefits from such a venture or engages in sexual conduct with a person trafficked that way.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "trafficking",
+    "child",
+    "disabled",
+    "sexual",
+    "deadly-weapon",
+    "choking",
+    "sbi",
+    "death",
+    "school-zone",
+    "custody"
+   ],
+   "grades": [
+    {
+     "lvl": "F2",
+     "when": "Adult trafficking for forced labor or prostitution (version keeping a second-degree base)",
+     "cite": "(b)",
+     "kind": "base",
+     "note": "Version enacted by S.B. 955 (2025). The Legislature passed two conflicting versions of this subsection in 2025; the site shows both."
+    },
+    {
+     "lvl": "F1",
+     "when": "Trafficking a child or disabled individual, or benefiting from it (a)(5)-(8)",
+     "cite": "(b)(1)",
+     "kind": "circumstance",
+     "note": "Version enacted by S.B. 955 (2025). The Legislature passed two conflicting versions of this subsection in 2025; the site shows both."
+    },
+    {
+     "lvl": "F1",
+     "when": "Results in serious bodily injury or death of the trafficked person, or death of their unborn child",
+     "cite": "(b)(2)",
+     "kind": "circumstance",
+     "note": "Version enacted by S.B. 955 (2025). The Legislature passed two conflicting versions of this subsection in 2025; the site shows both."
+    },
+    {
+     "lvl": "F1",
+     "when": "Actor used or exhibited a deadly weapon, choked the trafficked person, or recruited them from a shelter, residential treatment center, or correctional facility",
+     "cite": "(b)(4)",
+     "kind": "circumstance",
+     "note": "Version enacted by S.B. 955 (2025). The Legislature passed two conflicting versions of this subsection in 2025; the site shows both."
+    },
+    {
+     "lvl": "F1",
+     "when": "Any trafficking offense (version making every grade first degree)",
+     "cite": "(b)#2",
+     "kind": "base",
+     "note": "Version enacted by S.B. 1212 and H.B. 1778 (2025). The Legislature passed two conflicting versions of this subsection in 2025; the site shows both."
+    },
+    {
+     "lvl": "F1",
+     "when": "Committed on or within 1,000 feet of a school, college, juvenile or correctional facility, shelter, youth center, or child-care facility, or of a school function or UIL event",
+     "cite": "(b-1)",
+     "kind": "circumstance",
+     "pun": "life or 25–99 years",
+     "note": "Both 2025 versions of (b-1) carry this penalty; the S.B. 1212 / H.B. 1778 version adds school bus stops, pick-up zones, and school vehicles."
+    }
+   ],
+   "note": "The Legislature passed two conflicting versions of subsections (b) and (b-1) in 2025 (S.B. 955 vs. S.B. 1212 / H.B. 1778). Under one, the base offense is a second-degree felony; under the other, every trafficking offense is first degree. Both are shown; check current law before relying on either.",
+   "id": "PE-20A.02"
+  },
+  {
+   "sec": "20A.03",
+   "name": "Continuous Trafficking of Persons",
+   "summary": "During a period of 30 or more days, engages two or more times in conduct that constitutes trafficking of persons (20A.02), against one or more victims.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "Each act must be trafficking under 20A.02, which requires knowing conduct.",
+   "tags": [
+    "trafficking"
+   ],
+   "grades": [
+    {
+     "lvl": "F1",
+     "when": "Any continuous trafficking",
+     "cite": "(e)",
+     "kind": "base",
+     "pun": "life or 25–99 years"
+    }
+   ],
+   "id": "PE-20A.03"
+  }
+ ]
+}

@@ -1,0 +1,427 @@
+{
+ "code": "PE",
+ "ch": "25",
+ "title": "Penal Code Chapter 25 — Offenses Against the Family",
+ "rules": [
+  {
+   "sec": "25.07",
+   "title": "Protective orders and bond conditions",
+   "text": "Possessing a firearm, tampering with a GPS monitor, or tracking the protected person's property is itself a violation of a protective order or bond condition under 25.07(a)(4), (6), and (7)."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "25.01",
+   "name": "Bigamy",
+   "summary": "While legally married, marries or purports to marry someone else, or lives with someone else under the appearance of being married; or, knowing the other person is married, marries them or lives with them that way.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "family-violence",
+    "child"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Base offense",
+     "cite": "(e)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F2",
+     "when": "The other person is 17 years old",
+     "cite": "(e)(1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F1",
+     "when": "The other person is 16 or younger",
+     "cite": "(e)(2)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-25.01"
+  },
+  {
+   "sec": "25.02",
+   "name": "Prohibited Sexual Conduct",
+   "summary": "Engages in sexual intercourse or deviate sexual intercourse with a person the actor knows is an ancestor or descendant, current or former stepchild or stepparent, parent's brother or sister, sibling's child, or a son- or daughter-in-law, among others (incest).",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "sexual",
+    "family-violence"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F2",
+     "when": "With the actor's ancestor or descendant by blood or adoption — 25.02(a)(1)",
+     "cite": "(c)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-25.02"
+  },
+  {
+   "sec": "25.03",
+   "name": "Interference with Child Custody",
+   "summary": "Takes or retains a child under 18 knowing it violates a custody order; or, knowing a custody suit is pending, takes the child out of the court's jurisdiction to deprive the court of authority; or a noncustodial parent who knows the child is under another's custody entices or takes the child.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "child",
+    "restraint"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Any violation",
+     "cite": "(d)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-25.03"
+  },
+  {
+   "sec": "25.031",
+   "name": "Agreement to Abduct from Custody",
+   "summary": "For pay or a promise of pay, agrees to abduct a child under 18 by force, threat, misrepresentation, stealth, or unlawful entry, knowing someone else has lawful custody — with an overt act by one of the parties.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "child",
+    "restraint",
+    "group"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-25.031"
+  },
+  {
+   "sec": "25.04",
+   "name": "Enticing a Child",
+   "summary": "With intent to interfere with lawful custody, knowingly entices, persuades, or takes a child under 18 from a parent, guardian, or person standing in their place.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "child",
+    "restraint"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "The actor intended to commit a felony against the child",
+     "cite": "(b)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-25.04"
+  },
+  {
+   "sec": "25.05",
+   "name": "Criminal Nonsupport",
+   "summary": "Intentionally or knowingly fails to provide support for the individual's child under 18, or a child under a court order of support.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "child",
+    "family-violence"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Any violation",
+     "cite": "(f)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-25.05"
+  },
+  {
+   "sec": "25.06",
+   "name": "Harboring Runaway Child",
+   "summary": "Knowingly harbors a child while criminally negligent about whether the child is under 18 and has escaped custody of a peace officer, probation officer, or juvenile facility, or is voluntarily absent from home without consent of the parent or guardian for a substantial time or without intent to return.",
+   "mental": [
+    "knowingly",
+    "criminal negligence"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "child"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(d)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-25.06"
+  },
+  {
+   "sec": "25.07",
+   "name": "Violation of Certain Court Orders or Conditions of Bond (Family Violence, Sexual Assault, Stalking, Trafficking)",
+   "summary": "In violation of a protective order, magistrate's emergency protection order, or bond condition in a family violence, child abuse, sexual assault or abuse, indecent assault, stalking, or trafficking case, commits family violence or an act furthering trafficking, sexual assault, indecent assault, or stalking; communicates with the protected person in a prohibited way; goes to or near places named in the order; possesses a firearm; harms or threatens the protected person's pet; tampers with a GPS monitor; or tracks the protected person's property or vehicle.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "family-violence",
+    "government",
+    "deadly-weapon",
+    "prior",
+    "firearm",
+    "electronic"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Base offense",
+     "cite": "(g)",
+     "kind": "base"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Violated an order issued after the defendant's conviction or deferred adjudication, protecting a victim of that offense",
+     "cite": "(g)(1)(A)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Violated the order or bond condition while possessing a deadly weapon",
+     "cite": "(g)(1)(B)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Two or more prior convictions under 25.07 or 25.072 (or one of each)",
+     "cite": "(g)(2)(A)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "F3",
+     "when": "Violated the order or bond condition by committing an assault or stalking",
+     "cite": "(g)(2)(B)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-25.07"
+  },
+  {
+   "sec": "25.071",
+   "name": "Violation of Protective Order Preventing Offense Caused by Bias or Prejudice",
+   "summary": "In violation of a bias-or-prejudice protective order, knowingly or intentionally commits an assaultive or property offense against the protected person, communicates with them in a threatening or harassing way, or goes to or near their residence or workplace.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "government"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(d)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-25.071"
+  },
+  {
+   "sec": "25.072",
+   "name": "Repeated Violation of Certain Court Orders or Conditions of Bond",
+   "summary": "Two or more times within 12 months, engages in conduct that is an offense under 25.07 (violation of protective order or bond condition).",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "Each act must be a 25.07 violation (knowing or intentional).",
+   "tags": [
+    "family-violence",
+    "government",
+    "deadly-weapon",
+    "continuous"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Base offense",
+     "cite": "(e)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F2",
+     "when": "At least one violation was committed while possessing a deadly weapon (a 25.07(g)(1)(B) state jail felony)",
+     "cite": "(e)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-25.072"
+  },
+  {
+   "sec": "25.08",
+   "name": "Sale or Purchase of Child",
+   "summary": "Having custody of a child under 18, offers or agrees to accept something of value for delivering the child for adoption or custody; or offers or agrees to give something of value to obtain a child that way (outside lawful adoption expenses).",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "child",
+    "trafficking"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F2",
+     "when": "With intent to commit trafficking, solicitation of prostitution, compelling prostitution, or sexual performance by a child",
+     "cite": "(c)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-25.08"
+  },
+  {
+   "sec": "25.081",
+   "name": "Unregulated Custody Transfer of Adopted Child",
+   "summary": "Knowingly conducts, facilitates, or participates in transferring an adopted child to someone outside a lawful process (court order, licensed agency, or relative placement) without intending to return the child.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "child",
+    "trafficking"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F2",
+     "when": "With intent to commit trafficking, solicitation of prostitution, compelling prostitution, or a child sexual-performance or child-pornography offense",
+     "cite": "(c)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-25.081"
+  },
+  {
+   "sec": "25.09",
+   "name": "Advertising for Placement of Child",
+   "summary": "Advertises in the public media that the person will place, provide, or obtain a child for adoption or permanent custody (unless a licensed child-placing agency or other exempt entity).",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "child",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "A prior conviction under this section",
+     "cite": "(c)",
+     "kind": "prior"
+    }
+   ],
+   "id": "PE-25.09"
+  },
+  {
+   "sec": "25.10",
+   "name": "Interference with Rights of Guardian of the Person",
+   "summary": "Takes, retains, or conceals a ward knowing it interferes with the guardian's possessory right.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "restraint",
+    "disabled",
+    "elderly"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-25.10"
+  },
+  {
+   "sec": "25.11",
+   "name": "Continuous Violence Against the Family",
+   "summary": "Two or more times within 12 months, commits bodily-injury assault (22.01(a)(1)) against a family member, household member, or dating partner (one or more victims).",
+   "mental": [
+    "intentionally",
+    "knowingly",
+    "recklessly"
+   ],
+   "mentalNote": "Each act must be bodily-injury assault: intentionally, knowingly, or recklessly.",
+   "tags": [
+    "family-violence",
+    "bodily-injury",
+    "continuous"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Any violation",
+     "cite": "(e)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-25.11"
+  }
+ ]
+}

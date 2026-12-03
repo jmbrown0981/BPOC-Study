@@ -1,0 +1,186 @@
+{
+ "code": "PE",
+ "ch": "19",
+ "title": "Penal Code Chapter 19 — Criminal Homicide",
+ "rules": [
+  {
+   "sec": "19.01",
+   "title": "Types of criminal homicide",
+   "text": "Causing the death of an individual intentionally, knowingly, recklessly, or with criminal negligence. Criminal homicide is murder, capital murder, manslaughter, or criminally negligent homicide."
+  },
+  {
+   "sec": "19.06",
+   "title": "Unborn children",
+   "text": "Chapter 19 does not apply to the death of an unborn child caused by the mother, a lawful medical procedure with consent (including assisted reproduction), or a lawfully dispensed or prescribed drug."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "19.02",
+   "name": "Murder",
+   "summary": "Intentionally or knowingly causes a death; intends serious bodily injury and commits an act clearly dangerous to human life that causes a death; commits or attempts a felony (other than manslaughter) and, in the course of it or immediate flight, commits an act clearly dangerous to human life that causes a death (felony murder); or knowingly manufactures or delivers fentanyl (Penalty Group 1-B) and someone dies from it.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "death",
+    "controlled-substance"
+   ],
+   "grades": [
+    {
+     "lvl": "F1",
+     "when": "Murder under any subdivision of (b)",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F2",
+     "when": "Defendant proves at punishment that the killing was under the immediate influence of sudden passion arising from adequate cause",
+     "cite": "(d)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-19.02"
+  },
+  {
+   "sec": "19.03",
+   "name": "Capital Murder",
+   "summary": "Commits murder under 19.02(b)(1) (intentional or knowing) with an aggravating circumstance: the victim was a peace officer or firefighter on duty; it was committed during kidnapping, burglary, robbery, aggravated sexual assault, arson, obstruction or retaliation, or certain terroristic threats; for pay; during an escape; in prison; more than one victim; the victim was under 15; or the victim was a judge, in retaliation.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "death",
+    "peace-officer",
+    "child",
+    "custody"
+   ],
+   "grades": [
+    {
+     "lvl": "CAP",
+     "when": "Victim was a peace officer or firefighter acting in the lawful discharge of an official duty, and the actor knew it",
+     "cite": "(a)(1)",
+     "kind": "circumstance",
+     "lc": "(b)"
+    },
+    {
+     "lvl": "CAP",
+     "when": "Intentionally committed during kidnapping, burglary, robbery, aggravated sexual assault, arson, obstruction or retaliation, or certain terroristic threats",
+     "cite": "(a)(2)",
+     "kind": "circumstance",
+     "lc": "(b)"
+    },
+    {
+     "lvl": "CAP",
+     "when": "For remuneration, or employing another for remuneration",
+     "cite": "(a)(3)",
+     "kind": "circumstance",
+     "lc": "(b)"
+    },
+    {
+     "lvl": "CAP",
+     "when": "While escaping or attempting to escape a penal institution",
+     "cite": "(a)(4)",
+     "kind": "circumstance",
+     "lc": "(b)"
+    },
+    {
+     "lvl": "CAP",
+     "when": "While incarcerated: murders a prison employee, or murders to further a combination (gang)",
+     "cite": "(a)(5)",
+     "kind": "circumstance",
+     "lc": "(b)"
+    },
+    {
+     "lvl": "CAP",
+     "when": "While incarcerated for murder or capital murder, or serving life or 99 years for aggravated kidnapping, aggravated sexual assault, or aggravated robbery",
+     "cite": "(a)(6)",
+     "kind": "circumstance",
+     "lc": "(b)"
+    },
+    {
+     "lvl": "CAP",
+     "when": "More than one person, in the same transaction or the same scheme or course of conduct",
+     "cite": "(a)(7)",
+     "kind": "circumstance",
+     "lc": "(b)"
+    },
+    {
+     "lvl": "CAP",
+     "when": "Victim was under 10 years of age",
+     "cite": "(a)(8)",
+     "kind": "circumstance",
+     "lc": "(b)"
+    },
+    {
+     "lvl": "CAP",
+     "when": "Victim was 10 or older but younger than 15",
+     "cite": "(a)(9)",
+     "kind": "circumstance",
+     "lc": "(b)"
+    },
+    {
+     "lvl": "CAP",
+     "when": "Victim was a judge or justice, killed in retaliation for or on account of that service or status",
+     "cite": "(a)(10)",
+     "kind": "circumstance",
+     "lc": "(b)"
+    }
+   ],
+   "note": "Lesser included offenses (murder, etc.) are available if capital murder isn't proved (19.03(c)). A uniform or badge creates a presumption the actor knew the victim was a peace officer or firefighter (19.03(d)).",
+   "id": "PE-19.03"
+  },
+  {
+   "sec": "19.04",
+   "name": "Manslaughter",
+   "summary": "Recklessly causes the death of an individual.",
+   "mental": [
+    "recklessly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "death"
+   ],
+   "grades": [
+    {
+     "lvl": "F2",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F1",
+     "when": "The death was caused by conduct constituting Damaging a Critical Infrastructure Facility (28.09)",
+     "cite": "(b)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-19.04"
+  },
+  {
+   "sec": "19.05",
+   "name": "Criminally Negligent Homicide",
+   "summary": "Causes the death of an individual by criminal negligence.",
+   "mental": [
+    "criminal negligence"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "death"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Any criminally negligent homicide",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-19.05"
+  }
+ ]
+}

@@ -1,0 +1,245 @@
+{
+ "code": "PE",
+ "ch": "36",
+ "title": "Penal Code Chapter 36 — Bribery and Corrupt Influence",
+ "rules": [
+  {
+   "sec": "36.10",
+   "title": "Exceptions",
+   "text": "Sections 36.08 and 36.09 don't apply to fees prescribed by law, gifts from close relatives or people with an independent relationship, political contributions reported as required, items worth less than $50 (other than cash), and other listed exceptions."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "36.02",
+   "name": "Bribery",
+   "summary": "Intentionally or knowingly offers, confers, or agrees to confer on another — or solicits, accepts, or agrees to accept — any benefit as consideration for a public servant's, party official's, or voter's decision, vote, or exercise of discretion; for official discretion in a judicial or administrative proceeding; or for violating a public servant's legal duty.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "government",
+    "public-servant",
+    "financial"
+   ],
+   "grades": [
+    {
+     "lvl": "F2",
+     "when": "Any bribery",
+     "cite": "(e)",
+     "kind": "base"
+    }
+   ],
+   "note": "It is no defense that the benefit was offered after the official act, or that the recipient wasn't qualified to act (36.02(b)–(c)).",
+   "id": "PE-36.02"
+  },
+  {
+   "sec": "36.03",
+   "name": "Coercion of Public Servant or Voter",
+   "summary": "By means of coercion (threats), influences or attempts to influence a public servant in a specific exercise of official power or duty, or a voter not to vote or to vote a particular way.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "government",
+    "public-servant-victim",
+    "threat"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "The coercion is a threat to commit a felony",
+     "cite": "(b)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-36.03"
+  },
+  {
+   "sec": "36.04",
+   "name": "Improper Influence",
+   "summary": "Privately addresses a communication to a public servant who exercises official discretion in an adjudicatory proceeding, with intent to influence the outcome on a basis other than what the law allows (e.g. ex parte contact with a judge).",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "government",
+    "public-servant-victim"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-36.04"
+  },
+  {
+   "sec": "36.05",
+   "name": "Tampering with Witness",
+   "summary": "With intent to influence a witness or prospective witness in an official proceeding, offers or confers any benefit, or coerces them, to testify falsely, withhold testimony or evidence, elude process, skip a proceeding, or abandon or delay a prosecution (a); or a witness knowingly solicits or accepts a benefit to do so (b). In a family violence case, an act of family violence meant to influence the witness counts as coercion (e-3).",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "government",
+    "witness",
+    "family-violence",
+    "threat",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Base offense",
+     "cite": "(d)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "In a criminal prosecution: the same category as the most serious offense charged in that case",
+     "cite": "(d)",
+     "kind": "circumstance",
+     "match": "same category of offense as the most serious offense charged"
+    },
+    {
+     "lvl": "F1",
+     "when": "The most serious offense charged is a capital felony",
+     "cite": "(e)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "The proceeding involves family violence — the greater of third degree or the most serious offense charged",
+     "cite": "(e-1)(1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F2",
+     "when": "Family violence proceeding and a prior family-violence conviction — the greater of second degree or the most serious offense charged",
+     "cite": "(e-2)(1)",
+     "kind": "prior"
+    }
+   ],
+   "id": "PE-36.05"
+  },
+  {
+   "sec": "36.06",
+   "name": "Obstruction or Retaliation",
+   "summary": "Intentionally or knowingly harms or threatens to harm another by an unlawful act in retaliation for, or to prevent or delay, the person's service or status as a public servant, witness, prospective witness, informant, or someone who reported (or intends to report) a crime (a); or posts or discloses a public servant's home address or phone number with intent to cause harm or threat of harm (a-1).",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "government",
+    "public-servant-victim",
+    "peace-officer",
+    "witness",
+    "threat",
+    "fear-threat",
+    "electronic",
+    "bodily-injury"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F2",
+     "when": "The victim was harmed or threatened because of service or status as a juror",
+     "cite": "(c)(1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F2",
+     "when": "Posting or disclosing a public servant's address or phone (a-1) resulted in bodily injury to the public servant or a family or household member",
+     "cite": "(c)(2)",
+     "kind": "circumstance"
+    }
+   ],
+   "note": "\"Public servant\" in this section includes honorably retired peace officers.",
+   "id": "PE-36.06"
+  },
+  {
+   "sec": "36.07",
+   "name": "Acceptance of Honorarium",
+   "summary": "A public servant solicits, accepts, or agrees to accept an honorarium for services the public servant would not have been asked to provide but for their official position or duties.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "government",
+    "public-servant"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-36.07"
+  },
+  {
+   "sec": "36.08",
+   "name": "Gift to Public Servant by Person Subject to Jurisdiction",
+   "summary": "A public servant who regulates, inspects, investigates, has custody of prisoners, litigates for the government, handles government contracts or payments, or exercises judicial or administrative authority solicits, accepts, or agrees to accept a benefit from a person the public servant knows is subject to that authority or interested in the matter.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "government",
+    "public-servant"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(h)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-36.08"
+  },
+  {
+   "sec": "36.09",
+   "name": "Offering Gift to Public Servant",
+   "summary": "Offers, confers, or agrees to confer any benefit on a public servant that the person knows the public servant is prohibited by law from accepting.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "government",
+    "public-servant-victim"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-36.09"
+  }
+ ]
+}

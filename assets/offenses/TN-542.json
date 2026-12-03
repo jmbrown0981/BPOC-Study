@@ -1,0 +1,57 @@
+{
+ "code": "TN",
+ "ch": "542",
+ "title": "Transportation Code Chapter 542 — General Provisions (Rules of the Road)",
+ "rules": [
+  {
+   "sec": "542.301",
+   "title": "General offense",
+   "text": "Doing something Subtitle C (Chapters 541–600) prohibits, or failing to do something it requires, is an offense — a misdemeanor unless stated otherwise. That is what makes the \"operator shall\" rules in Chapters 544, 545, and 547 enforceable."
+  },
+  {
+   "sec": "542.401",
+   "title": "General penalty",
+   "text": "Unless another penalty is stated, a fine of $1 to $200."
+  },
+  {
+   "sec": "542.404",
+   "title": "Construction or maintenance work zone",
+   "text": "When workers are present and the citation says so, the minimum and maximum fines double (not for inspection, pedestrian/bicycle, seat belt, or child seat offenses)."
+  },
+  {
+   "sec": "542.4045",
+   "title": "Failure to yield causing injury",
+   "text": "If a failure to yield the right-of-way causes a collision injuring someone other than the driver: fine $500–$2,000 for bodily injury; $1,000–$4,000 for serious bodily injury."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "542.501",
+   "name": "Failure to Comply with Lawful Order of Police Officer",
+   "summary": "Wilfully fails or refuses to comply with a lawful order or direction of a police officer, a school crossing guard (stopping traffic for pedestrians in a school crosswalk, or trained and directing traffic in a school zone), or an escort flagger for an oversize or overweight load.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "\"Wilfully\" fails or refuses to comply.",
+   "tags": [
+    "vehicle",
+    "peace-officer",
+    "moving",
+    "work-zone",
+    "school-zone"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "id": "TN-542.501"
+  }
+ ]
+}

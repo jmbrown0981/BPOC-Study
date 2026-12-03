@@ -1,0 +1,76 @@
+{
+ "code": "PE",
+ "ch": "72",
+ "title": "Penal Code Chapter 72 — Racketeering",
+ "rules": [],
+ "offenses": [
+  {
+   "sec": "72.02",
+   "name": "Use of Proceeds Derived from Racketeering or Unlawful Debt Collection",
+   "summary": "Intentionally uses or invests any part of proceeds the person knows came from a pattern of racketeering or the collection of an unlawful debt in acquiring an interest in, or establishing or operating, an enterprise.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "group",
+    "financial"
+   ],
+   "grades": [
+    {
+     "lvl": "F2",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-72.02"
+  },
+  {
+   "sec": "72.03",
+   "name": "Acquisition of Interest in Property or Control of Enterprise Through Racketeering",
+   "summary": "Knowingly, through a pattern of racketeering or collection of an unlawful debt, acquires or maintains an interest in or control of an enterprise or real property.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "group",
+    "financial",
+    "real-property"
+   ],
+   "grades": [
+    {
+     "lvl": "F2",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-72.03"
+  },
+  {
+   "sec": "72.04",
+   "name": "Participation in Enterprise Through Racketeering",
+   "summary": "Employed by or associated with an enterprise, knowingly conducts or participates in its affairs through a pattern of racketeering or collection of an unlawful debt.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "group",
+    "financial"
+   ],
+   "grades": [
+    {
+     "lvl": "F2",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-72.04"
+  }
+ ]
+}

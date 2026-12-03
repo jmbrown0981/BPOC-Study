@@ -1,0 +1,285 @@
+{
+ "code": "PE",
+ "ch": "39",
+ "title": "Penal Code Chapter 39 — Abuse of Office",
+ "rules": [
+  {
+   "sec": "39.01",
+   "title": "Definitions",
+   "text": "\"Law relating to a public servant's office or employment\" means a law that specifically applies to a person acting in that capacity and imposes a duty or governs conduct. \"Misuse\" means to deal with property contrary to an agreement, a law, or the fiduciary duty owed."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "39.02",
+   "name": "Abuse of Official Capacity",
+   "summary": "A public servant, intending to obtain a benefit or to harm or defraud another, intentionally or knowingly violates a law relating to the office or employment (a)(1), or misuses government property, services, personnel, or anything of value in the public servant's custody because of the job (a)(2).",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "government",
+    "public-servant",
+    "value",
+    "property"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Violating a law relating to the office — 39.02(a)(1)",
+     "cite": "(b)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "C",
+     "when": "Misusing government property — value of the use: Less than $100",
+     "cite": "(c)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "B",
+     "when": "Misusing government property — value of the use: $100 or more but less than $750",
+     "cite": "(c)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "A",
+     "when": "Misusing government property — value of the use: $750 or more but less than $2,500",
+     "cite": "(c)(3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Misusing government property — value of the use: $2,500 or more but less than $30,000",
+     "cite": "(c)(4)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Misusing government property — value of the use: $30,000 or more but less than $150,000",
+     "cite": "(c)(5)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Misusing government property — value of the use: $150,000 or more but less than $300,000",
+     "cite": "(c)(6)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Misusing government property — value of the use: $300,000 or more",
+     "cite": "(c)(7)",
+     "kind": "value"
+    }
+   ],
+   "id": "PE-39.02"
+  },
+  {
+   "sec": "39.03",
+   "name": "Official Oppression",
+   "summary": "A public servant acting under color of office or employment intentionally subjects another to mistreatment or to an arrest, detention, search, seizure, dispossession, assessment, or lien the public servant knows is unlawful; intentionally denies or impedes another's exercise of a right, knowing the conduct is unlawful; or intentionally subjects another to sexual harassment.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "government",
+    "public-servant",
+    "peace-officer",
+    "sexual"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Base offense",
+     "cite": "(d)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "Intent to impair the accuracy of data reported to the Texas Education Agency",
+     "cite": "(d)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-39.03"
+  },
+  {
+   "sec": "39.04",
+   "name": "Violations of the Civil Rights of Person in Custody; Improper Sexual Activity with Person in Custody",
+   "summary": "An official or employee of a correctional or juvenile facility, a contractor, or a peace officer intentionally denies or impedes a person in custody in exercising a right, knowing the conduct is unlawful (a)(1); or engages in sexual contact or intercourse with a person in custody (a)(2). A TDCJ, TJJD, juvenile, or supervision employee also may not have sexual contact with someone under their supervision (f).",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "government",
+    "public-servant",
+    "custody",
+    "sexual",
+    "child",
+    "peace-officer"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Denying or impeding the rights of a person in custody — (a)(1)",
+     "cite": "(b)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F2",
+     "when": "Sexual activity with a person in custody — (a)(2)",
+     "cite": "(b)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F1",
+     "when": "Sexual activity with an individual in TJJD custody or a juvenile facility",
+     "cite": "(b)(1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F1",
+     "when": "Sexual activity with a juvenile offender in a correctional facility",
+     "cite": "(b)(2)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "A",
+     "when": "Denying or impeding rights — (a)(1)",
+     "cite": "(b)#2",
+     "kind": "circumstance",
+     "note": "The other version of 39.04(b)."
+    },
+    {
+     "lvl": "F2",
+     "when": "Sexual activity with a person in custody — (a)(2)",
+     "cite": "(b)#2",
+     "kind": "circumstance",
+     "note": "The other version of 39.04(b)."
+    },
+    {
+     "lvl": "SJF",
+     "when": "A corrections or supervision employee's sexual contact with a person under supervision — 39.04(f)",
+     "cite": "(g)",
+     "kind": "circumstance"
+    }
+   ],
+   "note": "The Legislature passed two versions of 39.04(b); in the other version, denying rights is a Class A misdemeanor. Both are shown.",
+   "id": "PE-39.04"
+  },
+  {
+   "sec": "39.041",
+   "name": "Improper Sexual Activity with Committed Person",
+   "summary": "A Texas Civil Commitment Office officer or employee, or a civil commitment facility contractor or employee, engages in sexual contact or intercourse with a person committed to the facility.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "government",
+    "public-servant",
+    "custody",
+    "sexual"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-39.041"
+  },
+  {
+   "sec": "39.05",
+   "name": "Failure to Report Death of Prisoner",
+   "summary": "A person required to investigate and report the death of a prisoner in custody (CCP 49.18 or 49A.153), or to give notice of or investigate an inmate's death (Government Code 501.055), fails to do so or omits material facts.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "government",
+    "custody",
+    "death"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-39.05"
+  },
+  {
+   "sec": "39.06",
+   "name": "Misuse of Official Information",
+   "summary": "A public servant uses nonpublic information obtained through the job to acquire a financial interest or speculate, or coerces another not to report the information to law enforcement (a); intending to obtain a benefit or harm or defraud, discloses or uses nonpublic information for a nongovernmental purpose (b); or someone solicits or receives such information from a public servant (c).",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "(b) and (c): intent to obtain a benefit or to harm or defraud. (a) names no mental state beyond reliance on nonpublic information.",
+   "tags": [
+    "government",
+    "public-servant",
+    "value"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Base offense",
+     "cite": "(e)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "Net pecuniary gain less than $150,000",
+     "cite": "(g)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Net pecuniary gain $150,000 or more but less than $300,000",
+     "cite": "(g)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Net pecuniary gain $300,000 or more",
+     "cite": "(g)(3)",
+     "kind": "value"
+    }
+   ],
+   "id": "PE-39.06"
+  },
+  {
+   "sec": "39.07",
+   "name": "Failure to Comply with Immigration Detainer Request",
+   "summary": "A sheriff, chief of police, constable, or other person with primary authority over a jail, having custody of a person subject to an ICE detainer request, knowingly fails to comply with the request.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "government",
+    "public-servant",
+    "custody"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-39.07"
+  }
+ ]
+}

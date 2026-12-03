@@ -1,0 +1,1506 @@
+{
+ "code": "HS",
+ "ch": "481",
+ "title": "Health & Safety Code Chapter 481 — Controlled Substances Act",
+ "rules": [
+  {
+   "sec": "481.002",
+   "title": "Weight and abuse units",
+   "text": "Weight includes adulterants and dilutants (anything added to increase bulk or quantity). Penalty Group 1-A (LSD) is graded by abuse units: each tab, blotter square, or other marked unit (or each 10 mg of unmarked paper), or 40 micrograms including adulterants if in liquid or solid form (481.002(50))."
+  },
+  {
+   "sec": "481.102",
+   "title": "Penalty groups",
+   "text": "PG 1 (481.102): cocaine, methamphetamine, heroin, oxycodone, hydrocodone, PCP, GHB, and others. PG 1-A (481.1021): LSD and related compounds. PG 1-B (481.1022): fentanyl and its analogues. PG 2 (481.103): hallucinogens such as MDMA, psilocybin, mescaline, and non-marihuana THC. PG 2-A (481.1031): synthetic cannabinoids. PG 3 (481.104): e.g. alprazolam, diazepam, methylphenidate, anabolic steroids. PG 4 (481.105): limited-quantity narcotic compounds such as low-dose codeine preparations. Check the group lists for any specific substance."
+  },
+  {
+   "sec": "481.134",
+   "title": "Drug-free zones",
+   "text": "Committed within 1,000 feet of a school, youth center, or playground, on a school bus, or (actor 18+) near a residential treatment center: low-level possession and delivery grades jump to a fixed level (subsections (d)–(f)), and higher grades get 5 more years on the minimum and a doubled maximum fine (481.134(c)). Delivery near a college, youth center, playground, public pool, or video arcade goes up one degree ((b)). Increased punishment can't run concurrently."
+  },
+  {
+   "sec": "481.115",
+   "title": "Good Samaritan defense",
+   "text": "For the lowest possession grades (e.g. PG 1 under 1 gram, marihuana 4 ounces or less, paraphernalia), it is a defense that the actor was the first to call for help for someone's overdose and stayed and cooperated, or was the overdose victim. Not available if officers were already arresting the actor or serving a warrant, the actor has a prior drug conviction or deferred adjudication, or the actor used the defense in the last 18 months (481.115(g)–(h) and parallel subsections)."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "481.112",
+   "name": "Manufacture or Delivery — Penalty Group 1",
+   "summary": "Knowingly manufactures, delivers, or possesses with intent to deliver a Penalty Group 1 substance (e.g. cocaine, methamphetamine, heroin, oxycodone, hydrocodone, PCP, GHB). Weight is aggregate weight, including adulterants and dilutants.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "controlled-substance",
+    "pg1",
+    "delivery",
+    "weight",
+    "school-zone",
+    "child",
+    "death",
+    "sbi",
+    "electronic"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Less than 1 gram",
+     "cite": "(b)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F2",
+     "when": "1 gram or more but less than 4 grams",
+     "cite": "(c)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F1",
+     "when": "4 grams or more but less than 200 grams",
+     "cite": "(d)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F1",
+     "when": "200 grams or more but less than 400 grams",
+     "cite": "(e)",
+     "kind": "amount",
+     "pun": "life or 10–99 years; fine up to $100,000"
+    },
+    {
+     "lvl": "F1",
+     "when": "400 grams or more",
+     "cite": "(f)",
+     "kind": "amount",
+     "pun": "life or 15–99 years; fine up to $250,000"
+    },
+    {
+     "lvl": "+1",
+     "when": "Manufacture with a child under 18 present on the premises (applies to the under-1 g and 1–4 g grades)",
+     "cite": "(1)",
+     "sec": "481.1122",
+     "kind": "enhancement",
+     "match": "increased by one degree",
+     "from": [
+      "SJF",
+      "F2"
+     ],
+     "note": "For 200–400 g the minimum becomes 15 years; for 400 g+ it becomes 20 years (481.1122(2)–(3))."
+    },
+    {
+     "lvl": "+1",
+     "when": "Drug-free zone — within 1,000 feet of a college or university, youth center, or playground, or within 300 feet of a public pool or video arcade",
+     "cite": "(b)",
+     "sec": "481.134",
+     "kind": "enhancement",
+     "match": "punishable as a felony of the (second|first) degree",
+     "from": [
+      "SJF",
+      "F2"
+     ]
+    },
+    {
+     "lvl": "+1",
+     "when": "Used or attempted to use a child under 18 to commit or assist in the offense",
+     "cite": "(a)",
+     "sec": "481.140",
+     "kind": "enhancement",
+     "match": "increased by one degree",
+     "from": [
+      "SJF",
+      "F2"
+     ]
+    },
+    {
+     "lvl": "+1",
+     "when": "Someone died or suffered serious bodily injury from using the substance the actor manufactured or delivered (found at guilt-innocence)",
+     "cite": "(a)",
+     "sec": "481.141",
+     "kind": "enhancement",
+     "match": "increased by one degree",
+     "from": [
+      "SJF",
+      "F2"
+     ],
+     "note": "Not available if the actor is also prosecuted for murder under PC 19.02(b)(4) for the same episode."
+    },
+    {
+     "lvl": "+1",
+     "when": "Used a social media platform to further the delivery",
+     "cite": "(b)",
+     "sec": "481.142",
+     "kind": "enhancement",
+     "match": "next higher category",
+     "from": [
+      "SJF",
+      "F2"
+     ],
+     "note": "A first-degree felony instead gets 5 more years on the minimum and a doubled maximum fine."
+    },
+    {
+     "lvl": "F1",
+     "when": "Used force or threatened force against the child or another to get the child's help",
+     "cite": "(a)",
+     "kind": "circumstance",
+     "sec": "481.140",
+     "match": "felony of the first degree"
+    },
+    {
+     "lvl": "F3",
+     "when": "Drug-free zone — less than 1 gram, committed within 1,000 feet of a school, youth center, or playground, on a school bus, or (actor 18+) within 1,000 feet of a residential treatment center",
+     "cite": "(d)",
+     "kind": "circumstance",
+     "sec": "481.134"
+    }
+   ],
+   "id": "HS-481.112"
+  },
+  {
+   "sec": "481.1121",
+   "name": "Manufacture or Delivery — Penalty Group 1-A",
+   "summary": "Knowingly manufactures, delivers, or possesses with intent to deliver a Penalty Group 1-A substance (LSD and certain related compounds). Graded by abuse units (a single dose: a tab, blotter square, etc.), not weight.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "controlled-substance",
+    "pg1a",
+    "delivery",
+    "count",
+    "school-zone",
+    "child",
+    "death",
+    "sbi",
+    "electronic"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Fewer than 20 abuse units",
+     "cite": "(b)(1)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F2",
+     "when": "20 or more but fewer than 80 abuse units",
+     "cite": "(b)(2)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F1",
+     "when": "80 or more but fewer than 4,000 abuse units",
+     "cite": "(b)(3)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F1",
+     "when": "4,000 or more abuse units",
+     "cite": "(b)(4)",
+     "kind": "amount",
+     "pun": "life or 15–99 years; fine up to $250,000"
+    },
+    {
+     "lvl": "+1",
+     "when": "Drug-free zone — within 1,000 feet of a college or university, youth center, or playground, or within 300 feet of a public pool or video arcade",
+     "cite": "(b)",
+     "sec": "481.134",
+     "kind": "enhancement",
+     "match": "punishable as a felony of the (second|first) degree",
+     "from": [
+      "SJF",
+      "F2"
+     ]
+    },
+    {
+     "lvl": "+1",
+     "when": "Used or attempted to use a child under 18 to commit or assist in the offense",
+     "cite": "(a)",
+     "sec": "481.140",
+     "kind": "enhancement",
+     "match": "increased by one degree",
+     "from": [
+      "SJF",
+      "F2"
+     ]
+    },
+    {
+     "lvl": "+1",
+     "when": "Someone died or suffered serious bodily injury from using the substance the actor manufactured or delivered (found at guilt-innocence)",
+     "cite": "(a)",
+     "sec": "481.141",
+     "kind": "enhancement",
+     "match": "increased by one degree",
+     "from": [
+      "SJF",
+      "F2"
+     ],
+     "note": "Not available if the actor is also prosecuted for murder under PC 19.02(b)(4) for the same episode."
+    },
+    {
+     "lvl": "+1",
+     "when": "Used a social media platform to further the delivery",
+     "cite": "(b)",
+     "sec": "481.142",
+     "kind": "enhancement",
+     "match": "next higher category",
+     "from": [
+      "SJF",
+      "F2"
+     ],
+     "note": "A first-degree felony instead gets 5 more years on the minimum and a doubled maximum fine."
+    },
+    {
+     "lvl": "F1",
+     "when": "Used force or threatened force against the child or another to get the child's help",
+     "cite": "(a)",
+     "kind": "circumstance",
+     "sec": "481.140",
+     "match": "felony of the first degree"
+    },
+    {
+     "lvl": "F3",
+     "when": "Drug-free zone — fewer than 20 abuse units, committed within 1,000 feet of a school, youth center, or playground, on a school bus, or (actor 18+) within 1,000 feet of a residential treatment center",
+     "cite": "(d)",
+     "kind": "circumstance",
+     "sec": "481.134"
+    }
+   ],
+   "id": "HS-481.1121"
+  },
+  {
+   "sec": "481.1123",
+   "name": "Manufacture or Delivery — Penalty Group 1-B",
+   "summary": "Knowingly manufactures, delivers, or possesses with intent to deliver a Penalty Group 1-B substance (fentanyl and its analogues). Note the base level starts at third degree, one step above Penalty Group 1.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "controlled-substance",
+    "pg1b",
+    "delivery",
+    "weight",
+    "school-zone",
+    "child",
+    "death",
+    "sbi",
+    "electronic"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Less than 1 gram",
+     "cite": "(b)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F2",
+     "when": "1 gram or more but less than 4 grams",
+     "cite": "(c)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F1",
+     "when": "4 grams or more but less than 200 grams",
+     "cite": "(d)",
+     "kind": "amount",
+     "pun": "life or 10–99 years; fine up to $20,000"
+    },
+    {
+     "lvl": "F1",
+     "when": "200 grams or more but less than 400 grams",
+     "cite": "(e)",
+     "kind": "amount",
+     "pun": "life or 15–99 years; fine up to $200,000"
+    },
+    {
+     "lvl": "F1",
+     "when": "400 grams or more",
+     "cite": "(f)",
+     "kind": "amount",
+     "pun": "life or 20–99 years; fine up to $500,000"
+    },
+    {
+     "lvl": "+1",
+     "when": "Drug-free zone — within 1,000 feet of a college or university, youth center, or playground, or within 300 feet of a public pool or video arcade",
+     "cite": "(b)",
+     "sec": "481.134",
+     "kind": "enhancement",
+     "match": "punishable as a felony of the (second|first) degree",
+     "from": [
+      "F3",
+      "F2"
+     ]
+    },
+    {
+     "lvl": "+1",
+     "when": "Used or attempted to use a child under 18 to commit or assist in the offense",
+     "cite": "(a)",
+     "sec": "481.140",
+     "kind": "enhancement",
+     "match": "increased by one degree",
+     "from": [
+      "F3",
+      "F2"
+     ]
+    },
+    {
+     "lvl": "+1",
+     "when": "Someone died or suffered serious bodily injury from using the substance the actor manufactured or delivered (found at guilt-innocence)",
+     "cite": "(a)",
+     "sec": "481.141",
+     "kind": "enhancement",
+     "match": "increased by one degree",
+     "from": [
+      "F3",
+      "F2"
+     ],
+     "note": "Not available if the actor is also prosecuted for murder under PC 19.02(b)(4) for the same episode."
+    },
+    {
+     "lvl": "+1",
+     "when": "Used a social media platform to further the delivery",
+     "cite": "(b)",
+     "sec": "481.142",
+     "kind": "enhancement",
+     "match": "next higher category",
+     "from": [
+      "F3",
+      "F2"
+     ],
+     "note": "A first-degree felony instead gets 5 more years on the minimum and a doubled maximum fine."
+    },
+    {
+     "lvl": "F1",
+     "when": "Used force or threatened force against the child or another to get the child's help",
+     "cite": "(a)",
+     "kind": "circumstance",
+     "sec": "481.140",
+     "match": "felony of the first degree"
+    }
+   ],
+   "note": "If someone dies from fentanyl the actor knowingly manufactured or delivered, it can be charged as murder under Penal Code 19.02(b)(4).",
+   "id": "HS-481.1123"
+  },
+  {
+   "sec": "481.113",
+   "name": "Manufacture or Delivery — Penalty Group 2 or 2-A",
+   "summary": "Knowingly manufactures, delivers, or possesses with intent to deliver a Penalty Group 2 substance (e.g. MDMA/ecstasy, psilocybin, mescaline, non-marihuana THC) or 2-A substance (synthetic cannabinoids — \"K2\", \"spice\").",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "controlled-substance",
+    "pg2",
+    "pg2a",
+    "delivery",
+    "weight",
+    "school-zone",
+    "child",
+    "death",
+    "sbi",
+    "electronic"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Less than 1 gram",
+     "cite": "(b)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F2",
+     "when": "1 gram or more but less than 4 grams",
+     "cite": "(c)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F1",
+     "when": "4 grams or more but less than 400 grams",
+     "cite": "(d)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F1",
+     "when": "400 grams or more",
+     "cite": "(e)",
+     "kind": "amount",
+     "pun": "life or 10–99 years; fine up to $100,000"
+    },
+    {
+     "lvl": "+1",
+     "when": "Drug-free zone — within 1,000 feet of a college or university, youth center, or playground, or within 300 feet of a public pool or video arcade",
+     "cite": "(b)",
+     "sec": "481.134",
+     "kind": "enhancement",
+     "match": "punishable as a felony of the (second|first) degree",
+     "from": [
+      "SJF",
+      "F2"
+     ]
+    },
+    {
+     "lvl": "+1",
+     "when": "Used or attempted to use a child under 18 to commit or assist in the offense",
+     "cite": "(a)",
+     "sec": "481.140",
+     "kind": "enhancement",
+     "match": "increased by one degree",
+     "from": [
+      "SJF",
+      "F2"
+     ]
+    },
+    {
+     "lvl": "+1",
+     "when": "Someone died or suffered serious bodily injury from using the substance the actor manufactured or delivered (found at guilt-innocence)",
+     "cite": "(a)",
+     "sec": "481.141",
+     "kind": "enhancement",
+     "match": "increased by one degree",
+     "from": [
+      "SJF",
+      "F2"
+     ],
+     "note": "Not available if the actor is also prosecuted for murder under PC 19.02(b)(4) for the same episode."
+    },
+    {
+     "lvl": "+1",
+     "when": "Used a social media platform to further the delivery",
+     "cite": "(b)",
+     "sec": "481.142",
+     "kind": "enhancement",
+     "match": "next higher category",
+     "from": [
+      "SJF",
+      "F2"
+     ],
+     "note": "A first-degree felony instead gets 5 more years on the minimum and a doubled maximum fine."
+    },
+    {
+     "lvl": "F1",
+     "when": "Used force or threatened force against the child or another to get the child's help",
+     "cite": "(a)",
+     "kind": "circumstance",
+     "sec": "481.140",
+     "match": "felony of the first degree"
+    },
+    {
+     "lvl": "F3",
+     "when": "Drug-free zone — less than 1 gram, committed within 1,000 feet of a school, youth center, or playground, on a school bus, or (actor 18+) within 1,000 feet of a residential treatment center",
+     "cite": "(d)",
+     "kind": "circumstance",
+     "sec": "481.134"
+    }
+   ],
+   "id": "HS-481.113"
+  },
+  {
+   "sec": "481.114",
+   "name": "Manufacture or Delivery — Penalty Group 3 or 4",
+   "summary": "Knowingly manufactures, delivers, or possesses with intent to deliver a Penalty Group 3 substance (e.g. alprazolam, diazepam, methylphenidate, anabolic steroids) or Penalty Group 4 substance (limited-quantity compounds such as low-dose codeine cough preparations).",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "controlled-substance",
+    "pg3",
+    "pg4",
+    "delivery",
+    "weight",
+    "school-zone",
+    "child",
+    "death",
+    "sbi",
+    "electronic"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Less than 28 grams",
+     "cite": "(b)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F2",
+     "when": "28 grams or more but less than 200 grams",
+     "cite": "(c)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F1",
+     "when": "200 grams or more but less than 400 grams",
+     "cite": "(d)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F1",
+     "when": "400 grams or more",
+     "cite": "(e)",
+     "kind": "amount",
+     "pun": "life or 10–99 years; fine up to $100,000"
+    },
+    {
+     "lvl": "+1",
+     "when": "Drug-free zone — within 1,000 feet of a college or university, youth center, or playground, or within 300 feet of a public pool or video arcade",
+     "cite": "(b)",
+     "sec": "481.134",
+     "kind": "enhancement",
+     "match": "punishable as a felony of the (second|first) degree",
+     "from": [
+      "SJF",
+      "F2"
+     ]
+    },
+    {
+     "lvl": "+1",
+     "when": "Used or attempted to use a child under 18 to commit or assist in the offense",
+     "cite": "(a)",
+     "sec": "481.140",
+     "kind": "enhancement",
+     "match": "increased by one degree",
+     "from": [
+      "SJF",
+      "F2"
+     ]
+    },
+    {
+     "lvl": "+1",
+     "when": "Someone died or suffered serious bodily injury from using the substance the actor manufactured or delivered (found at guilt-innocence)",
+     "cite": "(a)",
+     "sec": "481.141",
+     "kind": "enhancement",
+     "match": "increased by one degree",
+     "from": [
+      "SJF",
+      "F2"
+     ],
+     "note": "Not available if the actor is also prosecuted for murder under PC 19.02(b)(4) for the same episode."
+    },
+    {
+     "lvl": "+1",
+     "when": "Used a social media platform to further the delivery",
+     "cite": "(b)",
+     "sec": "481.142",
+     "kind": "enhancement",
+     "match": "next higher category",
+     "from": [
+      "SJF",
+      "F2"
+     ],
+     "note": "A first-degree felony instead gets 5 more years on the minimum and a doubled maximum fine."
+    },
+    {
+     "lvl": "F1",
+     "when": "Used force or threatened force against the child or another to get the child's help",
+     "cite": "(a)",
+     "kind": "circumstance",
+     "sec": "481.140",
+     "match": "felony of the first degree"
+    },
+    {
+     "lvl": "F3",
+     "when": "Drug-free zone — less than 28 grams, committed within 1,000 feet of a school, youth center, or playground, on a school bus, or (actor 18+) within 1,000 feet of a residential treatment center",
+     "cite": "(d)",
+     "kind": "circumstance",
+     "sec": "481.134"
+    }
+   ],
+   "id": "HS-481.114"
+  },
+  {
+   "sec": "481.120",
+   "name": "Delivery of Marihuana",
+   "summary": "Knowingly or intentionally delivers marihuana. Small amounts are graded by whether the actor was paid (remuneration).",
+   "mental": [
+    "knowingly",
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "controlled-substance",
+    "marihuana",
+    "delivery",
+    "weight",
+    "school-zone",
+    "child",
+    "electronic"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "¼ ounce or less, and no remuneration",
+     "cite": "(b)(1)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "A",
+     "when": "¼ ounce or less, for remuneration",
+     "cite": "(b)(2)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "SJF",
+     "when": "More than ¼ ounce, up to 5 pounds",
+     "cite": "(b)(3)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F2",
+     "when": "More than 5 pounds, up to 50 pounds",
+     "cite": "(b)(4)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F1",
+     "when": "More than 50 pounds, up to 2,000 pounds",
+     "cite": "(b)(5)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F1",
+     "when": "More than 2,000 pounds",
+     "cite": "(b)(6)",
+     "kind": "amount",
+     "pun": "life or 10–99 years; fine up to $100,000"
+    },
+    {
+     "lvl": "+1",
+     "when": "Drug-free zone — within 1,000 feet of a college or university, youth center, or playground, or within 300 feet of a public pool or video arcade",
+     "cite": "(b)",
+     "sec": "481.134",
+     "kind": "enhancement",
+     "match": "punishable as a felony of the (second|first) degree",
+     "from": [
+      "SJF",
+      "F2"
+     ]
+    },
+    {
+     "lvl": "+1",
+     "when": "Used or attempted to use a child under 18 to commit or assist in the offense",
+     "cite": "(a)",
+     "sec": "481.140",
+     "kind": "enhancement",
+     "match": "increased by one degree",
+     "from": [
+      "SJF",
+      "F2"
+     ]
+    },
+    {
+     "lvl": "+1",
+     "when": "Used a social media platform to further the delivery",
+     "cite": "(b)",
+     "sec": "481.142",
+     "kind": "enhancement",
+     "match": "next higher category",
+     "from": [
+      "B",
+      "A",
+      "SJF",
+      "F2"
+     ],
+     "note": "A first-degree felony instead gets 5 more years on the minimum and a doubled maximum fine."
+    },
+    {
+     "lvl": "F1",
+     "when": "Used force or threatened force against the child or another to get the child's help",
+     "cite": "(a)",
+     "kind": "circumstance",
+     "sec": "481.140",
+     "match": "felony of the first degree"
+    },
+    {
+     "lvl": "F3",
+     "when": "Drug-free zone — more than ¼ ounce, up to 5 pounds, committed within 1,000 feet of a school, youth center, or playground, on a school bus, or (actor 18+) within 1,000 feet of a residential treatment center",
+     "cite": "(d)",
+     "kind": "circumstance",
+     "sec": "481.134"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Drug-free zone — ¼ ounce or less, for remuneration, committed within 1,000 feet of a school, youth center, or playground, on a school bus, or (actor 18+) within 1,000 feet of a residential treatment center",
+     "cite": "(e)",
+     "kind": "circumstance",
+     "sec": "481.134"
+    },
+    {
+     "lvl": "A",
+     "when": "Drug-free zone — ¼ ounce or less, no remuneration, committed within 1,000 feet of a school, youth center, or playground, on a school bus, or (actor 18+) within 1,000 feet of a residential treatment center",
+     "cite": "(f)",
+     "kind": "circumstance",
+     "sec": "481.134",
+     "note": "Doesn't apply inside a private residence with no minor present (481.134(g))."
+    }
+   ],
+   "id": "HS-481.120"
+  },
+  {
+   "sec": "481.122",
+   "name": "Delivery of Controlled Substance or Marihuana to Child",
+   "summary": "Knowingly delivers a Penalty Group 1, 1-A, 1-B, 2, or 3 substance, or marihuana, to a child under 18, to someone enrolled in a primary or secondary school, or to someone the actor believes will deliver it to one of them. May also be prosecuted under the regular delivery section.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "controlled-substance",
+    "delivery",
+    "child",
+    "school",
+    "pg1",
+    "pg1a",
+    "pg1b",
+    "pg2",
+    "pg3",
+    "marihuana",
+    "death",
+    "sbi",
+    "electronic"
+   ],
+   "grades": [
+    {
+     "lvl": "F2",
+     "when": "Any delivery to a child or school student",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "+1",
+     "when": "Used or attempted to use a child under 18 to commit or assist in the offense",
+     "cite": "(a)",
+     "sec": "481.140",
+     "kind": "enhancement",
+     "match": "increased by one degree",
+     "from": [
+      "F2"
+     ]
+    },
+    {
+     "lvl": "+1",
+     "when": "Someone died or suffered serious bodily injury from using the substance the actor manufactured or delivered (found at guilt-innocence)",
+     "cite": "(a)",
+     "sec": "481.141",
+     "kind": "enhancement",
+     "match": "increased by one degree",
+     "from": [
+      "F2"
+     ],
+     "note": "Not available if the actor is also prosecuted for murder under PC 19.02(b)(4) for the same episode."
+    },
+    {
+     "lvl": "+1",
+     "when": "Used a social media platform to further the delivery",
+     "cite": "(b)",
+     "sec": "481.142",
+     "kind": "enhancement",
+     "match": "next higher category",
+     "from": [
+      "F2"
+     ],
+     "note": "A first-degree felony instead gets 5 more years on the minimum and a doubled maximum fine."
+    },
+    {
+     "lvl": "F1",
+     "when": "Used force or threatened force against the child or another to get the child's help",
+     "cite": "(a)",
+     "kind": "circumstance",
+     "sec": "481.140",
+     "match": "felony of the first degree"
+    }
+   ],
+   "note": "Affirmative defense: the actor was a child, or was under 21 and delivered ¼ ounce or less of marihuana without remuneration (481.122(b)).",
+   "id": "HS-481.122"
+  },
+  {
+   "sec": "481.115",
+   "name": "Possession — Penalty Group 1 or 1-B",
+   "summary": "Knowingly or intentionally possesses a Penalty Group 1 substance (e.g. cocaine, methamphetamine, heroin) or 1-B substance (fentanyl), without a valid prescription.",
+   "mental": [
+    "knowingly",
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "controlled-substance",
+    "pg1",
+    "pg1b",
+    "possession",
+    "weight",
+    "school-zone"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Less than 1 gram",
+     "cite": "(b)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F3",
+     "when": "1 gram or more but less than 4 grams",
+     "cite": "(c)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F2",
+     "when": "4 grams or more but less than 200 grams",
+     "cite": "(d)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F1",
+     "when": "200 grams or more but less than 400 grams",
+     "cite": "(e)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F1",
+     "when": "400 grams or more",
+     "cite": "(f)",
+     "kind": "amount",
+     "pun": "life or 10–99 years; fine up to $100,000"
+    },
+    {
+     "lvl": "F3",
+     "when": "Drug-free zone — less than 1 gram, committed within 1,000 feet of a school, youth center, or playground, on a school bus, or (actor 18+) within 1,000 feet of a residential treatment center",
+     "cite": "(d)",
+     "kind": "circumstance",
+     "sec": "481.134"
+    }
+   ],
+   "id": "HS-481.115"
+  },
+  {
+   "sec": "481.1151",
+   "name": "Possession — Penalty Group 1-A",
+   "summary": "Knowingly possesses a Penalty Group 1-A substance (LSD and related compounds). Graded by abuse units.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "controlled-substance",
+    "pg1a",
+    "possession",
+    "count",
+    "school-zone"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Fewer than 20 abuse units",
+     "cite": "(b)(1)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F3",
+     "when": "20 or more but fewer than 80 abuse units",
+     "cite": "(b)(2)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F2",
+     "when": "80 or more but fewer than 4,000 abuse units",
+     "cite": "(b)(3)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F1",
+     "when": "4,000 or more but fewer than 8,000 abuse units",
+     "cite": "(b)(4)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F1",
+     "when": "8,000 or more abuse units",
+     "cite": "(b)(5)",
+     "kind": "amount",
+     "pun": "life or 15–99 years; fine up to $250,000"
+    },
+    {
+     "lvl": "F3",
+     "when": "Drug-free zone — fewer than 20 abuse units, committed within 1,000 feet of a school, youth center, or playground, on a school bus, or (actor 18+) within 1,000 feet of a residential treatment center",
+     "cite": "(d)",
+     "kind": "circumstance",
+     "sec": "481.134"
+    }
+   ],
+   "id": "HS-481.1151"
+  },
+  {
+   "sec": "481.116",
+   "name": "Possession — Penalty Group 2",
+   "summary": "Knowingly or intentionally possesses a Penalty Group 2 substance (e.g. MDMA/ecstasy, psilocybin, mescaline, non-marihuana THC such as concentrates and vape oil), without a valid prescription.",
+   "mental": [
+    "knowingly",
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "controlled-substance",
+    "pg2",
+    "possession",
+    "weight",
+    "school-zone"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Less than 1 gram",
+     "cite": "(b)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F3",
+     "when": "1 gram or more but less than 4 grams",
+     "cite": "(c)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F2",
+     "when": "4 grams or more but less than 400 grams",
+     "cite": "(d)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F1",
+     "when": "400 grams or more",
+     "cite": "(e)",
+     "kind": "amount",
+     "pun": "life or 5–99 years; fine up to $50,000"
+    },
+    {
+     "lvl": "F3",
+     "when": "Drug-free zone — less than 1 gram, committed within 1,000 feet of a school, youth center, or playground, on a school bus, or (actor 18+) within 1,000 feet of a residential treatment center",
+     "cite": "(d)",
+     "kind": "circumstance",
+     "sec": "481.134"
+    }
+   ],
+   "id": "HS-481.116"
+  },
+  {
+   "sec": "481.1161",
+   "name": "Possession — Penalty Group 2-A",
+   "summary": "Knowingly possesses a Penalty Group 2-A substance (synthetic cannabinoids — \"K2\", \"spice\"). Graded by the same weight brackets as marihuana.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "controlled-substance",
+    "pg2a",
+    "possession",
+    "weight",
+    "school-zone"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "2 ounces or less",
+     "cite": "(b)(1)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "A",
+     "when": "More than 2 ounces, up to 4 ounces",
+     "cite": "(b)(2)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "SJF",
+     "when": "More than 4 ounces, up to 5 pounds",
+     "cite": "(b)(3)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F3",
+     "when": "More than 5 pounds, up to 50 pounds",
+     "cite": "(b)(4)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F2",
+     "when": "More than 50 pounds, up to 2,000 pounds",
+     "cite": "(b)(5)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F1",
+     "when": "More than 2,000 pounds",
+     "cite": "(b)(6)",
+     "kind": "amount",
+     "pun": "life or 5–99 years; fine up to $50,000"
+    },
+    {
+     "lvl": "F3",
+     "when": "Drug-free zone — more than 4 ounces, up to 5 pounds, committed within 1,000 feet of a school, youth center, or playground, on a school bus, or (actor 18+) within 1,000 feet of a residential treatment center",
+     "cite": "(d)",
+     "kind": "circumstance",
+     "sec": "481.134"
+    }
+   ],
+   "id": "HS-481.1161"
+  },
+  {
+   "sec": "481.117",
+   "name": "Possession — Penalty Group 3",
+   "summary": "Knowingly or intentionally possesses a Penalty Group 3 substance (e.g. alprazolam/Xanax, diazepam, methylphenidate, anabolic steroids), without a valid prescription.",
+   "mental": [
+    "knowingly",
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "controlled-substance",
+    "pg3",
+    "possession",
+    "weight",
+    "school-zone"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Less than 28 grams",
+     "cite": "(b)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F3",
+     "when": "28 grams or more but less than 200 grams",
+     "cite": "(c)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F2",
+     "when": "200 grams or more but less than 400 grams",
+     "cite": "(d)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F1",
+     "when": "400 grams or more",
+     "cite": "(e)",
+     "kind": "amount",
+     "pun": "life or 5–99 years; fine up to $50,000"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Drug-free zone — less than 28 grams, committed within 1,000 feet of a school, youth center, or playground, on a school bus, or (actor 18+) within 1,000 feet of a residential treatment center",
+     "cite": "(e)",
+     "kind": "circumstance",
+     "sec": "481.134"
+    }
+   ],
+   "id": "HS-481.117"
+  },
+  {
+   "sec": "481.118",
+   "name": "Possession — Penalty Group 4",
+   "summary": "Knowingly or intentionally possesses a Penalty Group 4 substance (limited-quantity compounds, e.g. low-dose codeine cough preparations), without a valid prescription.",
+   "mental": [
+    "knowingly",
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "controlled-substance",
+    "pg4",
+    "possession",
+    "weight",
+    "school-zone"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Less than 28 grams",
+     "cite": "(b)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F3",
+     "when": "28 grams or more but less than 200 grams",
+     "cite": "(c)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F2",
+     "when": "200 grams or more but less than 400 grams",
+     "cite": "(d)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F1",
+     "when": "400 grams or more",
+     "cite": "(e)",
+     "kind": "amount",
+     "pun": "life or 5–99 years; fine up to $50,000"
+    },
+    {
+     "lvl": "A",
+     "when": "Drug-free zone — less than 28 grams, committed within 1,000 feet of a school, youth center, or playground, on a school bus, or (actor 18+) within 1,000 feet of a residential treatment center",
+     "cite": "(f)",
+     "kind": "circumstance",
+     "sec": "481.134",
+     "note": "Doesn't apply inside a private residence with no minor present (481.134(g))."
+    }
+   ],
+   "id": "HS-481.118"
+  },
+  {
+   "sec": "481.121",
+   "name": "Possession of Marihuana",
+   "summary": "Knowingly or intentionally possesses a usable quantity of marihuana.",
+   "mental": [
+    "knowingly",
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "controlled-substance",
+    "marihuana",
+    "possession",
+    "weight",
+    "school-zone"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "2 ounces or less",
+     "cite": "(b)(1)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "A",
+     "when": "More than 2 ounces, up to 4 ounces",
+     "cite": "(b)(2)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "SJF",
+     "when": "More than 4 ounces, up to 5 pounds",
+     "cite": "(b)(3)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F3",
+     "when": "More than 5 pounds, up to 50 pounds",
+     "cite": "(b)(4)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F2",
+     "when": "More than 50 pounds, up to 2,000 pounds",
+     "cite": "(b)(5)",
+     "kind": "amount"
+    },
+    {
+     "lvl": "F1",
+     "when": "More than 2,000 pounds",
+     "cite": "(b)(6)",
+     "kind": "amount",
+     "pun": "life or 5–99 years; fine up to $50,000"
+    },
+    {
+     "lvl": "F3",
+     "when": "Drug-free zone — more than 4 ounces, up to 5 pounds, committed within 1,000 feet of a school, youth center, or playground, on a school bus, or (actor 18+) within 1,000 feet of a residential treatment center",
+     "cite": "(d)",
+     "kind": "circumstance",
+     "sec": "481.134"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Drug-free zone — more than 2 ounces, up to 4 ounces, committed within 1,000 feet of a school, youth center, or playground, on a school bus, or (actor 18+) within 1,000 feet of a residential treatment center",
+     "cite": "(e)",
+     "kind": "circumstance",
+     "sec": "481.134"
+    },
+    {
+     "lvl": "A",
+     "when": "Drug-free zone — 2 ounces or less, committed within 1,000 feet of a school, youth center, or playground, on a school bus, or (actor 18+) within 1,000 feet of a residential treatment center",
+     "cite": "(f)",
+     "kind": "circumstance",
+     "sec": "481.134",
+     "note": "Doesn't apply inside a private residence with no minor present (481.134(g))."
+    }
+   ],
+   "id": "HS-481.121"
+  },
+  {
+   "sec": "481.119",
+   "name": "Manufacture, Delivery, or Possession of Miscellaneous Substances",
+   "summary": "Knowingly manufactures, delivers, or possesses with intent to deliver — or knowingly or intentionally possesses — a controlled substance placed on a schedule by the commissioner but not listed in any penalty group.",
+   "mental": [
+    "knowingly",
+    "intentionally"
+   ],
+   "mentalNote": "Manufacture or delivery: knowingly. Possession: knowingly or intentionally.",
+   "tags": [
+    "controlled-substance",
+    "unlisted",
+    "delivery",
+    "possession",
+    "prior",
+    "school-zone",
+    "electronic"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Possession",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "A",
+     "when": "Manufacture or delivery",
+     "cite": "(a)",
+     "kind": "base"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Manufacture or delivery, with one prior conviction under (a)",
+     "cite": "(a)(1)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "F3",
+     "when": "Manufacture or delivery, with two or more prior convictions under (a)",
+     "cite": "(a)(2)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "+1",
+     "when": "Used a social media platform to further the delivery",
+     "cite": "(b)",
+     "sec": "481.142",
+     "kind": "enhancement",
+     "match": "next higher category",
+     "from": [
+      "B",
+      "A",
+      "SJF",
+      "F3"
+     ],
+     "note": "A first-degree felony instead gets 5 more years on the minimum and a doubled maximum fine."
+    },
+    {
+     "lvl": "SJF",
+     "when": "Drug-free zone — manufacture or delivery, committed within 1,000 feet of a school, youth center, or playground, on a school bus, or (actor 18+) within 1,000 feet of a residential treatment center",
+     "cite": "(e)",
+     "kind": "circumstance",
+     "sec": "481.134"
+    },
+    {
+     "lvl": "A",
+     "when": "Drug-free zone — possession, committed within 1,000 feet of a school, youth center, or playground, on a school bus, or (actor 18+) within 1,000 feet of a residential treatment center",
+     "cite": "(f)",
+     "kind": "circumstance",
+     "sec": "481.134",
+     "note": "Doesn't apply inside a private residence with no minor present (481.134(g))."
+    }
+   ],
+   "id": "HS-481.119"
+  },
+  {
+   "sec": "481.124",
+   "name": "Possession or Transport of Chemicals with Intent to Manufacture",
+   "summary": "With intent to unlawfully manufacture a controlled substance, possesses or transports anhydrous ammonia, an immediate precursor, or a chemical precursor. Intent to make methamphetamine is presumed from certain combinations (e.g. pseudoephedrine plus lithium, lye, solvents, or lab glassware).",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "controlled-substance",
+    "manufacture",
+    "pg1",
+    "pg1a",
+    "pg1b",
+    "pg2",
+    "pg3",
+    "pg4",
+    "unlisted"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Intended substance is scheduled but not in a penalty group",
+     "cite": "(d)(4)",
+     "kind": "base"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Intended substance is in Penalty Group 3 or 4",
+     "cite": "(d)(3)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "Intended substance is in Penalty Group 2",
+     "cite": "(d)(2)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F2",
+     "when": "Intended substance is in Penalty Group 1, 1-A, or 1-B",
+     "cite": "(d)(1)",
+     "kind": "base"
+    }
+   ],
+   "id": "HS-481.124"
+  },
+  {
+   "sec": "481.125",
+   "name": "Possession or Delivery of Drug Paraphernalia",
+   "summary": "Knowingly or intentionally uses or possesses with intent to use drug paraphernalia (to grow, make, test, pack, store, conceal, or ingest a controlled substance); or delivers, possesses with intent to deliver, or manufactures with intent to deliver paraphernalia knowing the recipient intends that use.",
+   "mental": [
+    "knowingly",
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "controlled-substance",
+    "paraphernalia",
+    "possession",
+    "delivery",
+    "child",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Use, or possession with intent to use",
+     "cite": "(d)",
+     "kind": "base"
+    },
+    {
+     "lvl": "A",
+     "when": "Delivery, or possession or manufacture with intent to deliver",
+     "cite": "(e)",
+     "kind": "base"
+    },
+    {
+     "lvl": "A",
+     "when": "Delivery, with a prior conviction under (b) or (c)",
+     "cite": "(e)",
+     "kind": "prior",
+     "match": "less than 90 days",
+     "pun": "jail 90 days to 1 year"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Actor 18+ delivers to someone under 18 and at least 3 years younger",
+     "cite": "(f)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "HS-481.125"
+  },
+  {
+   "sec": "481.126",
+   "name": "Illegal Barter, Expenditure, or Investment",
+   "summary": "Barters property or spends funds the actor knows came from a life-punishable first-degree drug felony (or from 50–2,000 lb marihuana possession); or barters, finances, or invests funds the actor knows or believes are intended to further one.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "controlled-substance",
+    "financial",
+    "marihuana"
+   ],
+   "grades": [
+    {
+     "lvl": "F2",
+     "when": "Proceeds of, or funding for, marihuana possession punishable under 481.121(b)(5)",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F1",
+     "when": "Proceeds of, or funding for, a first-degree drug felony punishable by life",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "HS-481.126"
+  },
+  {
+   "sec": "481.129",
+   "name": "Fraud (Controlled Substances and Prescriptions)",
+   "summary": "Knowingly obtains or tries to obtain a controlled substance by misrepresentation, forgery, or a fraudulent prescription; uses a fake or someone else's DEA number or prescription; forges a prescription signature; makes counterfeit-marking equipment or counterfeit substances; or delivers or possesses prescriptions or prescription forms without a valid medical purpose.",
+   "mental": [
+    "knowingly",
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "controlled-substance",
+    "prescription",
+    "deception",
+    "possession",
+    "delivery"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Possessing a prescription for a Schedule IV or V substance without a valid purpose",
+     "cite": "(g)(2)",
+     "kind": "item"
+    },
+    {
+     "lvl": "A",
+     "when": "Fraud under (a) involving a Schedule V substance",
+     "cite": "(d)(3)",
+     "kind": "item"
+    },
+    {
+     "lvl": "A",
+     "when": "Counterfeiting equipment, or manufacturing or delivering a counterfeit substance",
+     "cite": "(e)",
+     "kind": "base"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Possessing a prescription form, or a prescription for a Schedule II or III substance, without a valid purpose",
+     "cite": "(g)(1)",
+     "kind": "item"
+    },
+    {
+     "lvl": "F3",
+     "when": "Fraud under (a) involving a Schedule III or IV substance",
+     "cite": "(d)(2)",
+     "kind": "item"
+    },
+    {
+     "lvl": "F3",
+     "when": "Delivering a prescription for a Schedule III, IV, or V substance without a valid medical purpose",
+     "cite": "(f)(2)",
+     "kind": "item"
+    },
+    {
+     "lvl": "F2",
+     "when": "Fraud under (a) involving a Schedule I or II substance",
+     "cite": "(d)(1)",
+     "kind": "item"
+    },
+    {
+     "lvl": "F2",
+     "when": "Delivering a prescription form, or a prescription for a Schedule II substance, without a valid medical purpose",
+     "cite": "(f)(1)",
+     "kind": "item"
+    }
+   ],
+   "note": "Doctor-shopping (obtaining drugs that aren't medically necessary) is graded the same way by schedule under (a-1) and (d-1).",
+   "id": "HS-481.129"
+  }
+ ]
+}

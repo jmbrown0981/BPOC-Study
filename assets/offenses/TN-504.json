@@ -1,0 +1,137 @@
+{
+ "code": "TN",
+ "ch": "504",
+ "title": "Transportation Code Chapter 504 — License Plates",
+ "rules": [],
+ "offenses": [
+  {
+   "sec": "504.943",
+   "name": "Operation of Vehicle Without License Plates",
+   "summary": "Operates on a public highway a motor vehicle that doesn't display two license plates assigned for the period and placed as department rules require (one plate for a motorcycle, trailer, road tractor, or semitrailer).",
+   "mental": [],
+   "mentalNote": "The statute names no culpable mental state.",
+   "tags": [
+    "vehicle",
+    "registration"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "(e)",
+     "kind": "base",
+     "pun": "fine up to $200"
+    }
+   ],
+   "note": "The court may dismiss a missing-plate charge if fixed before the first court appearance, plus a fee up to $10 (504.943(d)).",
+   "id": "TN-504.943"
+  },
+  {
+   "sec": "504.944",
+   "name": "Operation of Vehicle with Wrong License Plates",
+   "summary": "Operates, or as owner permits another to operate, on a public highway a motor vehicle bearing a plate or registration insignia issued for a different vehicle.",
+   "mental": [],
+   "mentalNote": "The statute names no culpable mental state.",
+   "tags": [
+    "vehicle",
+    "registration"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base",
+     "pun": "fine $5–$200",
+     "sec": "504.948"
+    }
+   ],
+   "id": "TN-504.944"
+  },
+  {
+   "sec": "504.945",
+   "name": "Wrong, Fictitious, Altered, or Obscured License Plate",
+   "summary": "Attaches or displays a license plate issued for a different vehicle, under another law, or for a different period; a fictitious plate; or a plate with blurring or reflective matter, an unauthorized illuminated device or sticker, or a coating or covering that distorts visibility, obscures half or more of the state name, or covers the plate letters, numbers, or color.",
+   "mental": [],
+   "mentalNote": "The statute names no culpable mental state.",
+   "tags": [
+    "vehicle",
+    "registration",
+    "deception",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Wrong, expired-period, or obscured plate (other than covering the letters or numbers)",
+     "cite": "(b)",
+     "kind": "base",
+     "pun": "fine up to $200"
+    },
+    {
+     "lvl": "TM",
+     "when": "Covering or obscuring the plate letters, numbers, or color — (a)(7)(C)",
+     "cite": "(f)",
+     "kind": "base",
+     "pun": "fine up to $300"
+    },
+    {
+     "lvl": "TM",
+     "when": "Covering the plate (a)(7)(C), with one prior conviction",
+     "cite": "(f)(1)",
+     "kind": "prior",
+     "pun": "fine up to $600"
+    },
+    {
+     "lvl": "B",
+     "when": "Covering the plate (a)(7)(C), with two or more prior convictions",
+     "cite": "(f)(2)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "B",
+     "when": "The owner knowingly altered or made the plate's identification marks illegible",
+     "cite": "(b)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "B",
+     "when": "Fictitious license plate — 504.945(a)(4)",
+     "cite": "(e)",
+     "kind": "circumstance"
+    }
+   ],
+   "note": "Trailer hitches, toll tags, wheelchair carriers, towed trailers, and bike racks don't count as obscuring (504.945(c)).",
+   "id": "TN-504.945"
+  },
+  {
+   "sec": "504.9465",
+   "name": "License Plate Flipper",
+   "summary": "With criminal negligence buys or possesses a \"license plate flipper\" (a device that switches between plates or flips a plate so its number can't be seen); or manufactures, sells, or distributes one.",
+   "mental": [
+    "criminal negligence"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "vehicle",
+    "registration",
+    "deception"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Buying or possessing a flipper",
+     "cite": "(b)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "A",
+     "when": "Manufacturing, selling, or distributing a flipper",
+     "cite": "(c)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "TN-504.9465"
+  }
+ ]
+}

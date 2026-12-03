@@ -1,0 +1,848 @@
+{
+ "code": "PE",
+ "ch": "42",
+ "title": "Penal Code Chapter 42 — Disorderly Conduct and Related Offenses",
+ "rules": [
+  {
+   "sec": "42.04",
+   "title": "Speech defense",
+   "text": "When conduct that would be unreasonable noise (42.01(a)(5)), obstructing a passageway (42.03), or a funeral disruption (42.055) consists of speech, peaceful assembly, or picketing, the actor must first be ordered to move, disperse, or stop before an arrest, unless they have already intentionally harmed others' interests."
+  },
+  {
+   "sec": "42.01",
+   "title": "Public place",
+   "text": "Includes a public school campus and school grounds (42.01(a-1)); see PC 1.07(a)(40) for the general definition."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "42.01",
+   "name": "Disorderly Conduct",
+   "summary": "Intentionally or knowingly, in a public place: uses abusive or vulgar language that tends to incite an immediate breach of the peace; makes an offensive gesture that tends to incite one; creates a noxious odor by chemical means; abuses or threatens someone in an obviously offensive manner; makes unreasonable noise (or near a private residence); fights; discharges a firearm (other than on a public road or shooting range); displays a firearm or deadly weapon in a manner calculated to alarm; discharges a firearm on or across a public road; exposes anus or genitals (reckless about others present); or, for a lewd or unlawful purpose, peeps into a dwelling, hotel room, restroom, or dressing room.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "public-place",
+    "firearm",
+    "deadly-weapon",
+    "fear-threat",
+    "sexual"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Any subdivision other than (a)(7) or (a)(8) — language, gestures, odor, threats, noise, fighting, firing across a road, exposure, peeping",
+     "cite": "(d)",
+     "kind": "base"
+    },
+    {
+     "lvl": "B",
+     "when": "Discharging a firearm in a public place (a)(7), or displaying a firearm or deadly weapon in a manner calculated to alarm (a)(8)",
+     "cite": "(d)",
+     "kind": "circumstance"
+    }
+   ],
+   "note": "Defense to (a)(4) abuse or threats: significant provocation (42.01(b)). Speech-based noise must be ordered to stop before arrest (42.04).",
+   "id": "PE-42.01"
+  },
+  {
+   "sec": "42.02",
+   "name": "Riot",
+   "summary": "Knowingly participates in a riot: an assembly of seven or more persons whose conduct creates an immediate danger of property damage or injury, substantially obstructs law enforcement or government functions, or by force or threat deprives anyone of a legal right.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "public-place",
+    "group",
+    "government"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Base offense",
+     "cite": "(e)",
+     "kind": "base"
+    }
+   ],
+   "note": "If anyone in the riot commits a higher-grade offense that furthered the riot's purpose or should have been anticipated, riot takes that offense's classification (42.02(f)).",
+   "id": "PE-42.02"
+  },
+  {
+   "sec": "42.03",
+   "name": "Obstructing Highway or Other Passageway",
+   "summary": "Without legal privilege, intentionally, knowingly, or recklessly obstructs a highway, street, sidewalk, railway, waterway, elevator, aisle, hallway, entrance, or exit the public has access to; or disobeys a reasonable order to move from a peace officer, firefighter, or person with authority to control the property, given to prevent obstruction or maintain safety.",
+   "mental": [
+    "intentionally",
+    "knowingly",
+    "recklessly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "public-place",
+    "peace-officer",
+    "vehicle",
+    "intoxication",
+    "bodily-injury",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "A",
+     "when": "Operating a vehicle in a reckless driving exhibition (\"street takeover\")",
+     "cite": "(d)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Knowingly prevents the passage of an emergency vehicle running lights or siren",
+     "cite": "(c-1)(1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Knowingly obstructs access to a hospital or emergency care facility",
+     "cite": "(c-1)(2)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Reckless driving exhibition, with a prior conviction under (d)",
+     "cite": "(e)(1)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Reckless driving exhibition while intoxicated",
+     "cite": "(e)(2)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Reckless driving exhibition, and someone suffered bodily injury",
+     "cite": "(e)(3)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-42.03"
+  },
+  {
+   "sec": "42.05",
+   "name": "Disrupting Meeting or Procession",
+   "summary": "With intent to prevent or disrupt a lawful meeting, procession, or gathering (in person or virtual), obstructs or interferes with it by physical action, verbal utterance, or electronic disturbance such as hacking.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "public-place",
+    "electronic"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-42.05"
+  },
+  {
+   "sec": "42.055",
+   "name": "Funeral Service Disruptions",
+   "summary": "From three hours before a funeral service begins until three hours after it ends, pickets within 1,000 feet of a facility or cemetery being used for the funeral.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "public-place"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-42.055"
+  },
+  {
+   "sec": "42.06",
+   "name": "False Alarm or Report",
+   "summary": "Knowingly initiates, communicates, or circulates a false report of a bombing, fire, offense, or other emergency, knowing it is false or baseless, that would ordinarily cause action by emergency services, place someone in fear of imminent serious bodily injury, or prevent or interrupt the use of a building, public place, or conveyance.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "deception",
+    "fear-threat",
+    "school",
+    "government"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "SJF",
+     "when": "The false report involves a school or college, public communications, transportation, water, gas, or power, or another public service",
+     "cite": "(b)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-42.06"
+  },
+  {
+   "sec": "42.0601",
+   "name": "False Report to Induce Emergency Response",
+   "summary": "Makes or causes a report of a crime or emergency to law enforcement or emergency responders, knowing it is false, that causes an emergency response, while reckless about whether the response could put someone in danger (\"swatting\").",
+   "mental": [
+    "knowingly",
+    "recklessly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "deception",
+    "peace-officer",
+    "sbi",
+    "death",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Two or more prior convictions under this section",
+     "cite": "(b)(1)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "F3",
+     "when": "False report of a crime, and someone suffered serious bodily injury or death from the lawful response",
+     "cite": "(b)(2)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-42.0601"
+  },
+  {
+   "sec": "42.061",
+   "name": "Silent or Abusive Calls to 9-1-1 Service",
+   "summary": "Calls or requests 9-1-1 service when there is no emergency and knowingly or intentionally remains silent or makes abusive or harassing statements to the dispatcher; or knowingly lets a phone under the person's control be used that way.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "electronic",
+    "government"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Any violation",
+     "cite": "(d)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-42.061"
+  },
+  {
+   "sec": "42.062",
+   "name": "Interference with Emergency Request for Assistance",
+   "summary": "Knowingly prevents or interferes with another person's ability to make an emergency call or request help (including from a family member in danger); or recklessly renders unusable a phone or device that would otherwise be used for that.",
+   "mental": [
+    "knowingly",
+    "recklessly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "electronic",
+    "family-violence",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "SJF",
+     "when": "A prior conviction under this section",
+     "cite": "(c)",
+     "kind": "prior"
+    }
+   ],
+   "id": "PE-42.062"
+  },
+  {
+   "sec": "42.07",
+   "name": "Harassment",
+   "summary": "With intent to harass, annoy, alarm, abuse, torment, or embarrass: initiates an obscene communication; threatens bodily injury or a felony; falsely reports a death or serious injury; causes repeated or anonymous calls; fails to hang up; sends repeated electronic communications reasonably likely to harass; publishes repeated harassing posts online; tracks or monitors another's property or vehicle without consent; or uses a disposable number for obscene or threatening calls.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "electronic",
+    "fear-threat",
+    "prior",
+    "child",
+    "protected-worker",
+    "government"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "A",
+     "when": "A prior conviction under this section",
+     "cite": "(c)(1)(A)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "A",
+     "when": "Repeated electronic messages or posts (a)(7)–(8) against a child under 18 intending the child to commit suicide or seriously injure themselves, or after violating a cyberbullying TRO or injunction",
+     "cite": "(c)(1)(B)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "A",
+     "when": "Against a utility employee or agent performing duties",
+     "cite": "(c)(1)(C)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "A",
+     "when": "Against a person the actor knows is a court employee",
+     "cite": "(c)(1)(D)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Against a court employee, with a prior conviction under this section",
+     "cite": "(c)(2)(A)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Against a judge",
+     "cite": "(c)(2)(B)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Against a judge, with a prior conviction under this section",
+     "cite": "(c)(3)",
+     "kind": "prior"
+    }
+   ],
+   "id": "PE-42.07"
+  },
+  {
+   "sec": "42.072",
+   "name": "Stalking",
+   "summary": "On more than one occasion, under the same scheme or course of conduct directed at a specific person, knowingly engages in conduct (including following, harassment, or tracking) that the actor knows or should know the person will regard as threatening bodily injury, death, or property damage to them, their family or household, or a dating partner; that causes the person to feel harassed, annoyed, alarmed, abused, tormented, embarrassed, offended, or in fear; and that would cause a reasonable person to feel that way.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "fear-threat",
+    "family-violence",
+    "electronic",
+    "continuous",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F2",
+     "when": "A prior stalking conviction (under this section or a similar law of another state, a tribe, a territory, or federal law)",
+     "cite": "(b)",
+     "kind": "prior"
+    }
+   ],
+   "id": "PE-42.072"
+  },
+  {
+   "sec": "42.074",
+   "name": "Unlawful Disclosure of Residence Address or Telephone Number",
+   "summary": "Posts on a publicly accessible website or discloses electronically someone's home address or phone number with intent to cause harm or a threat of harm to that person or a member of their family or household.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "electronic",
+    "bodily-injury",
+    "fear-threat"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "A",
+     "when": "Results in bodily injury to the individual or a family or household member",
+     "cite": "(b)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-42.074"
+  },
+  {
+   "sec": "42.075",
+   "name": "Disclosure of Confidential Information Regarding Family Violence or Victims of Trafficking Shelter Center",
+   "summary": "With intent to threaten the safety of an inhabitant of a family violence shelter or trafficking victims' shelter, discloses or publicizes its location or physical layout.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "family-violence",
+    "trafficking",
+    "fear-threat"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-42.075"
+  },
+  {
+   "sec": "42.08",
+   "name": "Abuse of Corpse",
+   "summary": "Without legal authority, knowingly disinters, disturbs, damages, dissects, carries away, or treats a human corpse offensively; conceals a corpse knowing it was illegally disinterred; buys, sells, or traffics in a corpse; sends a corpse out of state; or vandalizes or treats offensively a burial space.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "corpse-grave",
+    "property-damage"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Vandalizing or offensively treating the place where a corpse is interred — 42.08(a)(5)",
+     "cite": "(b)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Any other subdivision — disturbing, damaging, concealing, or trafficking a corpse",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-42.08"
+  },
+  {
+   "sec": "42.09",
+   "name": "Cruelty to Livestock Animals",
+   "summary": "Intentionally or knowingly tortures a livestock animal; unreasonably fails to provide food, water, or care, or abandons one in the person's custody; transports or confines one cruelly; poisons another's livestock; causes livestock to fight; uses live livestock as a dog-racing lure; trips a horse; or seriously overworks livestock.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "animal",
+    "livestock",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Neglect, abandonment, cruel transport or confinement, or overwork — (a)(2), (3), (4), (9)",
+     "cite": "(c)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Neglect, abandonment, cruel transport, or overwork, with two prior animal-cruelty convictions (42.09 or 42.092)",
+     "cite": "(c)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Torture, poisoning, fighting, lure use, or tripping a horse — (a)(1), (5), (6), (7), (8)",
+     "cite": "(c)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Torture, poisoning, fighting, lure use, or tripping a horse, with two prior animal-cruelty convictions",
+     "cite": "(c)",
+     "kind": "prior"
+    }
+   ],
+   "id": "PE-42.09"
+  },
+  {
+   "sec": "42.091",
+   "name": "Attack on Assistance Animal",
+   "summary": "Intentionally, knowingly, or recklessly attacks, injures, or kills an assistance animal (e.g. a guide dog); or incites or permits the actor's animal to do so.",
+   "mental": [
+    "intentionally",
+    "knowingly",
+    "recklessly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "animal",
+    "disabled"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Attacks an assistance animal",
+     "cite": "(c)(1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Injures an assistance animal",
+     "cite": "(c)(2)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Kills an assistance animal",
+     "cite": "(c)(3)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-42.091"
+  },
+  {
+   "sec": "42.092",
+   "name": "Cruelty to Nonlivestock Animals",
+   "summary": "Intentionally, knowingly, recklessly, or with criminal negligence: tortures or cruelly kills or seriously injures an animal; kills, poisons, or seriously injures another's animal without consent; unreasonably fails to provide food, water, care, or shelter; abandons; cruelly transports or confines; injures another's animal; causes animals to fight (other than dogs); uses a live animal as a dog-racing lure; or seriously overworks an animal.",
+   "mental": [
+    "intentionally",
+    "knowingly",
+    "recklessly",
+    "criminal negligence"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "animal",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Neglect, abandonment, cruel transport or confinement, bodily injury to another's animal, or overwork — (b)(3)–(6), (9)",
+     "cite": "(c)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Those subdivisions, with two prior animal-cruelty convictions (42.092 or 42.09)",
+     "cite": "(c)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Causing animals to fight, or using a live animal as a lure — (b)(7), (8)",
+     "cite": "(c-2)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Fighting or lure, with a prior conviction under this section or 42.09",
+     "cite": "(c-2)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "F3",
+     "when": "Torture, cruel killing or serious injury, or killing, poisoning, or seriously injuring another's animal — (b)(1), (2)",
+     "cite": "(c-1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F2",
+     "when": "Torture, killing, poisoning, or serious injury, with a prior conviction under (b)(1), (2), (7), (8) or 42.09",
+     "cite": "(c-1)",
+     "kind": "prior"
+    }
+   ],
+   "id": "PE-42.092"
+  },
+  {
+   "sec": "42.10",
+   "name": "Dog Fighting",
+   "summary": "Intentionally or knowingly causes a dog to fight another dog; profits from or operates a dog-fighting facility; lets property be used for it; possesses dog-fighting equipment or trains a dog for fighting; or attends a dog fight as a spectator.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "animal",
+    "gambling"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Equipment, training a dog to fight, or attending as a spectator — (a)(4)–(6)",
+     "cite": "(e)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Causing a dog fight, profiting from or operating one, or letting property be used — (a)(1)–(3)",
+     "cite": "(e)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-42.10"
+  },
+  {
+   "sec": "42.105",
+   "name": "Cockfighting",
+   "summary": "Knowingly causes a cock to fight; profits from a cockfight; lets property be used for it; trains a cock for fighting; deals in gaffs or slashers; or attends a cockfight as a spectator.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "animal",
+    "gambling",
+    "weapon",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Attending as a spectator — (b)(6)",
+     "cite": "(g)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "A",
+     "when": "Spectator, with a prior conviction under (b)(6)",
+     "cite": "(g)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "A",
+     "when": "Letting property be used, training a cock, or dealing in gaffs or slashers — (b)(3)–(5)",
+     "cite": "(g)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Causing a cockfight, or profiting from one — (b)(1)–(2)",
+     "cite": "(g)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-42.105"
+  },
+  {
+   "sec": "42.107",
+   "name": "Possession of Animal by Person Convicted of Animal Cruelty",
+   "summary": "Possesses or exercises control over an animal within five years after a conviction for attacking an assistance animal (42.091), cruelty to nonlivestock animals (42.092), or dog fighting (42.10), or a similar federal or out-of-state offense.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "animal",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "B",
+     "when": "A prior conviction under this section",
+     "cite": "(b)",
+     "kind": "prior"
+    }
+   ],
+   "id": "PE-42.107"
+  },
+  {
+   "sec": "42.11",
+   "name": "Destruction of Flag",
+   "summary": "Intentionally or knowingly damages, defaces, mutilates, or burns the flag of the United States or the State of Texas.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "property-damage"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(d)",
+     "kind": "base"
+    }
+   ],
+   "note": "Flag-burning prosecutions raise First Amendment problems (Texas v. Johnson, 1989).",
+   "id": "PE-42.11"
+  },
+  {
+   "sec": "42.12",
+   "name": "Discharge of Firearm in Certain Municipalities",
+   "summary": "Recklessly discharges a firearm inside the corporate limits of a municipality with a population of 100,000 or more.",
+   "mental": [
+    "recklessly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "firearm"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-42.12"
+  },
+  {
+   "sec": "42.13",
+   "name": "Use of Laser Pointers",
+   "summary": "Knowingly directs the light of a laser pointer at a uniformed safety officer, including a peace officer, security guard, firefighter, EMS worker, or other uniformed municipal, state, or federal officer.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "peace-officer",
+    "protected-worker",
+    "bodily-injury",
+    "sbi"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "Causes bodily injury to the officer",
+     "cite": "(c)(1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F1",
+     "when": "Causes serious bodily injury to the officer",
+     "cite": "(c)(2)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-42.13"
+  },
+  {
+   "sec": "42.14",
+   "name": "Illumination of Aircraft by Intense Light",
+   "summary": "Intentionally directs a laser pointer or other light at an aircraft, with enough intensity to impair the operator's ability to control it.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "vehicle"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "A",
+     "when": "The light impairs the operator's ability to control the aircraft",
+     "cite": "(c)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-42.14"
+  },
+  {
+   "sec": "42.15",
+   "name": "Operation of Unmanned Aircraft over Airport, Military Installation, or Spaceport",
+   "summary": "Intentionally or knowingly operates a drone over, or lets it contact, an airport, military installation, or spaceport, or flies close enough to interfere with operations.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "vehicle",
+    "prior",
+    "government"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Base offense",
+     "cite": "(d)",
+     "kind": "base"
+    },
+    {
+     "lvl": "A",
+     "when": "A prior conviction under this section",
+     "cite": "(d)",
+     "kind": "prior"
+    }
+   ],
+   "id": "PE-42.15"
+  }
+ ]
+}

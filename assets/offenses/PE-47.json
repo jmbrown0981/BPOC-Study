@@ -1,0 +1,123 @@
+{
+ "code": "PE",
+ "ch": "47",
+ "title": "Penal Code Chapter 47 — Gambling",
+ "rules": [
+  {
+   "sec": "47.01",
+   "title": "Definitions",
+   "text": "\"Bet\" is an agreement to win or lose something of value solely or partially by chance; bona fide business contracts and offers of prizes to contest participants are excluded. A \"gambling device\" is a contrivance that, for consideration, gives a chance to win something of value; amusement machines awarding only noncash merchandise of limited value are excluded."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "47.02",
+   "name": "Gambling",
+   "summary": "Makes a bet on the result of a game or contest or a participant's performance, or on a political nomination, appointment, or election; or plays and bets for money or anything of value at a game played with cards, dice, balls, or another gambling device.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "gambling"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Any violation",
+     "cite": "(d)",
+     "kind": "base"
+    }
+   ],
+   "note": "Defense: gambling in a private place where no one gets an economic benefit other than personal winnings and the risks are the same for all players (47.02(b)). A reasonable belief that the conduct was licensed bingo, a charitable raffle, the state lottery, or licensed racing is also a defense (47.02(c)).",
+   "id": "PE-47.02"
+  },
+  {
+   "sec": "47.03",
+   "name": "Gambling Promotion",
+   "summary": "Intentionally or knowingly operates or profits from a gambling place, engages in bookmaking, holds bets for gain, sells chances on games or contests, or for gain sets up or promotes a lottery or sells lottery tickets.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "gambling"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-47.03"
+  },
+  {
+   "sec": "47.04",
+   "name": "Keeping a Gambling Place",
+   "summary": "Knowingly uses or permits another to use any real estate, building, room, tent, vehicle, boat, or other property the person owns or controls as a gambling place.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "gambling",
+    "property"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-47.04"
+  },
+  {
+   "sec": "47.05",
+   "name": "Communicating Gambling Information",
+   "summary": "With intent to further gambling, knowingly communicates information about bets, betting odds, or changes in odds, or provides or maintains a means of communication for that purpose.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "gambling",
+    "electronic"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-47.05"
+  },
+  {
+   "sec": "47.06",
+   "name": "Possession of Gambling Device, Equipment, or Paraphernalia",
+   "summary": "With intent to further gambling, knowingly owns, manufactures, transfers, or possesses a gambling device (e.g. an illegal \"eight-liner\" paying cash), altered gambling equipment, or gambling paraphernalia.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "gambling"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(e)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-47.06"
+  }
+ ]
+}

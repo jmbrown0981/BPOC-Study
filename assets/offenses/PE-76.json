@@ -1,0 +1,214 @@
+{
+ "code": "PE",
+ "ch": "76",
+ "title": "Penal Code Chapter 76 — Terrorism",
+ "rules": [],
+ "offenses": [
+  {
+   "sec": "76.02",
+   "name": "Terrorism",
+   "summary": "Commits or conspires to commit a listed offense — homicide, unlawful restraint, kidnapping, trafficking, aggravated assault, aggravated sexual assault, felony deadly conduct or terroristic threat, consumer product tampering, arson, felony railroad interference, aggravated robbery, felony radio interference, or hoax bombs — with intent to intimidate or coerce the public, or to influence government policy or conduct by intimidation or coercion.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "Intent to intimidate, coerce, or influence as listed; the predicate offense carries its own mental state.",
+   "tags": [
+    "fear-threat",
+    "government",
+    "group"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Most serious predicate is a Class A misdemeanor",
+     "cite": "(b)(1)",
+     "kind": "circumstance",
+     "pun": "minimum 180 days"
+    },
+    {
+     "lvl": "+1",
+     "when": "One category higher than the most serious predicate offense",
+     "cite": "(b)",
+     "kind": "enhancement",
+     "from": [
+      "SJF",
+      "F3",
+      "F2"
+     ],
+     "match": "one category higher",
+     "rel": true
+    },
+    {
+     "lvl": "F1",
+     "when": "Most serious predicate is a first-degree felony",
+     "cite": "(b)(2)",
+     "kind": "circumstance",
+     "pun": "minimum 15 years"
+    }
+   ],
+   "id": "PE-76.02"
+  },
+  {
+   "sec": "76.03",
+   "name": "Aiding in Commission of Terrorism",
+   "summary": "Intentionally raises, solicits, collects, or provides material support or resources with intent or knowledge that they will be used to plan, prepare, carry out, or aid terrorism.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "government",
+    "group",
+    "financial"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "The terrorism offense aided is a Class A misdemeanor",
+     "cite": "(b)",
+     "kind": "relative",
+     "match": "same degree"
+    },
+    {
+     "lvl": "SJF",
+     "when": "The terrorism offense aided is a state jail felony",
+     "cite": "(b)",
+     "kind": "relative",
+     "match": "same degree"
+    },
+    {
+     "lvl": "F3",
+     "when": "The terrorism offense aided is a third-degree felony",
+     "cite": "(b)",
+     "kind": "relative",
+     "match": "same degree"
+    },
+    {
+     "lvl": "F2",
+     "when": "The terrorism offense aided is a second-degree felony",
+     "cite": "(b)",
+     "kind": "relative",
+     "match": "same degree"
+    },
+    {
+     "lvl": "F1",
+     "when": "The terrorism offense aided is a first-degree felony",
+     "cite": "(b)",
+     "kind": "relative",
+     "match": "same degree"
+    }
+   ],
+   "id": "PE-76.03"
+  },
+  {
+   "sec": "76.04",
+   "name": "Hindering Prosecution of Terrorism",
+   "summary": "With intent to hinder the arrest, prosecution, or punishment of another for terrorism or aiding terrorism, harbors or conceals them, helps them avoid arrest or escape, warns them, or tampers with evidence that might aid in their discovery.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "government",
+    "group"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "The terrorism offense involved is a Class A misdemeanor",
+     "cite": "(b)",
+     "kind": "relative",
+     "match": "same degree"
+    },
+    {
+     "lvl": "SJF",
+     "when": "The terrorism offense involved is a state jail felony",
+     "cite": "(b)",
+     "kind": "relative",
+     "match": "same degree"
+    },
+    {
+     "lvl": "F3",
+     "when": "The terrorism offense involved is a third-degree felony",
+     "cite": "(b)",
+     "kind": "relative",
+     "match": "same degree"
+    },
+    {
+     "lvl": "F2",
+     "when": "The terrorism offense involved is a second-degree felony",
+     "cite": "(b)",
+     "kind": "relative",
+     "match": "same degree"
+    },
+    {
+     "lvl": "F1",
+     "when": "The terrorism offense involved is a first-degree felony",
+     "cite": "(b)",
+     "kind": "relative",
+     "match": "same degree"
+    }
+   ],
+   "id": "PE-76.04"
+  },
+  {
+   "sec": "76.045",
+   "name": "Transnational Repression",
+   "summary": "As an agent of a foreign government or foreign terrorist organization, commits or conspires to commit trafficking, assault, aggravated assault, harassment, stalking, or compelling prostitution, with intent to make someone act for the foreign government, leave or stay in the U.S., or to discourage or retaliate for protected speech.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "foreign",
+    "government",
+    "fear-threat"
+   ],
+   "grades": [
+    {
+     "lvl": "+1",
+     "when": "One category higher than the most serious predicate offense",
+     "cite": "(c)",
+     "kind": "enhancement",
+     "from": [
+      "A",
+      "SJF",
+      "F3",
+      "F2"
+     ],
+     "match": "one category higher",
+     "rel": true
+    },
+    {
+     "lvl": "F1",
+     "when": "Most serious predicate is a first-degree felony",
+     "cite": "(c)",
+     "kind": "circumstance",
+     "pun": "minimum 15 years"
+    }
+   ],
+   "id": "PE-76.045"
+  },
+  {
+   "sec": "76.046",
+   "name": "Unauthorized Enforcement of Foreign Law",
+   "summary": "As an agent of a foreign government or foreign terrorist organization, without approval from Texas or the United States, prevents a person in Texas from violating a foreign law, or detects, investigates, monitors, or surveils a person in Texas to prevent it (e.g. a foreign \"police station\").",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "foreign",
+    "government"
+   ],
+   "grades": [
+    {
+     "lvl": "F2",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-76.046"
+  }
+ ]
+}

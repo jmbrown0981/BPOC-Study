@@ -1,0 +1,256 @@
+{
+ "code": "PE",
+ "ch": "15",
+ "title": "Penal Code Chapter 15 — Preparatory Offenses",
+ "rules": [
+  {
+   "sec": "15.04",
+   "title": "Renunciation defense",
+   "text": "Affirmative defense to attempt if the actor voluntarily and completely renounced the objective and abandoned the conduct (or took action that prevented the offense); to conspiracy or solicitation if the actor withdrew or countermanded and prevented the offense. Not voluntary if motivated by a higher risk of getting caught or by postponing or switching targets."
+  },
+  {
+   "sec": "15.05",
+   "title": "No offense",
+   "text": "Attempting, conspiring to commit, or soliciting a preparatory offense (attempt, conspiracy, solicitation) is not an offense."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "15.01",
+   "name": "Criminal Attempt",
+   "summary": "With specific intent to commit an offense, does an act amounting to more than mere preparation that tends but fails to effect the offense. If an aggravating element accompanies the attempt, it is an attempt to commit the aggravated offense. It is no defense that the offense was actually committed.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "Specific intent to commit the offense attempted.",
+   "tags": [
+    "attempt",
+    "peace-officer"
+   ],
+   "grades": [
+    {
+     "lvl": "F1",
+     "when": "Attempted capital felony (one category lower)",
+     "cite": "(d)",
+     "kind": "relative",
+     "match": "one category lower"
+    },
+    {
+     "lvl": "F1",
+     "when": "Attempted capital murder of a peace officer (19.03(a)(1))",
+     "cite": "(e)",
+     "kind": "circumstance",
+     "pun": "life or 25–99 years"
+    },
+    {
+     "lvl": "F2",
+     "when": "Attempted first-degree felony",
+     "cite": "(d)",
+     "kind": "relative",
+     "match": "one category lower"
+    },
+    {
+     "lvl": "F3",
+     "when": "Attempted second-degree felony",
+     "cite": "(d)",
+     "kind": "relative",
+     "match": "one category lower"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Attempted third-degree felony",
+     "cite": "(d)",
+     "kind": "relative",
+     "match": "one category lower"
+    },
+    {
+     "lvl": "A",
+     "when": "Attempted state jail felony",
+     "cite": "(d)",
+     "kind": "relative"
+    },
+    {
+     "lvl": "B",
+     "when": "Attempted Class A misdemeanor",
+     "cite": "(d)",
+     "kind": "relative",
+     "match": "one category lower"
+    },
+    {
+     "lvl": "C",
+     "when": "Attempted Class B misdemeanor",
+     "cite": "(d)",
+     "kind": "relative",
+     "match": "one category lower"
+    }
+   ],
+   "id": "PE-15.01"
+  },
+  {
+   "sec": "15.02",
+   "name": "Criminal Conspiracy",
+   "summary": "With intent that a felony be committed, agrees with one or more persons that they or one of them will engage in conduct constituting the offense, and one of them performs an overt act in pursuance of the agreement. The agreement may be inferred from the parties' acts.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "Intent that a felony be committed. Applies to felonies only.",
+   "tags": [
+    "attempt",
+    "group"
+   ],
+   "grades": [
+    {
+     "lvl": "F1",
+     "when": "Most serious felony agreed on is a capital felony",
+     "cite": "(d)",
+     "kind": "relative",
+     "match": "one category lower"
+    },
+    {
+     "lvl": "F2",
+     "when": "Most serious felony agreed on is a first-degree felony",
+     "cite": "(d)",
+     "kind": "relative",
+     "match": "one category lower"
+    },
+    {
+     "lvl": "F3",
+     "when": "Most serious felony agreed on is a second-degree felony",
+     "cite": "(d)",
+     "kind": "relative",
+     "match": "one category lower"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Most serious felony agreed on is a third-degree felony",
+     "cite": "(d)",
+     "kind": "relative",
+     "match": "one category lower"
+    },
+    {
+     "lvl": "A",
+     "when": "Most serious felony agreed on is a state jail felony",
+     "cite": "(d)",
+     "kind": "relative"
+    }
+   ],
+   "id": "PE-15.02"
+  },
+  {
+   "sec": "15.03",
+   "name": "Criminal Solicitation",
+   "summary": "With intent that a capital felony or first-degree felony be committed, requests, commands, or attempts to induce another to engage in conduct that would constitute the felony or make the other a party to it. Can't be based only on the uncorroborated testimony of the person solicited.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "attempt"
+   ],
+   "grades": [
+    {
+     "lvl": "F1",
+     "when": "The offense solicited is a capital offense",
+     "cite": "(d)(1)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F2",
+     "when": "The offense solicited is a first-degree felony",
+     "cite": "(d)(2)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-15.03"
+  },
+  {
+   "sec": "15.031",
+   "name": "Criminal Solicitation of a Minor",
+   "summary": "With intent that a serious offense (those listed in CCP 42A.054(a)), or a sexual, trafficking, prostitution, or child-pornography offense, be committed, requests, commands, or attempts to induce a minor (under 17), or someone believed to be a minor, to engage in conduct that would constitute it.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "attempt",
+    "child",
+    "sexual",
+    "gang"
+   ],
+   "grades": [
+    {
+     "lvl": "F1",
+     "when": "Solicited offense is a capital felony",
+     "cite": "(e)",
+     "kind": "relative",
+     "match": "one category lower"
+    },
+    {
+     "lvl": "F2",
+     "when": "Solicited offense is a first-degree felony",
+     "cite": "(e)",
+     "kind": "relative",
+     "match": "one category lower"
+    },
+    {
+     "lvl": "F3",
+     "when": "Solicited offense is a second-degree felony",
+     "cite": "(e)",
+     "kind": "relative",
+     "match": "one category lower"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Solicited offense is a third-degree felony",
+     "cite": "(e)",
+     "kind": "relative",
+     "match": "one category lower"
+    },
+    {
+     "lvl": "+1",
+     "when": "Actor is 17+, a criminal street gang member, and acted to further the gang or avoid detection — same category as the solicited offense, not one lower",
+     "cite": "(e)",
+     "kind": "enhancement",
+     "match": "same category",
+     "from": [
+      "F1",
+      "F2",
+      "F3",
+      "SJF"
+     ]
+    }
+   ],
+   "id": "PE-15.031"
+  },
+  {
+   "sec": "15.032",
+   "name": "Child Grooming",
+   "summary": "With intent that a Chapter 43 offense or a sexual offense under Chapter 20A, 21, or 22 be committed, knowingly persuades, induces, entices, or coerces (or attempts to) a child under 18 to engage in conduct that would constitute it or make the child a party to it.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "child",
+    "sexual",
+    "prior",
+    "electronic"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F2",
+     "when": "A prior conviction for child trafficking, continuous sexual abuse, indecency with a child, or sexual assault / aggravated sexual assault of a child",
+     "cite": "(b)",
+     "kind": "prior"
+    }
+   ],
+   "id": "PE-15.032"
+  }
+ ]
+}

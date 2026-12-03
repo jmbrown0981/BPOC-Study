@@ -1,0 +1,830 @@
+{
+ "about": "Offense Finder data. Each entry in datasets is one file in this folder (one code chapter, or one offense group such as HSC drug offenses). Run tools/check_offenses.py after editing to verify every grade's citation against the statute text in assets/codes/.",
+ "levels": [
+  {
+   "id": "TM",
+   "short": "Unclass.",
+   "name": "Unclassified (penalty set in statute)",
+   "range": "Penalty stated in the statute itself, not a numbered class. Most traffic offenses are a $1–$200 fine (TC 542.401); some carry jail or prison",
+   "cite": "TC 542.401"
+  },
+  {
+   "id": "C",
+   "short": "Class C",
+   "name": "Class C Misdemeanor",
+   "range": "Fine up to $500",
+   "cite": "PC 12.23"
+  },
+  {
+   "id": "B",
+   "short": "Class B",
+   "name": "Class B Misdemeanor",
+   "range": "Up to 180 days jail; fine up to $2,000",
+   "cite": "PC 12.22"
+  },
+  {
+   "id": "A",
+   "short": "Class A",
+   "name": "Class A Misdemeanor",
+   "range": "Up to 1 year jail; fine up to $4,000",
+   "cite": "PC 12.21"
+  },
+  {
+   "id": "SJF",
+   "short": "SJF",
+   "name": "State Jail Felony",
+   "range": "180 days to 2 years state jail; fine up to $10,000",
+   "cite": "PC 12.35"
+  },
+  {
+   "id": "F3",
+   "short": "F3",
+   "name": "Felony, 3rd Degree",
+   "range": "2 to 10 years; fine up to $10,000",
+   "cite": "PC 12.34"
+  },
+  {
+   "id": "F2",
+   "short": "F2",
+   "name": "Felony, 2nd Degree",
+   "range": "2 to 20 years; fine up to $10,000",
+   "cite": "PC 12.33"
+  },
+  {
+   "id": "F1",
+   "short": "F1",
+   "name": "Felony, 1st Degree",
+   "range": "5 to 99 years or life; fine up to $10,000",
+   "cite": "PC 12.32"
+  },
+  {
+   "id": "CAP",
+   "short": "Capital",
+   "name": "Capital Felony",
+   "range": "Life without parole or death",
+   "cite": "PC 12.31"
+  }
+ ],
+ "mental": [
+  {
+   "id": "intentionally",
+   "label": "Intentionally"
+  },
+  {
+   "id": "knowingly",
+   "label": "Knowingly"
+  },
+  {
+   "id": "recklessly",
+   "label": "Recklessly"
+  },
+  {
+   "id": "criminal negligence",
+   "label": "Criminal negligence"
+  }
+ ],
+ "tagGroups": [
+  {
+   "label": "What was taken or involved",
+   "tags": [
+    {
+     "id": "property",
+     "label": "Property"
+    },
+    {
+     "id": "services",
+     "label": "Services"
+    },
+    {
+     "id": "vehicle",
+     "label": "Vehicle / boat / aircraft"
+    },
+    {
+     "id": "firearm",
+     "label": "Firearm"
+    },
+    {
+     "id": "metal",
+     "label": "Copper / brass / aluminum"
+    },
+    {
+     "id": "catalytic",
+     "label": "Catalytic converter"
+    },
+    {
+     "id": "livestock",
+     "label": "Livestock"
+    },
+    {
+     "id": "controlled-substance",
+     "label": "Controlled substance"
+    },
+    {
+     "id": "atm",
+     "label": "ATM"
+    },
+    {
+     "id": "id-document",
+     "label": "Driver's license / ID"
+    },
+    {
+     "id": "mail",
+     "label": "Mail"
+    },
+    {
+     "id": "cargo",
+     "label": "Cargo"
+    },
+    {
+     "id": "oil-gas",
+     "label": "Oil & gas"
+    },
+    {
+     "id": "real-property",
+     "label": "Real property"
+    },
+    {
+     "id": "trade-secret",
+     "label": "Trade secret"
+    },
+    {
+     "id": "cable",
+     "label": "Cable / satellite service"
+    },
+    {
+     "id": "financial",
+     "label": "Card / check info"
+    },
+    {
+     "id": "ballot",
+     "label": "Ballot"
+    },
+    {
+     "id": "serial-number",
+     "label": "Serial number / VIN"
+    },
+    {
+     "id": "deadly-weapon",
+     "label": "Deadly weapon"
+    },
+    {
+     "id": "image",
+     "label": "Intimate image / recording"
+    },
+    {
+     "id": "animal",
+     "label": "Animal"
+    },
+    {
+     "id": "bodily-fluids",
+     "label": "Bodily fluids"
+    },
+    {
+     "id": "weapon",
+     "label": "Other weapon (knife, club, prohibited)"
+    },
+    {
+     "id": "alcohol",
+     "label": "Alcohol"
+    }
+   ]
+  },
+  {
+   "label": "Drug / penalty group",
+   "tags": [
+    {
+     "id": "pg1",
+     "label": "PG 1 (cocaine, meth, heroin…)"
+    },
+    {
+     "id": "pg1a",
+     "label": "PG 1-A (LSD)"
+    },
+    {
+     "id": "pg1b",
+     "label": "PG 1-B (fentanyl)"
+    },
+    {
+     "id": "pg2",
+     "label": "PG 2 (MDMA, psilocybin, THC…)"
+    },
+    {
+     "id": "pg2a",
+     "label": "PG 2-A (synthetic cannabinoids)"
+    },
+    {
+     "id": "pg3",
+     "label": "PG 3 (Xanax, steroids…)"
+    },
+    {
+     "id": "pg4",
+     "label": "PG 4 (low-dose codeine…)"
+    },
+    {
+     "id": "marihuana",
+     "label": "Marihuana"
+    },
+    {
+     "id": "unlisted",
+     "label": "Scheduled, no penalty group"
+    },
+    {
+     "id": "paraphernalia",
+     "label": "Paraphernalia"
+    },
+    {
+     "id": "dangerous-drug",
+     "label": "Dangerous drug (Rx only)"
+    },
+    {
+     "id": "prescription",
+     "label": "Prescription / Rx form"
+    }
+   ]
+  },
+  {
+   "label": "Victim",
+   "tags": [
+    {
+     "id": "person",
+     "label": "From the person"
+    },
+    {
+     "id": "elderly",
+     "label": "Elderly (65+)"
+    },
+    {
+     "id": "disabled",
+     "label": "Disabled"
+    },
+    {
+     "id": "nonprofit",
+     "label": "Nonprofit"
+    },
+    {
+     "id": "corpse-grave",
+     "label": "Corpse / grave"
+    },
+    {
+     "id": "child",
+     "label": "Child"
+    },
+    {
+     "id": "peace-officer",
+     "label": "Peace officer / judge"
+    },
+    {
+     "id": "public-servant-victim",
+     "label": "Public servant victim"
+    },
+    {
+     "id": "family-violence",
+     "label": "Family / household / dating"
+    },
+    {
+     "id": "pregnant",
+     "label": "Pregnant"
+    },
+    {
+     "id": "protected-worker",
+     "label": "Security / EMS / hospital / utility worker"
+    },
+    {
+     "id": "witness",
+     "label": "Witness / informant"
+    }
+   ]
+  },
+  {
+   "label": "Result",
+   "tags": [
+    {
+     "id": "death",
+     "label": "Death"
+    },
+    {
+     "id": "sbi",
+     "label": "Serious bodily injury"
+    },
+    {
+     "id": "bodily-injury",
+     "label": "Bodily injury"
+    },
+    {
+     "id": "fear-threat",
+     "label": "Fear / threat of harm"
+    },
+    {
+     "id": "sexual",
+     "label": "Sexual"
+    }
+   ]
+  },
+  {
+   "label": "How or where",
+   "tags": [
+    {
+     "id": "retail",
+     "label": "Retail / shoplifting"
+    },
+    {
+     "id": "rental",
+     "label": "Rental property"
+    },
+    {
+     "id": "deception",
+     "label": "Deception"
+    },
+    {
+     "id": "identity",
+     "label": "Identity / financial info"
+    },
+    {
+     "id": "electronic",
+     "label": "Electronic device"
+    },
+    {
+     "id": "group",
+     "label": "Group / organized"
+    },
+    {
+     "id": "public-servant",
+     "label": "Public servant actor"
+    },
+    {
+     "id": "disaster",
+     "label": "Disaster area"
+    },
+    {
+     "id": "foreign",
+     "label": "Foreign government"
+    },
+    {
+     "id": "attempt",
+     "label": "Attempt / conspiracy / solicitation"
+    },
+    {
+     "id": "choking",
+     "label": "Choking / strangulation"
+    },
+    {
+     "id": "custody",
+     "label": "In custody / civil commitment"
+    },
+    {
+     "id": "restraint",
+     "label": "Restraint / abduction"
+    },
+    {
+     "id": "smuggling",
+     "label": "Smuggling of persons"
+    },
+    {
+     "id": "trafficking",
+     "label": "Trafficking"
+    },
+    {
+     "id": "threat",
+     "label": "Threat to disclose / coerce"
+    },
+    {
+     "id": "school",
+     "label": "School / educator"
+    },
+    {
+     "id": "school-zone",
+     "label": "Drug-free zone / near a school"
+    },
+    {
+     "id": "public-place",
+     "label": "Public place"
+    },
+    {
+     "id": "gang",
+     "label": "Street gang"
+    },
+    {
+     "id": "drugs-to-victim",
+     "label": "Drugging the victim"
+    },
+    {
+     "id": "possession",
+     "label": "Possession"
+    },
+    {
+     "id": "delivery",
+     "label": "Manufacture / delivery"
+    },
+    {
+     "id": "manufacture",
+     "label": "Precursor chemicals / lab"
+    },
+    {
+     "id": "habitation",
+     "label": "Habitation / home"
+    },
+    {
+     "id": "fire-explosive",
+     "label": "Fire / explosion"
+    },
+    {
+     "id": "property-damage",
+     "label": "Property damage"
+    },
+    {
+     "id": "continuous",
+     "label": "Repeated / continuous conduct"
+    },
+    {
+     "id": "intoxication",
+     "label": "Intoxicated"
+    },
+    {
+     "id": "government",
+     "label": "Courts / government process"
+    },
+    {
+     "id": "gambling",
+     "label": "Gambling"
+    },
+    {
+     "id": "moving",
+     "label": "Moving violation / rules of the road"
+    },
+    {
+     "id": "equipment",
+     "label": "Vehicle equipment"
+    },
+    {
+     "id": "license",
+     "label": "Driver's license"
+    },
+    {
+     "id": "registration",
+     "label": "Registration / plates / insurance"
+    },
+    {
+     "id": "crash",
+     "label": "Crash / collision"
+    },
+    {
+     "id": "parking",
+     "label": "Parking"
+    },
+    {
+     "id": "work-zone",
+     "label": "Construction work zone"
+    },
+    {
+     "id": "pedestrian",
+     "label": "Pedestrian / cyclist"
+    }
+   ]
+  },
+  {
+   "label": "How it's graded",
+   "tags": [
+    {
+     "id": "value",
+     "label": "By value"
+    },
+    {
+     "id": "weight",
+     "label": "By weight / amount"
+    },
+    {
+     "id": "count",
+     "label": "By count / abuse units"
+    },
+    {
+     "id": "prior",
+     "label": "Prior convictions"
+    }
+   ]
+  }
+ ],
+ "datasets": [
+  {
+   "id": "PE-15",
+   "code": "PE",
+   "ch": "15",
+   "file": "PE-15.json",
+   "label": "Penal Code Ch. 15 — Preparatory Offenses"
+  },
+  {
+   "id": "PE-16",
+   "code": "PE",
+   "ch": "16",
+   "file": "PE-16.json",
+   "label": "Penal Code Ch. 16 — Criminal Instruments & Interception"
+  },
+  {
+   "id": "PE-19",
+   "code": "PE",
+   "ch": "19",
+   "file": "PE-19.json",
+   "label": "Penal Code Ch. 19 — Criminal Homicide"
+  },
+  {
+   "id": "PE-20",
+   "code": "PE",
+   "ch": "20",
+   "file": "PE-20.json",
+   "label": "Penal Code Ch. 20 — Kidnapping, Restraint & Smuggling"
+  },
+  {
+   "id": "PE-20A",
+   "code": "PE",
+   "ch": "20A",
+   "file": "PE-20A.json",
+   "label": "Penal Code Ch. 20A — Trafficking of Persons"
+  },
+  {
+   "id": "PE-21",
+   "code": "PE",
+   "ch": "21",
+   "file": "PE-21.json",
+   "label": "Penal Code Ch. 21 — Sexual Offenses"
+  },
+  {
+   "id": "PE-22",
+   "code": "PE",
+   "ch": "22",
+   "file": "PE-22.json",
+   "label": "Penal Code Ch. 22 — Assaultive Offenses"
+  },
+  {
+   "id": "PE-25",
+   "code": "PE",
+   "ch": "25",
+   "file": "PE-25.json",
+   "label": "Penal Code Ch. 25 — Offenses Against the Family"
+  },
+  {
+   "id": "PE-28",
+   "code": "PE",
+   "ch": "28",
+   "file": "PE-28.json",
+   "label": "Penal Code Ch. 28 — Arson & Criminal Mischief"
+  },
+  {
+   "id": "PE-29",
+   "code": "PE",
+   "ch": "29",
+   "file": "PE-29.json",
+   "label": "Penal Code Ch. 29 — Robbery"
+  },
+  {
+   "id": "PE-30",
+   "code": "PE",
+   "ch": "30",
+   "file": "PE-30.json",
+   "label": "Penal Code Ch. 30 — Burglary & Criminal Trespass"
+  },
+  {
+   "id": "PE-31",
+   "code": "PE",
+   "ch": "31",
+   "file": "PE-31.json",
+   "label": "Penal Code Ch. 31 — Theft"
+  },
+  {
+   "id": "PE-32",
+   "code": "PE",
+   "ch": "32",
+   "file": "PE-32.json",
+   "label": "Penal Code Ch. 32 — Fraud"
+  },
+  {
+   "id": "PE-33",
+   "code": "PE",
+   "ch": "33",
+   "file": "PE-33.json",
+   "label": "Penal Code Ch. 33 — Computer Crimes"
+  },
+  {
+   "id": "PE-33A",
+   "code": "PE",
+   "ch": "33A",
+   "file": "PE-33A.json",
+   "label": "Penal Code Ch. 33A — Telecommunications Crimes"
+  },
+  {
+   "id": "PE-34",
+   "code": "PE",
+   "ch": "34",
+   "file": "PE-34.json",
+   "label": "Penal Code Ch. 34 — Money Laundering"
+  },
+  {
+   "id": "PE-35",
+   "code": "PE",
+   "ch": "35",
+   "file": "PE-35.json",
+   "label": "Penal Code Ch. 35 — Insurance Fraud"
+  },
+  {
+   "id": "PE-35A",
+   "code": "PE",
+   "ch": "35A",
+   "file": "PE-35A.json",
+   "label": "Penal Code Ch. 35A — Medicaid Fraud"
+  },
+  {
+   "id": "PE-36",
+   "code": "PE",
+   "ch": "36",
+   "file": "PE-36.json",
+   "label": "Penal Code Ch. 36 — Bribery & Corrupt Influence"
+  },
+  {
+   "id": "PE-37",
+   "code": "PE",
+   "ch": "37",
+   "file": "PE-37.json",
+   "label": "Penal Code Ch. 37 — Perjury & Falsification"
+  },
+  {
+   "id": "PE-38",
+   "code": "PE",
+   "ch": "38",
+   "file": "PE-38.json",
+   "label": "Penal Code Ch. 38 — Obstructing Governmental Operation"
+  },
+  {
+   "id": "PE-39",
+   "code": "PE",
+   "ch": "39",
+   "file": "PE-39.json",
+   "label": "Penal Code Ch. 39 — Abuse of Office"
+  },
+  {
+   "id": "PE-42",
+   "code": "PE",
+   "ch": "42",
+   "file": "PE-42.json",
+   "label": "Penal Code Ch. 42 — Disorderly Conduct"
+  },
+  {
+   "id": "PE-43",
+   "code": "PE",
+   "ch": "43",
+   "file": "PE-43.json",
+   "label": "Penal Code Ch. 43 — Public Indecency"
+  },
+  {
+   "id": "PE-46",
+   "code": "PE",
+   "ch": "46",
+   "file": "PE-46.json",
+   "label": "Penal Code Ch. 46 — Weapons"
+  },
+  {
+   "id": "PE-47",
+   "code": "PE",
+   "ch": "47",
+   "file": "PE-47.json",
+   "label": "Penal Code Ch. 47 — Gambling"
+  },
+  {
+   "id": "PE-48",
+   "code": "PE",
+   "ch": "48",
+   "file": "PE-48.json",
+   "label": "Penal Code Ch. 48 — Conduct Affecting Public Health"
+  },
+  {
+   "id": "PE-49",
+   "code": "PE",
+   "ch": "49",
+   "file": "PE-49.json",
+   "label": "Penal Code Ch. 49 — Intoxication & Alcoholic Beverage"
+  },
+  {
+   "id": "PE-50",
+   "code": "PE",
+   "ch": "50",
+   "file": "PE-50.json",
+   "label": "Penal Code Ch. 50 — Fireworks"
+  },
+  {
+   "id": "PE-51",
+   "code": "PE",
+   "ch": "51",
+   "file": "PE-51.json",
+   "label": "Penal Code Ch. 51 — Illegal Entry"
+  },
+  {
+   "id": "PE-71",
+   "code": "PE",
+   "ch": "71",
+   "file": "PE-71.json",
+   "label": "Penal Code Ch. 71 — Organized Crime"
+  },
+  {
+   "id": "PE-72",
+   "code": "PE",
+   "ch": "72",
+   "file": "PE-72.json",
+   "label": "Penal Code Ch. 72 — Racketeering"
+  },
+  {
+   "id": "PE-76",
+   "code": "PE",
+   "ch": "76",
+   "file": "PE-76.json",
+   "label": "Penal Code Ch. 76 — Terrorism"
+  },
+  {
+   "id": "HS-481",
+   "code": "HS",
+   "ch": "481",
+   "file": "HS-481.json",
+   "label": "Health & Safety Code Ch. 481 — Controlled Substances"
+  },
+  {
+   "id": "HS-483",
+   "code": "HS",
+   "ch": "483",
+   "file": "HS-483.json",
+   "label": "Health & Safety Code Ch. 483 — Dangerous Drugs"
+  },
+  {
+   "id": "TN-502",
+   "code": "TN",
+   "ch": "502",
+   "file": "TN-502.json",
+   "label": "Transportation Code Ch. 502 — Registration"
+  },
+  {
+   "id": "TN-504",
+   "code": "TN",
+   "ch": "504",
+   "file": "TN-504.json",
+   "label": "Transportation Code Ch. 504 — License Plates"
+  },
+  {
+   "id": "TN-521",
+   "code": "TN",
+   "ch": "521",
+   "file": "TN-521.json",
+   "label": "Transportation Code Ch. 521 — Driver's Licenses"
+  },
+  {
+   "id": "TN-542",
+   "code": "TN",
+   "ch": "542",
+   "file": "TN-542.json",
+   "label": "Transportation Code Ch. 542 — Rules of the Road — General"
+  },
+  {
+   "id": "TN-544",
+   "code": "TN",
+   "ch": "544",
+   "file": "TN-544.json",
+   "label": "Transportation Code Ch. 544 — Signs & Signals"
+  },
+  {
+   "id": "TN-545",
+   "code": "TN",
+   "ch": "545",
+   "file": "TN-545.json",
+   "label": "Transportation Code Ch. 545 — Operation of Vehicles"
+  },
+  {
+   "id": "TN-547",
+   "code": "TN",
+   "ch": "547",
+   "file": "TN-547.json",
+   "label": "Transportation Code Ch. 547 — Vehicle Equipment"
+  },
+  {
+   "id": "TN-548",
+   "code": "TN",
+   "ch": "548",
+   "file": "TN-548.json",
+   "label": "Transportation Code Ch. 548 — Inspections"
+  },
+  {
+   "id": "TN-550",
+   "code": "TN",
+   "ch": "550",
+   "file": "TN-550.json",
+   "label": "Transportation Code Ch. 550 — Crashes — Duties"
+  },
+  {
+   "id": "TN-601",
+   "code": "TN",
+   "ch": "601",
+   "file": "TN-601.json",
+   "label": "Transportation Code Ch. 601 — Financial Responsibility"
+  },
+  {
+   "id": "TN-681",
+   "code": "TN",
+   "ch": "681",
+   "file": "TN-681.json",
+   "label": "Transportation Code Ch. 681 — Disabled Parking"
+  }
+ ]
+}

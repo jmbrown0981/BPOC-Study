@@ -1,0 +1,559 @@
+{
+ "code": "TN",
+ "ch": "547",
+ "title": "Transportation Code Chapter 547 — Vehicle Equipment",
+ "rules": [
+  {
+   "sec": "547.004",
+   "title": "Equipment offenses and dismissal",
+   "text": "Chapter 547 equipment rules are enforced through 547.004. The court may dismiss a 547.004 charge if the defendant fixes the defect before the first court appearance and pays a reimbursement fee of up to $10 (547.004(c))."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "547.004",
+   "name": "Unsafe Vehicle / Equipment Violation (General)",
+   "summary": "Operates or moves (or, as owner, knowingly permits another to operate) a vehicle that is unsafe so as to endanger a person, isn't equipped as Chapter 547 requires, or is equipped in a way the chapter prohibits; or knowingly operates with equipment found noncompliant in a DPS compliance proceeding. This is the offense behind most equipment citations.",
+   "mental": [],
+   "mentalNote": "Equipment offenses under 547.004 name no mental state (an owner who permits operation must do so knowingly).",
+   "tags": [
+    "vehicle",
+    "equipment"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation — offense under 547.004 (operating a vehicle not equipped as required)",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "note": "Can be dismissed if the defect is fixed before the first court appearance (547.004(c)).",
+   "id": "TN-547.004"
+  },
+  {
+   "sec": "547.302",
+   "name": "Failure to Display Lights",
+   "summary": "Fails to display required lighted lamps at nighttime, or when light or weather conditions keep a person or vehicle from being clearly seen at 1,000 feet.",
+   "mental": [],
+   "mentalNote": "Equipment offenses under 547.004 name no mental state (an owner who permits operation must do so knowingly).",
+   "tags": [
+    "vehicle",
+    "equipment",
+    "moving"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation — offense under 547.004 (operating a vehicle not equipped as required)",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "note": "Can be dismissed if the defect is fixed before the first court appearance (547.004(c)).",
+   "id": "TN-547.302"
+  },
+  {
+   "sec": "547.305",
+   "name": "Unauthorized Lights (Red, Blue, Flashing)",
+   "summary": "Operates a vehicle with a lamp brighter than 300 candlepower that isn't aimed as required (other than headlamps and listed lamps); a red light visible from the front (except police); or a red, white, or blue beacon, flashing, or alternating light not authorized by the chapter. Alternating flashing lights are limited to school buses, emergency vehicles, marked church buses, and tow trucks at a scene.",
+   "mental": [],
+   "mentalNote": "Equipment offenses under 547.004 name no mental state (an owner who permits operation must do so knowingly).",
+   "tags": [
+    "vehicle",
+    "equipment",
+    "peace-officer"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation — offense under 547.004 (operating a vehicle not equipped as required)",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "note": "Can be dismissed if the defect is fixed before the first court appearance (547.004(c)).",
+   "id": "TN-547.305"
+  },
+  {
+   "sec": "547.321",
+   "name": "Headlamps Required",
+   "summary": "A motor vehicle lacks at least two headlamps, one on each side of the front, mounted 24 to 54 inches high.",
+   "mental": [],
+   "mentalNote": "Equipment offenses under 547.004 name no mental state (an owner who permits operation must do so knowingly).",
+   "tags": [
+    "vehicle",
+    "equipment"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation — offense under 547.004 (operating a vehicle not equipped as required)",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "note": "Can be dismissed if the defect is fixed before the first court appearance (547.004(c)).",
+   "id": "TN-547.321"
+  },
+  {
+   "sec": "547.322",
+   "name": "Taillamps and License Plate Lamp Required",
+   "summary": "A vehicle lacks at least two working red taillamps (one on pre-1960 cars), or a white lamp illuminating the rear license plate that lights when the headlamps are on.",
+   "mental": [],
+   "mentalNote": "Equipment offenses under 547.004 name no mental state (an owner who permits operation must do so knowingly).",
+   "tags": [
+    "vehicle",
+    "equipment"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation — offense under 547.004 (operating a vehicle not equipped as required)",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "note": "Can be dismissed if the defect is fixed before the first court appearance (547.004(c)).",
+   "id": "TN-547.322"
+  },
+  {
+   "sec": "547.323",
+   "name": "Stoplamps Required",
+   "summary": "A motor vehicle or trailer lacks at least two working stoplamps on the rear (one on pre-1960 cars).",
+   "mental": [],
+   "mentalNote": "Equipment offenses under 547.004 name no mental state (an owner who permits operation must do so knowingly).",
+   "tags": [
+    "vehicle",
+    "equipment"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation — offense under 547.004 (operating a vehicle not equipped as required)",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "note": "Can be dismissed if the defect is fixed before the first court appearance (547.004(c)).",
+   "id": "TN-547.323"
+  },
+  {
+   "sec": "547.324",
+   "name": "Turn Signal Lamps Required",
+   "summary": "A motor vehicle or trailer lacks working electric turn signal lamps (except older narrow vehicles).",
+   "mental": [],
+   "mentalNote": "Equipment offenses under 547.004 name no mental state (an owner who permits operation must do so knowingly).",
+   "tags": [
+    "vehicle",
+    "equipment"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation — offense under 547.004 (operating a vehicle not equipped as required)",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "note": "Can be dismissed if the defect is fixed before the first court appearance (547.004(c)).",
+   "id": "TN-547.324"
+  },
+  {
+   "sec": "547.333",
+   "name": "Multiple-Beam Lighting (Failure to Dim)",
+   "summary": "Headlamps can't be switched between high and low beams, or the driver fails to use the lower beam within 500 feet of an oncoming vehicle or 300 feet behind another vehicle.",
+   "mental": [],
+   "mentalNote": "Equipment offenses under 547.004 name no mental state (an owner who permits operation must do so knowingly).",
+   "tags": [
+    "vehicle",
+    "equipment",
+    "moving"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation — offense under 547.004 (operating a vehicle not equipped as required)",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "note": "Can be dismissed if the defect is fixed before the first court appearance (547.004(c)).",
+   "id": "TN-547.333"
+  },
+  {
+   "sec": "547.383",
+   "name": "Lights on Parked Vehicles",
+   "summary": "A vehicle parked or stopped on a roadway or shoulder at night lacks a lighted lamp showing white or amber to the front and red to the rear, visible at 1,000 feet, on the side nearest traffic (not required where lighting reveals vehicles at 1,000 feet).",
+   "mental": [],
+   "mentalNote": "Equipment offenses under 547.004 name no mental state (an owner who permits operation must do so knowingly).",
+   "tags": [
+    "vehicle",
+    "equipment",
+    "parking"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation — offense under 547.004 (operating a vehicle not equipped as required)",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "note": "Can be dismissed if the defect is fixed before the first court appearance (547.004(c)).",
+   "id": "TN-547.383"
+  },
+  {
+   "sec": "547.401",
+   "name": "Brakes Required",
+   "summary": "A motor vehicle, trailer, or combination lacks brakes that comply with the chapter (small trailers under 4,500 pounds excepted).",
+   "mental": [],
+   "mentalNote": "Equipment offenses under 547.004 name no mental state (an owner who permits operation must do so knowingly).",
+   "tags": [
+    "vehicle",
+    "equipment"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation — offense under 547.004 (operating a vehicle not equipped as required)",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "note": "Can be dismissed if the defect is fixed before the first court appearance (547.004(c)).",
+   "id": "TN-547.401"
+  },
+  {
+   "sec": "547.402",
+   "name": "Brakes — Operation and Maintenance",
+   "summary": "Required brakes don't operate on each wheel (with listed exceptions) or aren't maintained in good working order and adjusted to operate equally.",
+   "mental": [],
+   "mentalNote": "Equipment offenses under 547.004 name no mental state (an owner who permits operation must do so knowingly).",
+   "tags": [
+    "vehicle",
+    "equipment"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation — offense under 547.004 (operating a vehicle not equipped as required)",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "note": "Can be dismissed if the defect is fixed before the first court appearance (547.004(c)).",
+   "id": "TN-547.402"
+  },
+  {
+   "sec": "547.501",
+   "name": "Horn Required; Unauthorized Siren",
+   "summary": "A motor vehicle lacks a working horn audible at 200 feet; or a vehicle is equipped with or uses a siren, whistle, or bell unless it is an authorized emergency vehicle or a commercial vehicle theft alarm.",
+   "mental": [],
+   "mentalNote": "Equipment offenses under 547.004 name no mental state (an owner who permits operation must do so knowingly).",
+   "tags": [
+    "vehicle",
+    "equipment"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation — offense under 547.004 (operating a vehicle not equipped as required)",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "note": "Can be dismissed if the defect is fixed before the first court appearance (547.004(c)).",
+   "id": "TN-547.501"
+  },
+  {
+   "sec": "547.602",
+   "name": "Mirror Required",
+   "summary": "A motor vehicle lacks a mirror giving the driver a view of the highway at least 200 feet to the rear.",
+   "mental": [],
+   "mentalNote": "Equipment offenses under 547.004 name no mental state (an owner who permits operation must do so knowingly).",
+   "tags": [
+    "vehicle",
+    "equipment"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation — offense under 547.004 (operating a vehicle not equipped as required)",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "note": "Can be dismissed if the defect is fixed before the first court appearance (547.004(c)).",
+   "id": "TN-547.602"
+  },
+  {
+   "sec": "547.603",
+   "name": "Windshield Wipers Required",
+   "summary": "A motor vehicle lacks a driver-controlled device to clean moisture from the windshield, maintained in good working condition.",
+   "mental": [],
+   "mentalNote": "Equipment offenses under 547.004 name no mental state (an owner who permits operation must do so knowingly).",
+   "tags": [
+    "vehicle",
+    "equipment"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation — offense under 547.004 (operating a vehicle not equipped as required)",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "note": "Can be dismissed if the defect is fixed before the first court appearance (547.004(c)).",
+   "id": "TN-547.603"
+  },
+  {
+   "sec": "547.604",
+   "name": "Muffler Required",
+   "summary": "A motor vehicle lacks a muffler in good working condition that prevents excessive or unusual noise, or uses a muffler cutout, bypass, or similar device.",
+   "mental": [],
+   "mentalNote": "Equipment offenses under 547.004 name no mental state (an owner who permits operation must do so knowingly).",
+   "tags": [
+    "vehicle",
+    "equipment"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation — offense under 547.004 (operating a vehicle not equipped as required)",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "note": "Can be dismissed if the defect is fixed before the first court appearance (547.004(c)).",
+   "id": "TN-547.604"
+  },
+  {
+   "sec": "547.605",
+   "name": "Emission Systems Required (Excessive Smoke)",
+   "summary": "A motor vehicle emits excessive smoke or fumes (e.g. visible smoke for 10 seconds or longer); or the owner or operator of a post-1967 vehicle fails to maintain or use its emission system, or removes or disables it.",
+   "mental": [],
+   "mentalNote": "Equipment offenses under 547.004 name no mental state (an owner who permits operation must do so knowingly).",
+   "tags": [
+    "vehicle",
+    "equipment"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Base offense",
+     "cite": "(e)",
+     "kind": "base",
+     "pun": "fine $1–$350 per violation"
+    },
+    {
+     "lvl": "TM",
+     "when": "A prior conviction under this section",
+     "cite": "(e)",
+     "kind": "prior",
+     "pun": "higher fine (see 547.605(e))"
+    }
+   ],
+   "note": "Can be dismissed if the defect is fixed before the first court appearance (547.004(c)).",
+   "id": "TN-547.605"
+  },
+  {
+   "sec": "547.608",
+   "name": "Safety Glazing Material Required",
+   "summary": "A new passenger vehicle is sold or registered without safety glass in its doors, windows, and windshield; or glass is replaced with something other than safety glazing material.",
+   "mental": [],
+   "mentalNote": "Equipment offenses under 547.004 name no mental state (an owner who permits operation must do so knowingly).",
+   "tags": [
+    "vehicle",
+    "equipment"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation — offense under 547.004 (operating a vehicle not equipped as required)",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "note": "Can be dismissed if the defect is fixed before the first court appearance (547.004(c)).",
+   "id": "TN-547.608"
+  },
+  {
+   "sec": "547.611",
+   "name": "Video Equipment Visible to Driver",
+   "summary": "A motor vehicle has a television or other video display located where it is visible to the driver while driving. Navigation, vehicle-monitoring, and similar equipment are allowed (547.611(c)).",
+   "mental": [],
+   "mentalNote": "Equipment offenses under 547.004 name no mental state (an owner who permits operation must do so knowingly).",
+   "tags": [
+    "vehicle",
+    "equipment",
+    "electronic"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation — offense under 547.004 (operating a vehicle not equipped as required)",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "note": "Can be dismissed if the defect is fixed before the first court appearance (547.004(c)).",
+   "id": "TN-547.611"
+  },
+  {
+   "sec": "547.612",
+   "name": "Tires (Metal Tires; Regrooved Tires)",
+   "summary": "Operates a vehicle with a metal tire in contact with the roadway (with farm exceptions), or a solid rubber tire without rubber above the flange; or sells a regrooved passenger car tire.",
+   "mental": [],
+   "mentalNote": "Equipment offenses under 547.004 name no mental state (an owner who permits operation must do so knowingly).",
+   "tags": [
+    "vehicle",
+    "equipment"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation — offense under 547.004 (operating a vehicle not equipped as required)",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "note": "Can be dismissed if the defect is fixed before the first court appearance (547.004(c)).",
+   "id": "TN-547.612"
+  },
+  {
+   "sec": "547.613",
+   "name": "Window Tint and Windshield Obstruction",
+   "summary": "Operates a vehicle with an object or material on the windshield or side or rear window that obstructs or reduces the driver's clear view; or places tint on a window. Allowed: tint on the side and rear windows with at least 25% light transmission and no more than 25% reflectance, and a windshield strip above the AS-1 line or top five inches. Rear windows may be darker if the vehicle has outside mirrors on both sides.",
+   "mental": [],
+   "mentalNote": "Equipment offenses under 547.004 name no mental state (an owner who permits operation must do so knowingly).",
+   "tags": [
+    "vehicle",
+    "equipment"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Operating with an obstructed or illegally tinted window, or applying illegal tint",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    },
+    {
+     "lvl": "TM",
+     "when": "A tint business applying tint without installing the required compliance label",
+     "cite": "(a-1)",
+     "kind": "circumstance",
+     "pun": "fine up to $1,000"
+    }
+   ],
+   "note": "Defense: the defendant or a passenger must be shielded from the sun for a medical reason (547.613(e)). Law enforcement vehicles are exempt.",
+   "id": "TN-547.613"
+  },
+  {
+   "sec": "547.614",
+   "name": "Restrictions on Airbags (Counterfeit or Nonfunctional)",
+   "summary": "Knowingly installs or purports to install an airbag but installs none or a counterfeit one; makes or sells a counterfeit airbag; or intentionally alters an airbag so it no longer meets federal standards.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "vehicle",
+    "equipment",
+    "deception",
+    "prior",
+    "bodily-injury",
+    "death"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "A prior conviction under this section",
+     "cite": "(c)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "F2",
+     "when": "Someone suffered bodily injury as a result",
+     "cite": "(d)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F1",
+     "when": "Someone died as a result",
+     "cite": "(e)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "TN-547.614"
+  },
+  {
+   "sec": "547.616",
+   "name": "Radar Interference Devices",
+   "summary": "Other than an officer on duty, uses, installs, or operates a device designed to interfere with, scramble, or disable police radar or laser speed measurement; or buys, sells, or offers one for sale for that use.",
+   "mental": [],
+   "mentalNote": "Equipment offenses under 547.004 name no mental state (an owner who permits operation must do so knowingly).",
+   "tags": [
+    "vehicle",
+    "equipment",
+    "electronic",
+    "peace-officer"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Any violation",
+     "cite": "(d)",
+     "kind": "base"
+    }
+   ],
+   "id": "TN-547.616"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "code": "TN",
+ "ch": "601",
+ "title": "Transportation Code Chapter 601 — Motor Vehicle Safety Responsibility",
+ "rules": [],
+ "offenses": [
+  {
+   "sec": "601.191",
+   "name": "No Insurance (Operating Without Financial Responsibility)",
+   "summary": "Operates a motor vehicle without financial responsibility established for it (a liability insurance policy, surety bond, deposit, or self-insurance) as required by 601.051.",
+   "mental": [],
+   "mentalNote": "The statute names no culpable mental state.",
+   "tags": [
+    "vehicle",
+    "registration",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "First offense",
+     "cite": "(b)",
+     "kind": "base",
+     "pun": "fine $175–$350"
+    },
+    {
+     "lvl": "TM",
+     "when": "A prior conviction under this section",
+     "cite": "(c)",
+     "kind": "prior",
+     "pun": "fine $350–$1,000"
+    }
+   ],
+   "note": "The court may reduce the fine below $175 for a first offender who can't pay (601.191(d)). Defense: producing in court proof of financial responsibility that was valid at the time; the court must then dismiss (601.193).",
+   "id": "TN-601.191"
+  }
+ ]
+}

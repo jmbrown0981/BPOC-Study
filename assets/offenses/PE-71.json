@@ -1,0 +1,162 @@
+{
+ "code": "PE",
+ "ch": "71",
+ "title": "Penal Code Chapter 71 — Organized Crime",
+ "rules": [
+  {
+   "sec": "71.01",
+   "title": "Definitions",
+   "text": "\"Combination\": three or more persons who collaborate in carrying on criminal activities (membership may change, and they need not all know each other). \"Criminal street gang\": three or more persons with a common identifying sign or symbol or an identifiable leadership who continuously or regularly associate in criminal activities."
+  },
+  {
+   "sec": "71.028",
+   "title": "Gang-free zones",
+   "text": "Listed EOCA predicate offenses (other than burglary, theft, and vehicle offenses) committed by a gang member within 1,000 feet of a school, youth center, playground, or certain residential operations, within 300 feet of a shopping mall, movie theater, pool, or video arcade, or on a school bus, are punished one category higher (71.028)."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "71.02",
+   "name": "Engaging in Organized Criminal Activity",
+   "summary": "With intent to establish, maintain, or participate in a combination (three or more persons collaborating in criminal activities) or its profits, or as a member of a criminal street gang, commits or conspires to commit a listed offense — including murder, robbery, burglary, theft, aggravated assault, kidnapping, sexual assault, arson, drug manufacture or delivery, weapons trafficking, prostitution offenses, felony fraud, money laundering, trafficking, smuggling of persons, evading-related offenses, and highway racing.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "Intent to establish, maintain, or participate in the combination or its profits; the predicate offense carries its own mental state.",
+   "tags": [
+    "group",
+    "deadly-weapon"
+   ],
+   "grades": [
+    {
+     "lvl": "+1",
+     "when": "One category higher than the most serious predicate offense committed (a Class A predicate makes it a state jail felony)",
+     "cite": "(b)",
+     "kind": "enhancement",
+     "from": [
+      "A",
+      "SJF",
+      "F3",
+      "F2"
+     ],
+     "match": "one category higher",
+     "rel": true
+    },
+    {
+     "lvl": "F1",
+     "when": "The most serious predicate is a first-degree felony",
+     "cite": "(b)(3)",
+     "kind": "circumstance",
+     "pun": "life or 15–99 years"
+    },
+    {
+     "lvl": "F1",
+     "when": "The most serious predicate is continuous smuggling under 20.06(g)",
+     "cite": "(b)(2)",
+     "kind": "circumstance",
+     "pun": "life or 30–99 years"
+    },
+    {
+     "lvl": "F1",
+     "when": "The predicate is aggravated sexual assault by an adult defendant, under listed circumstances",
+     "cite": "(b)(1)",
+     "kind": "circumstance",
+     "pun": "life without parole"
+    },
+    {
+     "lvl": "+1",
+     "when": "A deadly weapon was used or exhibited during a predicate offense — one more category (second-degree or lower grades)",
+     "cite": "(e)",
+     "kind": "enhancement",
+     "from": [
+      "SJF",
+      "F3",
+      "F2"
+     ],
+     "match": "one additional category higher",
+     "rel": true
+    }
+   ],
+   "note": "The Legislature passed two versions of 71.02(a) in 2025 with slightly different predicate lists. Conspiracy to commit EOCA is punished the same as EOCA (71.02(c)). Renunciation proven at punishment drops it to the same category as the predicate (71.02(d)).",
+   "id": "PE-71.02"
+  },
+  {
+   "sec": "71.021",
+   "name": "Violation of Court Order Enjoining Organized Criminal Activity",
+   "summary": "Knowingly violates a temporary or permanent gang injunction issued under Civil Practice and Remedies Code 125.065.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "group",
+    "government"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-71.021"
+  },
+  {
+   "sec": "71.022",
+   "name": "Coercing, Inducing, or Soliciting Membership in a Criminal Street Gang",
+   "summary": "Knowingly causes, enables, encourages, recruits, or solicits another to become a member of a criminal street gang or foreign terrorist organization that, as a condition of membership, requires committing an offense (a); or, intending to get a child to actively participate in a gang, threatens or causes bodily injury to the child or the child's family (a-1).",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "group",
+    "child",
+    "threat",
+    "bodily-injury",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F2",
+     "when": "Second or subsequent offense",
+     "cite": "(c)",
+     "kind": "prior"
+    }
+   ],
+   "id": "PE-71.022"
+  },
+  {
+   "sec": "71.023",
+   "name": "Directing Activities of Criminal Street Gangs or Foreign Terrorist Organizations",
+   "summary": "As part of the identifiable leadership of a criminal street gang or foreign terrorist organization, knowingly finances, directs, or supervises its commission of (or conspiracy to commit) a \"3g\" felony, a felony with a deadly weapon used or exhibited, or a top-tier drug manufacturing or delivery offense.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "group",
+    "deadly-weapon",
+    "controlled-substance"
+   ],
+   "grades": [
+    {
+     "lvl": "F1",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base",
+     "pun": "life or 25–99 years"
+    }
+   ],
+   "id": "PE-71.023"
+  }
+ ]
+}

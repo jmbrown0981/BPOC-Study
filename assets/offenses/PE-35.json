@@ -1,0 +1,82 @@
+{
+ "code": "PE",
+ "ch": "35",
+ "title": "Penal Code Chapter 35 — Insurance Fraud",
+ "rules": [],
+ "offenses": [
+  {
+   "sec": "35.02",
+   "name": "Insurance Fraud",
+   "summary": "With intent to defraud or deceive an insurer, prepares or presents a statement in support of a claim, knowing it contains false or misleading material information (a); does the same in support of an application for a policy (a-1); or solicits, offers, pays, or receives a benefit in connection with furnishing goods or services for a claim (b).",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "deception",
+    "financial",
+    "value",
+    "sbi",
+    "death"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Claim fraud (a) or (b) — value of the claim: Less than $100",
+     "cite": "(c)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "B",
+     "when": "Claim fraud (a) or (b) — value of the claim: $100 or more but less than $750",
+     "cite": "(c)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "A",
+     "when": "Claim fraud (a) or (b) — value of the claim: $750 or more but less than $2,500",
+     "cite": "(c)(3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Claim fraud (a) or (b) — value of the claim: $2,500 or more but less than $30,000",
+     "cite": "(c)(4)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Claim fraud (a) or (b) — value of the claim: $30,000 or more but less than $150,000",
+     "cite": "(c)(5)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Claim fraud (a) or (b) — value of the claim: $150,000 or more but less than $300,000",
+     "cite": "(c)(6)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Claim fraud — value of the claim $300,000 or more",
+     "cite": "(c)(7)(A)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "An act in the offense placed someone at risk of death or serious bodily injury (e.g. a staged crash)",
+     "cite": "(c)(7)(B)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Application fraud — 35.02(a-1)",
+     "cite": "(d)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-35.02"
+  }
+ ]
+}

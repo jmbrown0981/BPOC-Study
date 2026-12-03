@@ -1,0 +1,1223 @@
+{
+ "code": "TN",
+ "ch": "545",
+ "title": "Transportation Code Chapter 545 — Operation and Movement of Vehicles",
+ "rules": [
+  {
+   "sec": "545.001",
+   "title": "Definitions",
+   "text": "Rules in this chapter apply on highways (any public way open to vehicular travel). Reckless driving also applies in subdivision roads and publicly accessible parking areas (545.401(c))."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "545.051",
+   "name": "Driving on Wrong Side of Roadway",
+   "summary": "On a roadway of sufficient width, fails to drive on the right half, except when passing, avoiding an obstruction, on a roadway with three marked lanes, or on a one-way roadway.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "id": "TN-545.051"
+  },
+  {
+   "sec": "545.053",
+   "name": "Unsafe Passing to the Left",
+   "summary": "When passing, fails to pass to the left at a safe distance or moves back right before safely clear; or, being passed, fails to move right or speeds up.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "id": "TN-545.053"
+  },
+  {
+   "sec": "545.055",
+   "name": "Passing in a No-Passing Zone",
+   "summary": "Drives on the left side of the roadway in a marked no-passing zone, or ignores a no-passing sign or marking.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "id": "TN-545.055"
+  },
+  {
+   "sec": "545.056",
+   "name": "Driving Left of Center — Limitations",
+   "summary": "Drives to the left side of the roadway within 100 feet of an intersection or railroad crossing, a bridge, viaduct, or tunnel, or a hill or curve where the view is obstructed.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "id": "TN-545.056"
+  },
+  {
+   "sec": "545.057",
+   "name": "Unsafe Passing to the Right",
+   "summary": "Passes on the right other than around a vehicle turning left (on a roadway wide enough) or on a multilane roadway, or leaves the main traveled portion of the roadway to pass on the right.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "id": "TN-545.057"
+  },
+  {
+   "sec": "545.058",
+   "name": "Driving on Improved Shoulder",
+   "summary": "Drives on an improved shoulder when not necessary and safe, or for a purpose other than the listed ones (stopping, accelerating to merge, slowing to turn, passing a vehicle turning left, letting faster traffic pass, emergency, or avoiding a collision).",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "id": "TN-545.058"
+  },
+  {
+   "sec": "545.060",
+   "name": "Failure to Maintain Single Lane",
+   "summary": "On a roadway with marked lanes, fails to drive as nearly as practical entirely within a single lane, or moves from the lane when it can't be done safely.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "id": "TN-545.060"
+  },
+  {
+   "sec": "545.061",
+   "name": "Unsafe Lane Change on Multiple-Lane Roadway",
+   "summary": "On a one-way roadway of three or more lanes, entering a lane from the right, fails to yield to a vehicle entering the same lane from the left.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "id": "TN-545.061"
+  },
+  {
+   "sec": "545.062",
+   "name": "Following Too Closely",
+   "summary": "Fails to keep an assured clear distance behind another vehicle so as to safely stop without colliding or veering into other traffic, considering speed, traffic, and conditions.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving",
+    "crash"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "id": "TN-545.062"
+  },
+  {
+   "sec": "545.063",
+   "name": "Driving on Divided Highway",
+   "summary": "On a divided highway, fails to drive on the right roadway, or drives over, across, or in the dividing space or barrier except at an opening, crossover, or intersection.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "id": "TN-545.063"
+  },
+  {
+   "sec": "545.066",
+   "name": "Passing a School Bus",
+   "summary": "Approaching a school bus stopped to load or unload students with its visual signal on, fails to stop before reaching the bus, or proceeds before the bus resumes motion, the driver signals to proceed, or the signal is off. Not required on a highway with separate roadways when the bus is on the other roadway.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving",
+    "child",
+    "school",
+    "sbi",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base",
+     "pun": "fine $500–$1,250"
+    },
+    {
+     "lvl": "TM",
+     "when": "Second or later offense within five years",
+     "cite": "(c)(1)",
+     "kind": "prior",
+     "pun": "fine $1,000–$2,000"
+    },
+    {
+     "lvl": "A",
+     "when": "Causes serious bodily injury to another",
+     "cite": "(c)(2)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "A prior conviction under (c)(2)",
+     "cite": "(c)(3)",
+     "kind": "prior"
+    }
+   ],
+   "note": "The court may suspend the driver's license for up to six months on a second conviction (545.066(d)).",
+   "id": "TN-545.066"
+  },
+  {
+   "sec": "545.101",
+   "name": "Improper Turn at Intersection",
+   "summary": "Fails to make a right turn as close as practicable to the right curb, or a left turn from the extreme left lane into the proper lane, or ignores turn markers.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "id": "TN-545.101"
+  },
+  {
+   "sec": "545.104",
+   "name": "Failure to Signal Turn, Lane Change, or Start",
+   "summary": "Fails to signal an intention to turn, change lanes, or start from a parked position; fails to signal continuously for the last 100 feet before a turn; or uses turn signals as a \"courtesy\" or \"do pass\" signal.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "id": "TN-545.104"
+  },
+  {
+   "sec": "545.151",
+   "name": "Failure to Yield at Intersection",
+   "summary": "At an intersection without a working signal or sign control, fails to stop or yield to a vehicle already in the intersection or approaching from the right; or fails to yield when entering a T-intersection from the terminating road.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving",
+    "crash"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    },
+    {
+     "lvl": "TM",
+     "when": "Failure to yield caused a collision in which someone other than the driver suffered bodily injury",
+     "cite": "(1)",
+     "kind": "circumstance",
+     "sec": "542.4045",
+     "pun": "fine $500–$2,000"
+    },
+    {
+     "lvl": "TM",
+     "when": "Failure to yield caused a collision in which someone other than the driver suffered serious bodily injury",
+     "cite": "(2)",
+     "kind": "circumstance",
+     "sec": "542.4045",
+     "pun": "fine $1,000–$4,000"
+    }
+   ],
+   "id": "TN-545.151"
+  },
+  {
+   "sec": "545.152",
+   "name": "Failure to Yield When Turning Left",
+   "summary": "Turning left at an intersection or into an alley, private road, or driveway, fails to yield to an oncoming vehicle in the intersection or close enough to be an immediate hazard.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving",
+    "crash"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    },
+    {
+     "lvl": "TM",
+     "when": "Failure to yield caused a collision in which someone other than the driver suffered bodily injury",
+     "cite": "(1)",
+     "kind": "circumstance",
+     "sec": "542.4045",
+     "pun": "fine $500–$2,000"
+    },
+    {
+     "lvl": "TM",
+     "when": "Failure to yield caused a collision in which someone other than the driver suffered serious bodily injury",
+     "cite": "(2)",
+     "kind": "circumstance",
+     "sec": "542.4045",
+     "pun": "fine $1,000–$4,000"
+    }
+   ],
+   "id": "TN-545.152"
+  },
+  {
+   "sec": "545.153",
+   "name": "Failure to Yield at Stop or Yield Sign",
+   "summary": "After stopping at a stop sign, fails to yield to a vehicle in the intersection or approaching closely enough to be an immediate hazard; or at a yield sign, fails to slow, stop if needed, and yield.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving",
+    "crash"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    },
+    {
+     "lvl": "TM",
+     "when": "Failure to yield caused a collision in which someone other than the driver suffered bodily injury",
+     "cite": "(1)",
+     "kind": "circumstance",
+     "sec": "542.4045",
+     "pun": "fine $500–$2,000"
+    },
+    {
+     "lvl": "TM",
+     "when": "Failure to yield caused a collision in which someone other than the driver suffered serious bodily injury",
+     "cite": "(2)",
+     "kind": "circumstance",
+     "sec": "542.4045",
+     "pun": "fine $1,000–$4,000"
+    }
+   ],
+   "id": "TN-545.153"
+  },
+  {
+   "sec": "545.155",
+   "name": "Failure to Yield Leaving Private Drive",
+   "summary": "Entering or crossing a highway from an alley, building, private road, or driveway, fails to yield to a vehicle approaching on the highway.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving",
+    "crash"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    },
+    {
+     "lvl": "TM",
+     "when": "Failure to yield caused a collision in which someone other than the driver suffered bodily injury",
+     "cite": "(1)",
+     "kind": "circumstance",
+     "sec": "542.4045",
+     "pun": "fine $500–$2,000"
+    },
+    {
+     "lvl": "TM",
+     "when": "Failure to yield caused a collision in which someone other than the driver suffered serious bodily injury",
+     "cite": "(2)",
+     "kind": "circumstance",
+     "sec": "542.4045",
+     "pun": "fine $1,000–$4,000"
+    }
+   ],
+   "id": "TN-545.155"
+  },
+  {
+   "sec": "545.156",
+   "name": "Failure to Yield to Emergency Vehicle",
+   "summary": "When an emergency vehicle approaches using audible and visual signals (or a medical examiner or police escort vehicle as listed), fails to yield, drive to the right edge clear of intersections, and stop until it passes.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving",
+    "peace-officer"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    },
+    {
+     "lvl": "TM",
+     "when": "Failure to yield caused a collision in which someone other than the driver suffered bodily injury",
+     "cite": "(1)",
+     "kind": "circumstance",
+     "sec": "542.4045",
+     "pun": "fine $500–$2,000"
+    },
+    {
+     "lvl": "TM",
+     "when": "Failure to yield caused a collision in which someone other than the driver suffered serious bodily injury",
+     "cite": "(2)",
+     "kind": "circumstance",
+     "sec": "542.4045",
+     "pun": "fine $1,000–$4,000"
+    }
+   ],
+   "id": "TN-545.156"
+  },
+  {
+   "sec": "545.157",
+   "name": "Passing Certain Vehicles (\"Move Over / Slow Down\")",
+   "summary": "Approaching a stationary emergency vehicle, tow truck, TxDOT or highway construction vehicle, utility vehicle, garbage or recycling truck, toll authority vehicle, animal control vehicle, or parking enforcement vehicle using its lights, fails to vacate the lane closest to it (on a highway with two or more lanes in that direction) or slow to 20 mph below the posted limit (5 mph when the limit is under 25).",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving",
+    "peace-officer",
+    "protected-worker",
+    "bodily-injury",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base",
+     "pun": "fine $500–$1,250"
+    },
+    {
+     "lvl": "TM",
+     "when": "Second or later offense within five years",
+     "cite": "(c)(1)",
+     "kind": "prior",
+     "pun": "fine $1,000–$2,000"
+    },
+    {
+     "lvl": "A",
+     "when": "Results in bodily injury to another",
+     "cite": "(c)(2)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Second or later offense under (c)(2)",
+     "cite": "(c)(3)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "TN-545.157"
+  },
+  {
+   "sec": "545.251",
+   "name": "Failure to Stop at Railroad Crossing Signal",
+   "summary": "Approaching a railroad crossing, fails to stop 15 to 50 feet from the nearest rail when a signal warns of a train, a gate is lowered or a flagger warns, or an approaching train signals and is an immediate hazard; or drives around, under, or through a crossing gate that is closed, closing, or opening (d).",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Base offense",
+     "cite": "(f)",
+     "kind": "base",
+     "pun": "fine $50–$200"
+    },
+    {
+     "lvl": "TM",
+     "when": "Drives around, under, or through a crossing gate or barrier that is closed, closing, or opening",
+     "cite": "(f)",
+     "kind": "circumstance",
+     "pun": "fine $100–$200"
+    }
+   ],
+   "id": "TN-545.251"
+  },
+  {
+   "sec": "545.302",
+   "name": "Stopping, Standing, or Parking in Prohibited Place",
+   "summary": "Stops, stands, or parks where prohibited: double-parked; on a sidewalk; in an intersection or crosswalk; within 15 feet of a fire hydrant, 20 feet of a crosswalk at an intersection, 30 feet of a stop sign or signal, 20 feet of a fire station driveway, or 50 feet of a railroad crossing; or where official signs prohibit it, among others.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "parking"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "id": "TN-545.302"
+  },
+  {
+   "sec": "545.351",
+   "name": "Unsafe Speed (\"Speed Not Reasonable and Prudent\")",
+   "summary": "Drives faster than is reasonable and prudent under the existing conditions, or fails to control speed as necessary to avoid colliding with another person or vehicle.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving",
+    "crash"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "id": "TN-545.351"
+  },
+  {
+   "sec": "545.352",
+   "name": "Speeding (Prima Facie Speed Limits)",
+   "summary": "Exceeds a posted or statutory speed limit — prima facie evidence the speed is unreasonable. Statutory limits include 30 mph in an urban district, 15 mph in an alley, 70 mph on a numbered highway outside an urban district, and 60 mph on other highways outside an urban district, unless posted otherwise.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving",
+    "school-zone",
+    "work-zone"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "note": "School-zone and construction-zone limits are enforced the same way; work-zone fines double when workers are present (542.404).",
+   "id": "TN-545.352"
+  },
+  {
+   "sec": "545.363",
+   "name": "Impeding Traffic (Minimum Speed)",
+   "summary": "Drives so slowly as to impede the normal and reasonable movement of traffic (unless necessary for safety or law), or below a posted minimum speed.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "id": "TN-545.363"
+  },
+  {
+   "sec": "545.401",
+   "name": "Reckless Driving",
+   "summary": "Drives a vehicle in wilful or wanton disregard for the safety of persons or property. Applies on highways and other public places, and in a business's private access way or parking area for customers.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "\"Wilful or wanton disregard\" — a conscious disregard for safety.",
+   "tags": [
+    "vehicle",
+    "moving"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base",
+     "pun": "fine up to $200 and/or up to 30 days jail"
+    }
+   ],
+   "id": "TN-545.401"
+  },
+  {
+   "sec": "545.404",
+   "name": "Unattended Motor Vehicle",
+   "summary": "Leaves a vehicle unattended without stopping the engine, locking the ignition, removing the key, setting the parking brake, and (on a grade) turning the wheels to the curb.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "parking"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "id": "TN-545.404"
+  },
+  {
+   "sec": "545.407",
+   "name": "Following or Obstructing Fire Apparatus or Ambulance",
+   "summary": "Unless on official business, follows within 500 feet of a fire apparatus responding to an alarm or an ambulance with flashing lights, or drives into or parks in the block where fire apparatus has stopped.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving",
+    "protected-worker"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "id": "TN-545.407"
+  },
+  {
+   "sec": "545.412",
+   "name": "Child Passenger Safety Seat Systems",
+   "summary": "Operates a passenger vehicle carrying a child younger than 8 (unless taller than 4 feet 9 inches) who isn't secured in a child passenger safety seat system according to the manufacturer's instructions.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "child"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base",
+     "pun": "fine $25–$250"
+    }
+   ],
+   "note": "Dismissal is available if the defendant shows they obtained a proper child seat by the court date (545.4121).",
+   "id": "TN-545.412"
+  },
+  {
+   "sec": "545.413",
+   "name": "Safety Belts",
+   "summary": "A person 15 or older in the front or back seat of a passenger vehicle isn't secured by a safety belt (or a school bus driver isn't belted) (a); or the driver allows a child under 17 not required to be in a child seat to ride unbelted (b).",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "child"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Not wearing a safety belt — 545.413(a)",
+     "cite": "(d)",
+     "kind": "circumstance",
+     "pun": "fine $25–$50"
+    },
+    {
+     "lvl": "TM",
+     "when": "Driver allowing an unbelted child under 17 — 545.413(b)",
+     "cite": "(d)",
+     "kind": "circumstance",
+     "pun": "fine $100–$200"
+    }
+   ],
+   "id": "TN-545.413"
+  },
+  {
+   "sec": "545.414",
+   "name": "Riding in Open Beds",
+   "summary": "Operates an open-bed pickup, open flatbed truck, or flatbed trailer while a child under 18 is riding in the bed (with listed exceptions such as parades, farm work, and hayrides).",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "child"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base",
+     "pun": "fine $25–$200"
+    }
+   ],
+   "id": "TN-545.414"
+  },
+  {
+   "sec": "545.415",
+   "name": "Unsafe Backing",
+   "summary": "Backs a vehicle when it can't be done safely and without interfering with other traffic, or backs on the shoulder or roadway of a limited-access highway.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "id": "TN-545.415"
+  },
+  {
+   "sec": "545.416",
+   "name": "Riding on Motorcycle or Moped",
+   "summary": "Operator doesn't ride on the permanent seat, or carries a passenger on a motorcycle or moped not designed for two or without footrests; or carries a passenger younger than 5.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Passenger or seating violations — 545.416(a)–(c)",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    },
+    {
+     "lvl": "TM",
+     "when": "Carrying a passenger younger than 5",
+     "cite": "(d)",
+     "kind": "circumstance",
+     "pun": "fine $100–$200"
+    }
+   ],
+   "id": "TN-545.416"
+  },
+  {
+   "sec": "545.417",
+   "name": "Obstruction of Operator's View or Driving Mechanism",
+   "summary": "Drives with a load, or more than three people in the front seat, that obstructs the driver's view to the front or sides or interferes with control of the vehicle.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "id": "TN-545.417"
+  },
+  {
+   "sec": "545.418",
+   "name": "Opening Vehicle Doors into Traffic",
+   "summary": "Opens a door on the traffic side unless it can be done safely without interfering with traffic, or leaves it open longer than needed to load or unload.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving",
+    "pedestrian"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "id": "TN-545.418"
+  },
+  {
+   "sec": "545.420",
+   "name": "Racing on Highway",
+   "summary": "Participates in any manner in a race, a vehicle speed competition or contest, a drag race or acceleration contest, a test of physical endurance of the operator, or an attempt to make or break a vehicle speed record, on a highway.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving",
+    "intoxication",
+    "alcohol",
+    "prior",
+    "bodily-injury",
+    "sbi",
+    "death"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Base offense",
+     "cite": "(d)",
+     "kind": "base"
+    },
+    {
+     "lvl": "A",
+     "when": "A prior conviction under (a), or while intoxicated or in possession of an open container",
+     "cite": "(e)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Two prior convictions under (a)",
+     "cite": "(f)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "F3",
+     "when": "Someone suffered bodily injury",
+     "cite": "(g)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F2",
+     "when": "Someone suffered serious bodily injury or death",
+     "cite": "(h)",
+     "kind": "circumstance"
+    }
+   ],
+   "note": "The vehicle must be towed to a licensed storage facility unless seized as evidence (545.420(i)).",
+   "id": "TN-545.420"
+  },
+  {
+   "sec": "545.4205",
+   "name": "Interference with Peace Officer Investigation of Highway Racing",
+   "summary": "Uses the person's body, a car, or a barricade to knowingly impede or interfere with a peace officer's investigation of highway racing or a reckless driving exhibition (\"street takeover\").",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "vehicle",
+    "peace-officer"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "TN-545.4205"
+  },
+  {
+   "sec": "545.421",
+   "name": "Fleeing or Attempting to Elude Police Officer",
+   "summary": "Operating a motor vehicle, wilfully fails or refuses to stop, or flees or attempts to elude a pursuing police vehicle, when given a visual or audible signal to stop (by hand, voice, emergency light, or siren) by an officer in uniform prominently displaying a badge, or in a marked police vehicle.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "\"Wilfully\" fails to stop. Compare PC 38.04 Evading, which requires knowing the person is a peace officer attempting to arrest or detain.",
+   "tags": [
+    "vehicle",
+    "moving",
+    "peace-officer",
+    "fear-threat"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "A",
+     "when": "Recklessly engages in conduct that places another in imminent danger of serious bodily injury",
+     "cite": "(d)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "TN-545.421"
+  },
+  {
+   "sec": "545.422",
+   "name": "Driving on Sidewalk or Hike and Bike Trail",
+   "summary": "Drives a motor vehicle on a sidewalk, sidewalk area, or hike and bike trail, except on a permanent or authorized temporary driveway.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving",
+    "pedestrian"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "id": "TN-545.422"
+  },
+  {
+   "sec": "545.423",
+   "name": "Crossing Property (Cutting Through a Lot)",
+   "summary": "Crosses a sidewalk or drives through a driveway, parking lot, or business entrance without stopping; or cuts through a sidewalk, driveway, parking lot, or entrance at an intersection to turn from one highway to another.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "moving"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "id": "TN-545.423"
+  },
+  {
+   "sec": "545.424",
+   "name": "Operation of Vehicle by Person Under 18",
+   "summary": "A driver under 18 uses a wireless communication device (other than in an emergency); drives with more than one passenger under 21 who isn't a family member; or drives between midnight and 5 a.m. except for work, a school activity, or a medical emergency. Similar limits apply to restricted motorcycle licenses.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "child",
+    "electronic",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Phone use by a driver under 18 — (a) or (b)",
+     "cite": "(g)",
+     "kind": "circumstance",
+     "pun": "fine $25–$99"
+    },
+    {
+     "lvl": "TM",
+     "when": "Phone use, with a prior conviction under (a) or (b)",
+     "cite": "(g)",
+     "kind": "prior",
+     "pun": "fine $100–$200"
+    },
+    {
+     "lvl": "TM",
+     "when": "Passenger or late-night restriction — (a-1)",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "id": "TN-545.424"
+  },
+  {
+   "sec": "545.425",
+   "name": "Wireless Device in School Crossing Zone or on Bus",
+   "summary": "Uses a wireless communication device (without a hands-free device) while driving in a school crossing zone, or while driving a school or passenger bus with a minor aboard, unless the vehicle is stopped or it's an emergency call.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "electronic",
+    "school",
+    "school-zone",
+    "child"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "note": "Affirmative defense if the required sign wasn't posted at the school zone (545.425(d)).",
+   "id": "TN-545.425"
+  },
+  {
+   "sec": "545.4251",
+   "name": "Texting While Driving",
+   "summary": "Uses a portable wireless communication device to read, write, or send an electronic message while operating a motor vehicle, unless the vehicle is stopped. Must be committed in view of a peace officer or established by other evidence. Affirmative defenses include hands-free use, navigation, playing music, reporting illegal activity or summoning help, and reading a message believed to concern an emergency (545.4251(c)).",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "electronic",
+    "prior",
+    "sbi",
+    "death"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Base offense",
+     "cite": "(e)",
+     "kind": "base",
+     "pun": "fine $25–$99"
+    },
+    {
+     "lvl": "TM",
+     "when": "A prior conviction under this section",
+     "cite": "(e)",
+     "kind": "prior",
+     "pun": "fine $100–$200"
+    },
+    {
+     "lvl": "A",
+     "when": "Caused the death or serious bodily injury of another",
+     "cite": "(f)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "TN-545.4251"
+  },
+  {
+   "sec": "545.4252",
+   "name": "Wireless Device on School Property",
+   "summary": "Uses a wireless communication device (without a hands-free device) while driving on the property of a public school that has a designated school crossing zone, while the reduced school-zone speed limit is in effect, unless stopped or for an emergency call.",
+   "mental": [],
+   "mentalNote": "Like most Subtitle C traffic rules, this names no culpable mental state; whether one is required is decided under PC 6.02(b).",
+   "tags": [
+    "vehicle",
+    "electronic",
+    "school",
+    "school-zone"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "sec": "542.401",
+     "pun": "fine $1–$200"
+    }
+   ],
+   "id": "TN-545.4252"
+  },
+  {
+   "sec": "545.428",
+   "name": "Motor Vehicle Collision Involving Pedestrian or Other Vulnerable Road User",
+   "summary": "With criminal negligence, operates a motor vehicle within a crosswalk area and causes bodily injury to a pedestrian or a person on a bicycle, motor-assisted scooter, personal mobility device, neighborhood electric vehicle, or golf cart.",
+   "mental": [
+    "criminal negligence"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "vehicle",
+    "pedestrian",
+    "crash",
+    "bodily-injury",
+    "sbi"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "SJF",
+     "when": "The person suffered serious bodily injury",
+     "cite": "(c)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "TN-545.428"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "code": "TN",
+ "ch": "548",
+ "title": "Transportation Code Chapter 548 — Compulsory Inspection of Vehicles",
+ "rules": [
+  {
+   "sec": "548",
+   "title": "Safety inspections",
+   "text": "Most noncommercial vehicles no longer need an annual safety inspection (since January 1, 2025); emissions inspections still apply in certain counties, including Tarrant. Check current DPS rules for which vehicles still require inspection."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "548.603",
+   "name": "Fictitious or Counterfeit Inspection Report or Insurance Document",
+   "summary": "Presents to an official a vehicle inspection report or insurance document knowing it is counterfeit, altered, fictitious, or issued for another vehicle (a)(1); knowingly fails to comply with an emissions inspection requirement (a)(2); makes or possesses a counterfeit report or insurance document, or the equipment to make them, intending to sell or pass them (b); or, as owner, knowingly lets a vehicle be registered with such a report (c).",
+   "mental": [
+    "knowingly",
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "vehicle",
+    "registration",
+    "deception"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Presenting a counterfeit or false report or insurance document, or emissions noncompliance — (a) or (c)",
+     "cite": "(d)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Making or possessing counterfeit reports or insurance documents, or the equipment — (b)",
+     "cite": "(d)",
+     "kind": "circumstance",
+     "match": "third degree felony"
+    },
+    {
+     "lvl": "F2",
+     "when": "Under (b), with intent to defraud or harm another",
+     "cite": "(d)",
+     "kind": "circumstance",
+     "match": "second degree felony"
+    }
+   ],
+   "id": "TN-548.603"
+  },
+  {
+   "sec": "548.605",
+   "name": "Operating a Vehicle Without Complying with Inspection Requirements",
+   "summary": "Operates a vehicle whose owner certified it would meet inspection requirements at registration, when it doesn't comply with the applicable inspection (including emissions) requirements. Officers may ask for the inspection report when the registration record flags it.",
+   "mental": [],
+   "mentalNote": "The statute names no culpable mental state.",
+   "tags": [
+    "vehicle",
+    "registration",
+    "equipment"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Any violation",
+     "cite": "(f)",
+     "kind": "base"
+    }
+   ],
+   "note": "The court must dismiss if the defect is fixed within the deadlines in 548.605(e), with a fee up to $20.",
+   "id": "TN-548.605"
+  }
+ ]
+}

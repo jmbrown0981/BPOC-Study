@@ -1,0 +1,89 @@
+{
+ "code": "PE",
+ "ch": "51",
+ "title": "Penal Code Chapter 51 — Illegal Entry into This State",
+ "rules": [],
+ "offenses": [
+  {
+   "sec": "51.02",
+   "name": "Illegal Entry from Foreign Nation",
+   "summary": "An alien enters or attempts to enter Texas directly from a foreign nation at any location other than a lawful port of entry.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "foreign",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "SJF",
+     "when": "A prior conviction under this section",
+     "cite": "(b)",
+     "kind": "prior"
+    }
+   ],
+   "note": "Chapter 51 (S.B. 4, 2023) has been the subject of federal litigation over enforcement; confirm its current status before relying on it.",
+   "id": "PE-51.02"
+  },
+  {
+   "sec": "51.03",
+   "name": "Illegal Reentry by Certain Aliens",
+   "summary": "An alien enters, attempts to enter, or is found in Texas after having been denied admission, excluded, deported, or removed from the United States, or after leaving while an order of exclusion, deportation, or removal was outstanding.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "foreign",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "Removed after two or more drug or person-crime misdemeanors, or excluded or removed on terrorism or national-security grounds",
+     "cite": "(b)(1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F2",
+     "when": "Removed after a felony conviction",
+     "cite": "(b)(2)",
+     "kind": "circumstance"
+    }
+   ],
+   "note": "Chapter 51 has been the subject of federal litigation over enforcement; confirm its current status.",
+   "id": "PE-51.03"
+  },
+  {
+   "sec": "51.04",
+   "name": "Refusal to Comply with Order to Return to Foreign Nation",
+   "summary": "An alien charged with or convicted of a Chapter 51 offense, ordered by a magistrate or judge to return to the foreign nation from which they entered, refuses to comply with the order.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "foreign",
+    "government"
+   ],
+   "grades": [
+    {
+     "lvl": "F2",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "note": "Chapter 51 has been the subject of federal litigation over enforcement; confirm its current status.",
+   "id": "PE-51.04"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "code": "PE",
+ "ch": "29",
+ "title": "Penal Code Chapter 29 — Robbery",
+ "rules": [
+  {
+   "sec": "29.01",
+   "title": "In the course of committing theft",
+   "text": "Conduct that occurs in an attempt to commit, during the commission, or in immediate flight after the attempt or commission of theft."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "29.02",
+   "name": "Robbery",
+   "summary": "In the course of committing theft, with intent to obtain or maintain control of the property: intentionally, knowingly, or recklessly causes bodily injury to another; or intentionally or knowingly threatens or places another in fear of imminent bodily injury or death.",
+   "mental": [
+    "intentionally",
+    "knowingly",
+    "recklessly"
+   ],
+   "mentalNote": "Bodily injury: intentionally, knowingly, or recklessly. Threat or fear: intentionally or knowingly. \"In the course of committing theft\" includes attempted theft and immediate flight (29.01(1)).",
+   "tags": [
+    "property",
+    "bodily-injury",
+    "fear-threat",
+    "person"
+   ],
+   "grades": [
+    {
+     "lvl": "F2",
+     "when": "Any robbery",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-29.02"
+  },
+  {
+   "sec": "29.03",
+   "name": "Aggravated Robbery",
+   "summary": "Commits robbery and causes serious bodily injury; uses or exhibits a deadly weapon; or causes bodily injury to, or threatens or places in fear of imminent bodily injury or death, someone who is 65 or older or disabled.",
+   "mental": [
+    "intentionally",
+    "knowingly",
+    "recklessly"
+   ],
+   "mentalNote": "Same as the underlying robbery (29.02).",
+   "tags": [
+    "property",
+    "sbi",
+    "deadly-weapon",
+    "elderly",
+    "disabled",
+    "fear-threat",
+    "person"
+   ],
+   "grades": [
+    {
+     "lvl": "F1",
+     "when": "Any aggravated robbery",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-29.03"
+  },
+  {
+   "sec": "29.04",
+   "name": "Jugging",
+   "summary": "With intent to steal another person's money, knowingly follows them from a bank or business where they withdrew or received money, or conducts surveillance of them there.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "financial",
+    "property"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "During the offense, the actor commits burglary of a vehicle",
+     "cite": "(b)(1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F1",
+     "when": "During the offense, the actor commits robbery",
+     "cite": "(b)(2)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-29.04"
+  }
+ ]
+}

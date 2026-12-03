@@ -1,0 +1,164 @@
+{
+ "code": "PE",
+ "ch": "16",
+ "title": "Penal Code Chapter 16 — Criminal Instruments, Interception of Wire or Oral Communication, and Installation of Tracking Device",
+ "rules": [],
+ "offenses": [
+  {
+   "sec": "16.01",
+   "name": "Unlawful Use of Criminal Instrument or Mechanical Security Device",
+   "summary": "Possesses a criminal instrument (anything specially designed, made, or adapted for committing an offense) or a mechanical security device with intent to use it to commit an offense; or, knowing its character and intending to use it or help another use it, manufactures, adapts, sells, installs, or sets up a criminal instrument or mechanical security device.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "weapon",
+    "property"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Manufacturing, adapting, selling, installing, or setting up a criminal instrument or mechanical security device — 16.01(a)(2)",
+     "cite": "(c)",
+     "kind": "circumstance"
+    }
+   ],
+   "note": "Possession with intent to use is graded one category lower than the offense intended (16.01(c)).",
+   "id": "PE-16.01"
+  },
+  {
+   "sec": "16.02",
+   "name": "Unlawful Interception, Use, or Disclosure of Wire, Oral, or Electronic Communications",
+   "summary": "Intentionally intercepts (or procures another to intercept) a wire, oral, or electronic communication; discloses or uses the contents knowing they were intercepted; makes a covert entry to intercept; or uses an interception device on an oral communication. Also covers manufacturing or advertising interception devices (d) and tipping off a target about an authorized wiretap (g).",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "electronic"
+   ],
+   "grades": [
+    {
+     "lvl": "F2",
+     "when": "Interception, disclosure, or use — 16.02(b)",
+     "cite": "(f)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Making, possessing, selling, or advertising an interception device (d), or obstructing an authorized interception (g)",
+     "cite": "(f)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-16.02"
+  },
+  {
+   "sec": "16.03",
+   "name": "Unlawful Use of Pen Register or Trap and Trace Device",
+   "summary": "Knowingly installs or uses a pen register or trap and trace device to record or decode impulses that identify numbers dialed or sent on a telephone line, without legal authority.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "electronic"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Any violation",
+     "cite": "(d)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-16.03"
+  },
+  {
+   "sec": "16.04",
+   "name": "Unlawful Access to Stored Communications",
+   "summary": "Obtains, alters, or prevents authorized access to a wire or electronic communication in electronic storage by intentionally accessing a communications facility without authorization or by exceeding authorization.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "electronic"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Committed to obtain a benefit or to harm another",
+     "cite": "(d)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-16.04"
+  },
+  {
+   "sec": "16.05",
+   "name": "Illegal Divulgence of Public Communications",
+   "summary": "A provider of electronic communications service to the public knowingly divulges the contents of a communication to someone other than the intended recipient.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "electronic"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Scrambled or encrypted public land mobile radio or paging communication, under (e)",
+     "cite": "(e)(2)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "A",
+     "when": "Scrambled or encrypted communication, other than public land mobile radio or paging, under (e)",
+     "cite": "(e)(1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Involves a scrambled or encrypted radio communication",
+     "cite": "(d)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-16.05"
+  },
+  {
+   "sec": "16.06",
+   "name": "Unlawful Installation of Tracking Device",
+   "summary": "Knowingly installs an electronic or mechanical tracking device on a motor vehicle owned or leased by another person.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "electronic",
+    "vehicle"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "note": "Affirmative defenses include the owner's or lessee's consent, assisting a peace officer authorized to install it, and certain licensed private investigators (16.06(d)).",
+   "id": "PE-16.06"
+  }
+ ]
+}

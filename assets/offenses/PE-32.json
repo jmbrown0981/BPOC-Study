@@ -1,0 +1,1499 @@
+{
+ "code": "PE",
+ "ch": "32",
+ "title": "Penal Code Chapter 32 — Fraud",
+ "rules": [
+  {
+   "sec": "32.02",
+   "title": "Value",
+   "text": "Value is fair market value when and where the offense occurred, or replacement cost within a reasonable time if market value can't be determined. For documents, the amount due or the value of property affected."
+  },
+  {
+   "sec": "32.03",
+   "title": "Aggregation",
+   "text": "When amounts are obtained under one scheme or continuing course of conduct, the conduct may be considered one offense and the amounts aggregated to determine the grade."
+  },
+  {
+   "sec": "32.01",
+   "title": "Definitions",
+   "text": "\"Property\" includes real property, tangible or intangible personal property, and documents (including money) that represent value. \"Service\" includes labor, professional services, utilities, transportation, lodging, restaurant service, entertainment, and the use of a vehicle. The elderly-victim enhancements use the 22.04 definition (65 or older)."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "32.21",
+   "name": "Forgery",
+   "summary": "Forges a writing with intent to defraud or harm another. \"Forge\" means to alter, make, complete, execute, or authenticate a writing so it appears to be the act of another who didn't authorize it, or to be of a different time, place, or sequence, or a copy of a nonexistent original — or to issue, transfer, or possess such a writing with intent to utter it.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "Intent to defraud or harm; possession with intent to utter requires knowing the writing is forged.",
+   "tags": [
+    "deception",
+    "financial",
+    "value",
+    "elderly",
+    "government"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "A will, deed, mortgage, security agreement, credit card, check, debit authorization, contract, release, or other commercial instrument",
+     "cite": "(d)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F2",
+     "when": "Money, securities, postage or revenue stamps, a government record listed in 37.01(2)(C), or other government-issued instruments, stocks, or bonds",
+     "cite": "(e)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "B",
+     "when": "Committed to obtain property or services — value: Less than $100",
+     "cite": "(e-1)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "A",
+     "when": "Committed to obtain property or services — value: $100 or more but less than $750",
+     "cite": "(e-1)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Committed to obtain property or services — value: $750 or more but less than $2,500",
+     "cite": "(e-1)(3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Committed to obtain property or services — value: $2,500 or more but less than $30,000",
+     "cite": "(e-1)(4)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Committed to obtain property or services — value: $30,000 or more but less than $150,000",
+     "cite": "(e-1)(5)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Committed to obtain property or services — value: $150,000 or more",
+     "cite": "(e-1)(6)",
+     "kind": "value"
+    },
+    {
+     "lvl": "+1",
+     "when": "Committed against an elderly individual (65+)",
+     "cite": "(e-2)",
+     "kind": "enhancement",
+     "from": [
+      "B",
+      "A",
+      "SJF",
+      "F3",
+      "F2"
+     ]
+    }
+   ],
+   "note": "The value ladder in (e-1) applies when the forgery was done to obtain property or services, and controls over (c)–(e).",
+   "id": "PE-32.21"
+  },
+  {
+   "sec": "32.22",
+   "name": "Criminal Simulation",
+   "summary": "With intent to defraud or harm, makes or alters an object so it appears to have value from age, rarity, source, or authorship that it doesn't have; possesses such an object intending to sell or pass it; or authenticates it as genuine.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "deception",
+    "property"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-32.22"
+  },
+  {
+   "sec": "32.23",
+   "name": "Trademark Counterfeiting",
+   "summary": "Intentionally manufactures, displays, advertises, distributes, offers for sale, sells, or possesses with intent to sell an item or service bearing a counterfeit mark.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "deception",
+    "value",
+    "retail"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Retail value of the items or services: Less than $100",
+     "cite": "(e)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "B",
+     "when": "Retail value of the items or services: $100 or more but less than $750",
+     "cite": "(e)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "A",
+     "when": "Retail value of the items or services: $750 or more but less than $2,500",
+     "cite": "(e)(3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Retail value of the items or services: $2,500 or more but less than $30,000",
+     "cite": "(e)(4)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Retail value of the items or services: $30,000 or more but less than $150,000",
+     "cite": "(e)(5)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Retail value of the items or services: $150,000 or more but less than $300,000",
+     "cite": "(e)(6)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Retail value of the items or services: $300,000 or more",
+     "cite": "(e)(7)",
+     "kind": "value"
+    }
+   ],
+   "id": "PE-32.23"
+  },
+  {
+   "sec": "32.24",
+   "name": "Stealing or Receiving Stolen Check",
+   "summary": "Steals an unsigned check or similar sight order, or, knowing it was stolen, receives one with intent to use, sell, or transfer it to someone other than the issuer.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "financial",
+    "property"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-32.24"
+  },
+  {
+   "sec": "32.31",
+   "name": "Credit Card or Debit Card Abuse",
+   "summary": "With intent to obtain a benefit fraudulently, uses a card knowing it is not the person's own, was revoked, or expired; uses a fictitious card or number; steals a card or receives one knowing it is stolen, intending to use or sell it; possesses another's card without consent intending to use it; buys or sells cards without being the issuer; and related merchant fraud.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "financial",
+    "identity",
+    "deception",
+    "elderly"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Base offense",
+     "cite": "(d)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "Committed against an elderly individual (65+)",
+     "cite": "(d)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-32.31"
+  },
+  {
+   "sec": "32.315",
+   "name": "Fraudulent Use or Possession of Credit Card or Debit Card Information",
+   "summary": "With intent to harm or defraud, obtains, possesses, transfers, or uses a counterfeit card, a card number and expiration date without the account holder's consent, or data from a card's digital imprint (skimming).",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "financial",
+    "identity",
+    "count",
+    "electronic"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Number of items: Fewer than 5 items",
+     "cite": "(e)(1)",
+     "kind": "count"
+    },
+    {
+     "lvl": "F3",
+     "when": "Number of items: 5 or more but fewer than 10",
+     "cite": "(e)(2)",
+     "kind": "count"
+    },
+    {
+     "lvl": "F2",
+     "when": "Number of items: 10 or more but fewer than 50",
+     "cite": "(e)(3)",
+     "kind": "count"
+    },
+    {
+     "lvl": "F1",
+     "when": "Number of items: 50 or more",
+     "cite": "(e)(4)",
+     "kind": "count"
+    }
+   ],
+   "id": "PE-32.315"
+  },
+  {
+   "sec": "32.32",
+   "name": "False Statement to Obtain Property or Credit",
+   "summary": "Intentionally or knowingly makes a materially false or misleading written statement to obtain property or credit (including a mortgage loan), or in providing a real property appraisal.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "deception",
+    "financial",
+    "value"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Value of the property or credit: Less than $100",
+     "cite": "(c)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "B",
+     "when": "Value of the property or credit: $100 or more but less than $750",
+     "cite": "(c)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "A",
+     "when": "Value of the property or credit: $750 or more but less than $2,500",
+     "cite": "(c)(3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Value of the property or credit: $2,500 or more but less than $30,000",
+     "cite": "(c)(4)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Value of the property or credit: $30,000 or more but less than $150,000",
+     "cite": "(c)(5)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Value of the property or credit: $150,000 or more but less than $300,000",
+     "cite": "(c)(6)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Value of the property or credit: $300,000 or more",
+     "cite": "(c)(7)",
+     "kind": "value"
+    }
+   ],
+   "id": "PE-32.32"
+  },
+  {
+   "sec": "32.33",
+   "name": "Hindering Secured Creditors",
+   "summary": "Having signed a security agreement, mortgage, or deed of trust, destroys, removes, conceals, encumbers, or otherwise harms the secured property with intent to hinder enforcement of the lien (b); or, as a debtor without the right to sell, sells or disposes of the secured property or fails to account for proceeds, intending to appropriate them (e).",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "financial",
+    "property",
+    "value"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Value of the property harmed — under (b): Less than $100",
+     "cite": "(d)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "B",
+     "when": "Value of the property harmed — under (b): $100 or more but less than $750",
+     "cite": "(d)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "A",
+     "when": "Value of the property harmed — under (b): $750 or more but less than $2,500",
+     "cite": "(d)(3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Value of the property harmed — under (b): $2,500 or more but less than $30,000",
+     "cite": "(d)(4)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Value of the property harmed — under (b): $30,000 or more but less than $150,000",
+     "cite": "(d)(5)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Value of the property harmed — under (b): $150,000 or more but less than $300,000",
+     "cite": "(d)(6)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Value of the property harmed — under (b): $300,000 or more",
+     "cite": "(d)(7)",
+     "kind": "value"
+    },
+    {
+     "lvl": "C",
+     "when": "Proceeds or value of secured property sold or disposed of — under (e): Less than $100",
+     "cite": "(e)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "B",
+     "when": "Proceeds or value of secured property sold or disposed of — under (e): $100 or more but less than $750",
+     "cite": "(e)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "A",
+     "when": "Proceeds or value of secured property sold or disposed of — under (e): $750 or more but less than $2,500",
+     "cite": "(e)(3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Proceeds or value of secured property sold or disposed of — under (e): $2,500 or more but less than $30,000",
+     "cite": "(e)(4)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Proceeds or value of secured property sold or disposed of — under (e): $30,000 or more but less than $150,000",
+     "cite": "(e)(5)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Proceeds or value of secured property sold or disposed of — under (e): $150,000 or more but less than $300,000",
+     "cite": "(e)(6)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Proceeds or value of secured property sold or disposed of — under (e): $300,000 or more",
+     "cite": "(e)(7)",
+     "kind": "value"
+    }
+   ],
+   "id": "PE-32.33"
+  },
+  {
+   "sec": "32.34",
+   "name": "Fraudulent Transfer of a Motor Vehicle",
+   "summary": "Having taken possession of another's vehicle under an agreement to sell, lease, or transfer it: knowing it is subject to a lien, transfers it to a third party without authorization; with intent to defraud the owner, transfers or disposes of it; or refuses to disclose its location to the owner or lienholder on request.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "vehicle",
+    "deception",
+    "value"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Not disclosing the vehicle's location on request — (b)(4)",
+     "cite": "(g)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Vehicle value less than $30,000",
+     "cite": "(f)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Vehicle value $30,000 or more but less than $150,000",
+     "cite": "(f)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Vehicle value $150,000 or more but less than $300,000",
+     "cite": "(f)(3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Vehicle value $300,000 or more",
+     "cite": "(f)(4)",
+     "kind": "value"
+    }
+   ],
+   "id": "PE-32.34"
+  },
+  {
+   "sec": "32.35",
+   "name": "Credit Card Transaction Record Laundering",
+   "summary": "An authorized vendor, intending to defraud, presents to a card issuer a transaction record for a sale it didn't make; or someone, without authorization, gets a vendor to do so.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "financial",
+    "deception",
+    "value"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Amount of the sale record: Less than $100",
+     "cite": "(e)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "B",
+     "when": "Amount of the sale record: $100 or more but less than $750",
+     "cite": "(e)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "A",
+     "when": "Amount of the sale record: $750 or more but less than $2,500",
+     "cite": "(e)(3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Amount of the sale record: $2,500 or more but less than $30,000",
+     "cite": "(e)(4)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Amount of the sale record: $30,000 or more but less than $150,000",
+     "cite": "(e)(5)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Amount of the sale record: $150,000 or more but less than $300,000",
+     "cite": "(e)(6)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Amount of the sale record: $300,000 or more",
+     "cite": "(e)(7)",
+     "kind": "value"
+    }
+   ],
+   "id": "PE-32.35"
+  },
+  {
+   "sec": "32.41",
+   "name": "Issuance of Bad Check",
+   "summary": "Issues or passes a check or similar sight order for payment of money knowing the issuer doesn't have sufficient funds in or on deposit with the bank for payment in full, as well as all other outstanding checks.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "financial",
+    "deception"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Base offense",
+     "cite": "(f)",
+     "kind": "base"
+    },
+    {
+     "lvl": "B",
+     "when": "The check was for a court-ordered child support payment",
+     "cite": "(f)",
+     "kind": "circumstance"
+    }
+   ],
+   "note": "Knowledge is presumed if the bank refused payment for insufficient funds when presented within 30 days, and the issuer didn't pay in full within 10 days after receiving notice (32.41(b)).",
+   "id": "PE-32.41"
+  },
+  {
+   "sec": "32.42",
+   "name": "Deceptive Business Practices",
+   "summary": "In the course of business, intentionally, knowingly, recklessly, or with criminal negligence: uses a false weight or measure; sells less than represented; sells adulterated or mislabeled goods; passes off goods as another's; sells used goods as new; misrepresents style, grade, or price; bait advertising; false statements about price reductions; deceptive sales contests; or false statements about goods or services.",
+   "mental": [
+    "intentionally",
+    "knowingly",
+    "recklessly",
+    "criminal negligence"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "deception",
+    "retail",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Weights, quantities, adulteration, passing off, or used-as-new — committed with criminal negligence, no prior conviction",
+     "cite": "(c)(1)",
+     "kind": "prior",
+     "m": [
+      "criminal negligence"
+     ]
+    },
+    {
+     "lvl": "A",
+     "when": "Those same practices committed intentionally, knowingly, or recklessly, or with a prior Class B or C conviction under this section",
+     "cite": "(c)(2)",
+     "kind": "prior",
+     "m": [
+      "intentionally",
+      "knowingly",
+      "recklessly"
+     ]
+    },
+    {
+     "lvl": "A",
+     "when": "Misrepresenting style or grade, false or bait advertising, price misrepresentations, deceptive sales contests, or false statements — (b)(7)–(12)",
+     "cite": "(d)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-32.42"
+  },
+  {
+   "sec": "32.43",
+   "name": "Commercial Bribery",
+   "summary": "A fiduciary (agent, employee, trustee, lawyer, officer, director, etc.) without the beneficiary's consent intentionally or knowingly solicits, accepts, or agrees to accept a benefit on the agreement that it will influence the fiduciary's conduct; or someone offers or confers that benefit.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "deception",
+    "financial"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Any violation",
+     "cite": "(d)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-32.43"
+  },
+  {
+   "sec": "32.44",
+   "name": "Rigging Publicly Exhibited Contest",
+   "summary": "With intent to affect the outcome or score of a publicly exhibited contest, offers or confers a benefit on, or threatens, a participant or official; tampers with a person, animal, or thing contrary to the rules; or intentionally or knowingly accepts such a benefit.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "deception",
+    "gambling"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-32.44"
+  },
+  {
+   "sec": "32.441",
+   "name": "Illegal Recruitment of an Athlete",
+   "summary": "Without the college's consent, intentionally or knowingly solicits, accepts, or agrees to accept a benefit to enroll or play for a particular college; or offers or confers that benefit.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "school",
+    "value"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Value of the benefit: Less than $100",
+     "cite": "(e)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "B",
+     "when": "Value of the benefit: $100 or more but less than $750",
+     "cite": "(e)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "A",
+     "when": "Value of the benefit: $750 or more but less than $2,500",
+     "cite": "(e)(3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Value of the benefit: $2,500 or more but less than $30,000",
+     "cite": "(e)(4)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Value of the benefit: $30,000 or more but less than $150,000",
+     "cite": "(e)(5)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Value of the benefit: $150,000 or more but less than $300,000",
+     "cite": "(e)(6)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Value of the benefit: $300,000 or more",
+     "cite": "(e)(7)",
+     "kind": "value"
+    }
+   ],
+   "id": "PE-32.441"
+  },
+  {
+   "sec": "32.45",
+   "name": "Misapplication of Fiduciary Property or Property of Financial Institution",
+   "summary": "Intentionally, knowingly, or recklessly misapplies property held as a fiduciary (trustee, guardian, executor, attorney in fact, etc.) or property of a financial institution, in a manner that involves substantial risk of loss to the owner or beneficiary.",
+   "mental": [
+    "intentionally",
+    "knowingly",
+    "recklessly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "financial",
+    "value",
+    "elderly"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Value of the property misapplied: Less than $100",
+     "cite": "(c)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "B",
+     "when": "Value of the property misapplied: $100 or more but less than $750",
+     "cite": "(c)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "A",
+     "when": "Value of the property misapplied: $750 or more but less than $2,500",
+     "cite": "(c)(3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Value of the property misapplied: $2,500 or more but less than $30,000",
+     "cite": "(c)(4)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Value of the property misapplied: $30,000 or more but less than $150,000",
+     "cite": "(c)(5)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Value of the property misapplied: $150,000 or more but less than $300,000",
+     "cite": "(c)(6)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Value of the property misapplied: $300,000 or more",
+     "cite": "(c)(7)",
+     "kind": "value"
+    },
+    {
+     "lvl": "+1",
+     "when": "Committed against an elderly individual (65+)",
+     "cite": "(d)",
+     "kind": "enhancement",
+     "from": [
+      "C",
+      "B",
+      "A",
+      "SJF",
+      "F3",
+      "F2"
+     ]
+    }
+   ],
+   "id": "PE-32.45"
+  },
+  {
+   "sec": "32.46",
+   "name": "Fraudulent Securing of Document Execution",
+   "summary": "With intent to defraud or harm, causes another, without effective consent, to sign or execute a document affecting property, services, or anyone's pecuniary interest (a)(1); or causes a public servant to file or record a fraudulent judgment or lien (a)(2).",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "deception",
+    "financial",
+    "value",
+    "elderly",
+    "government"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Value of the property, service, or pecuniary interest: Less than $100",
+     "cite": "(b)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "B",
+     "when": "Value of the property, service, or pecuniary interest: $100 or more but less than $750",
+     "cite": "(b)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "A",
+     "when": "Value of the property, service, or pecuniary interest: $750 or more but less than $2,500",
+     "cite": "(b)(3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Value of the property, service, or pecuniary interest: $2,500 or more but less than $30,000",
+     "cite": "(b)(4)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Value of the property, service, or pecuniary interest: $30,000 or more but less than $150,000",
+     "cite": "(b)(5)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Value of the property, service, or pecuniary interest: $150,000 or more but less than $300,000",
+     "cite": "(b)(6)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Value of the property, service, or pecuniary interest: $300,000 or more",
+     "cite": "(b)(7)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Causing a public servant to file or record a fraudulent document — (a)(2)",
+     "cite": "(c)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "+1",
+     "when": "Committed against an elderly individual (65+)",
+     "cite": "(c-1)",
+     "kind": "enhancement",
+     "from": [
+      "C",
+      "B",
+      "A",
+      "SJF",
+      "F3",
+      "F2"
+     ]
+    }
+   ],
+   "id": "PE-32.46"
+  },
+  {
+   "sec": "32.47",
+   "name": "Fraudulent Destruction, Removal, or Concealment of Writing",
+   "summary": "With intent to defraud or harm, destroys, removes, conceals, alters, substitutes, or otherwise impairs a writing (including a price tag), or a public record.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "deception",
+    "retail",
+    "government",
+    "value"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Base offense (not a price tag switched to buy for less)",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "SJF",
+     "when": "The writing is a will or codicil, or a deed, mortgage, or other document the law provides for public recording",
+     "cite": "(d)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "C",
+     "when": "Price tag switched to buy for less — difference in price: Less than $100",
+     "cite": "(e)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "B",
+     "when": "Price tag switched to buy for less — difference in price: $100 or more but less than $750",
+     "cite": "(e)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "A",
+     "when": "Price tag switched to buy for less — difference in price: $750 or more but less than $2,500",
+     "cite": "(e)(3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Price tag switched to buy for less — difference in price: $2,500 or more but less than $30,000",
+     "cite": "(e)(4)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Price tag switched to buy for less — difference in price: $30,000 or more but less than $150,000",
+     "cite": "(e)(5)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Price tag switched to buy for less — difference in price: $150,000 or more but less than $300,000",
+     "cite": "(e)(6)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Price tag switched to buy for less — difference in price: $300,000 or more",
+     "cite": "(e)(7)",
+     "kind": "value"
+    }
+   ],
+   "id": "PE-32.47"
+  },
+  {
+   "sec": "32.48",
+   "name": "Simulating Legal Process",
+   "summary": "Recklessly causes another to receive a document that simulates a summons, complaint, judgment, or other court process with intent to induce payment of a claim, or to cause the person to submit to process, take action, or refrain from action.",
+   "mental": [
+    "recklessly",
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "deception",
+    "government",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Base offense",
+     "cite": "(e)",
+     "kind": "base"
+    },
+    {
+     "lvl": "SJF",
+     "when": "A prior conviction under this section",
+     "cite": "(f)",
+     "kind": "prior"
+    }
+   ],
+   "id": "PE-32.48"
+  },
+  {
+   "sec": "32.49",
+   "name": "Refusal to Execute Release of Fraudulent Lien or Claim",
+   "summary": "With intent to defraud or harm, holds a fraudulent lien or claim against property and fails to release it within 21 days after receiving written notice requesting a release.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "deception",
+    "property",
+    "public-servant-victim"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "The property owner is someone the actor knows is a public servant",
+     "cite": "(c)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-32.49"
+  },
+  {
+   "sec": "32.50",
+   "name": "Deceptive Preparation and Marketing of Academic Product",
+   "summary": "With intent to profit, prepares, sells, or delivers an academic product (term paper, thesis, etc.) knowing it will be submitted for credit as the buyer's own work; or advertises such services.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "deception",
+    "school"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Any violation",
+     "cite": "(g)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-32.50"
+  },
+  {
+   "sec": "32.51",
+   "name": "Fraudulent Use or Possession of Identifying Information",
+   "summary": "With intent to harm or defraud, obtains, possesses, transfers, or uses identifying information of another person without consent (name, SSN, date of birth, driver's license number, account numbers, biometric data, etc.), of a deceased person, or of a child under 18 (identity theft).",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "identity",
+    "financial",
+    "count",
+    "child",
+    "elderly",
+    "electronic"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Number of items: Fewer than 5 items",
+     "cite": "(c)(1)",
+     "kind": "count"
+    },
+    {
+     "lvl": "F3",
+     "when": "Number of items: 5 or more but fewer than 10",
+     "cite": "(c)(2)",
+     "kind": "count"
+    },
+    {
+     "lvl": "F2",
+     "when": "Number of items: 10 or more but fewer than 50",
+     "cite": "(c)(3)",
+     "kind": "count"
+    },
+    {
+     "lvl": "F1",
+     "when": "Number of items: 50 or more",
+     "cite": "(c)(4)",
+     "kind": "count"
+    },
+    {
+     "lvl": "+1",
+     "when": "Committed against an elderly individual (65+)",
+     "cite": "(c-1)(1)",
+     "kind": "enhancement",
+     "from": [
+      "SJF",
+      "F3",
+      "F2"
+     ]
+    },
+    {
+     "lvl": "+1",
+     "when": "Used the identifying information to help commit failure to register as a sex offender",
+     "cite": "(c-1)(2)",
+     "kind": "enhancement",
+     "from": [
+      "SJF",
+      "F3",
+      "F2"
+     ]
+    }
+   ],
+   "id": "PE-32.51"
+  },
+  {
+   "sec": "32.52",
+   "name": "Fraudulent, Substandard, or Fictitious Degree",
+   "summary": "Uses or claims to hold a postsecondary degree the person knows is fraudulent, substandard, or fictitious, to obtain employment, a license, admission, or another benefit, or in a campaign or advertisement.",
+   "mental": [
+    "knowingly",
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "deception",
+    "school"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-32.52"
+  },
+  {
+   "sec": "32.53",
+   "name": "Exploitation of Child, Elderly Individual, or Disabled Individual",
+   "summary": "Intentionally, knowingly, or recklessly causes the exploitation of a child, elderly individual, or disabled individual — the illegal or improper use of the person or their resources for monetary or personal benefit, profit, or gain by a caretaker or someone in a similar relationship.",
+   "mental": [
+    "intentionally",
+    "knowingly",
+    "recklessly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "child",
+    "elderly",
+    "disabled",
+    "financial"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-32.53"
+  },
+  {
+   "sec": "32.54",
+   "name": "Fraudulent or Fictitious Military Record",
+   "summary": "Uses or claims to hold a military record (commendation, medal, rank, service) the person knows is fraudulent or fictitious, to obtain employment, a license, a benefit, or in a campaign or advertisement.",
+   "mental": [
+    "knowingly",
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "deception"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-32.54"
+  },
+  {
+   "sec": "32.55",
+   "name": "Financial Abuse of Elderly Individual",
+   "summary": "Knowingly engages in financial abuse of an elderly individual (65+): wrongfully taking, appropriating, obtaining, retaining, or using their money or property, including by deception, intimidation, or undue influence, by someone in a relationship of confidence or trust with them — a relative, joint owner, fiduciary, financial planner, or caregiver — or by assisting such a person.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "elderly",
+    "financial",
+    "value",
+    "deception"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Value of the property: Less than $100",
+     "cite": "(d)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "A",
+     "when": "Value of the property: $100 or more but less than $750",
+     "cite": "(d)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Value of the property: $750 or more but less than $2,500",
+     "cite": "(d)(3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Value of the property: $2,500 or more but less than $30,000",
+     "cite": "(d)(4)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Value of the property: $30,000 or more but less than $150,000",
+     "cite": "(d)(5)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Value of the property: $150,000 or more",
+     "cite": "(d)(6)",
+     "kind": "value"
+    }
+   ],
+   "id": "PE-32.55"
+  },
+  {
+   "sec": "32.56#1",
+   "name": "Fraudulent Use, Possession, or Tampering with Gift Card",
+   "summary": "With intent to harm or defraud: acquires or keeps a gift card, its digital imprint, or redemption information without consent; alters or tampers with a gift card or its packaging; uses one knowing it was obtained illegally or is counterfeit; or places a tampered unactivated card back on a store display.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "financial",
+    "retail",
+    "count",
+    "deception"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Fewer than 5 cards or items",
+     "cite": "(e)(1)",
+     "kind": "count"
+    },
+    {
+     "lvl": "F3",
+     "when": "5 or more but fewer than 10",
+     "cite": "(e)(2)",
+     "kind": "count"
+    },
+    {
+     "lvl": "F2",
+     "when": "10 or more but fewer than 50",
+     "cite": "(e)(3)",
+     "kind": "count"
+    },
+    {
+     "lvl": "F1",
+     "when": "50 or more",
+     "cite": "(e)(4)",
+     "kind": "count"
+    }
+   ],
+   "note": "Two or more sections numbered 32.56 were enacted; this is the gift card version.",
+   "id": "PE-32.56-1"
+  },
+  {
+   "sec": "32.56#2",
+   "name": "Unlawful Conduct Involving Mail Receptacle Key or Lock",
+   "summary": "With intent to harm or defraud another or deprive them of property, obtains, possesses, duplicates, transfers, or uses a key or lock adopted by the postal service for a mail receptacle (e.g. a counterfeit \"arrow key\").",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "mail",
+    "property",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F2",
+     "when": "A prior conviction under this section",
+     "cite": "(c)",
+     "kind": "prior"
+    }
+   ],
+   "note": "One of several sections numbered 32.56.",
+   "id": "PE-32.56-2"
+  },
+  {
+   "sec": "32.56#3",
+   "name": "False, Fraudulent, or Fictitious Document Conveying Real Property Interest",
+   "summary": "With intent to enter or remain on real property, knowingly presents to another a false, fraudulent, or fictitious lease, deed, or other document purporting to convey an interest in the property (squatting).",
+   "mental": [
+    "knowingly",
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "real-property",
+    "deception",
+    "habitation"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "note": "One of several sections numbered 32.56.",
+   "id": "PE-32.56-3"
+  },
+  {
+   "sec": "32.56#4",
+   "name": "Financial Abuse Using Artificially Generated Media or Phishing",
+   "summary": "Knowingly engages in financial abuse through AI-generated media sent to another person, or by deceiving someone into giving personal, financial, or identifying information by e-mail or other electronic means (phishing).",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "financial",
+    "electronic",
+    "identity",
+    "deception",
+    "value"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Value of the property: Less than $100",
+     "cite": "(c)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "A",
+     "when": "Value of the property: $100 or more but less than $750",
+     "cite": "(c)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Value of the property: $750 or more but less than $2,500",
+     "cite": "(c)(3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "Value of the property: $2,500 or more but less than $30,000",
+     "cite": "(c)(4)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "Value of the property: $30,000 or more but less than $150,000",
+     "cite": "(c)(5)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Value of the property: $150,000 or more",
+     "cite": "(c)(6)",
+     "kind": "value"
+    }
+   ],
+   "note": "One of several sections numbered 32.56.",
+   "id": "PE-32.56-4"
+  },
+  {
+   "sec": "32.57",
+   "name": "Fraudulent Sale, Rental, or Lease of Residential Real Property",
+   "summary": "Knowingly lists or advertises residential property for sale, rent, or lease knowing the person offering it has no legal title or authority; or sells, rents, or leases such property.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "real-property",
+    "deception",
+    "habitation"
+   ],
+   "grades": [
+    {
+     "lvl": "F1",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-32.57"
+  },
+  {
+   "sec": "32.60",
+   "name": "Real Property Fraud",
+   "summary": "Intentionally or knowingly makes a materially false or misleading written statement to obtain real property; or, with intent to defraud or harm, causes someone without consent to sign a document affecting real property, or causes a public servant to file or record a fraudulent document affecting it.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "real-property",
+    "deception",
+    "elderly",
+    "disabled",
+    "nonprofit"
+   ],
+   "grades": [
+    {
+     "lvl": "F2",
+     "when": "Market value of the property or interest less than $300,000",
+     "cite": "(c)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "Market value $300,000 or more",
+     "cite": "(c)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "+1",
+     "when": "The owner was elderly, disabled, or a nonprofit, or the property was a residence homestead",
+     "cite": "(d)",
+     "kind": "enhancement",
+     "from": [
+      "F2"
+     ]
+    }
+   ],
+   "id": "PE-32.60"
+  },
+  {
+   "sec": "32.61",
+   "name": "Malicious Solicitation of Disaster Victim or for Disaster Response or Recovery",
+   "summary": "With intent to defraud or harm: solicits donations claiming they are for disaster response or recovery; solicits for a donee intending to keep the donations; solicits payment from a disaster victim after misrepresenting authority or services; or solicits payment from a victim claiming to search for or return a missing relative.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "deception",
+    "disaster",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "First offense",
+     "cite": "(c)(1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F2",
+     "when": "Second or subsequent offense",
+     "cite": "(c)(2)",
+     "kind": "prior"
+    },
+    {
+     "lvl": "F1",
+     "when": "Under (b)(1)–(3), the actor fabricated a disaster designation",
+     "cite": "(d)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F1",
+     "when": "Claiming to search for or return a missing relative — (b)(4)",
+     "cite": "(e)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-32.61"
+  }
+ ]
+}

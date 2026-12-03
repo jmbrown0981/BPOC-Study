@@ -1,0 +1,413 @@
+{
+ "code": "PE",
+ "ch": "37",
+ "title": "Penal Code Chapter 37 — Perjury and Other Falsification",
+ "rules": [
+  {
+   "sec": "37.01",
+   "title": "Governmental record",
+   "text": "Anything belonging to, received by, or kept by government for information (including court records); records the law requires others to keep for government; licenses, certificates, permits, seals, and titles (C); proof-of-insurance forms (D); ballots and election records (E); and temporary tags (G) (37.01(2))."
+  },
+  {
+   "sec": "37.07",
+   "title": "Irregularities no defense",
+   "text": "It is no defense to perjury or aggravated perjury that the oath was administered irregularly, or that a document wasn't actually sworn to if it recites that it was made under oath and the declarant knew it."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "37.02",
+   "name": "Perjury",
+   "summary": "With intent to deceive and knowing the statement's meaning, makes a false statement under oath (or swears to the truth of a false statement previously made) when the statement is required or authorized by law to be under oath; or makes a false unsworn declaration.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "government",
+    "deception"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Any perjury",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-37.02"
+  },
+  {
+   "sec": "37.03",
+   "name": "Aggravated Perjury",
+   "summary": "Commits perjury, and the false statement is made during or in connection with an official proceeding and is material.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "Same as perjury (37.02): intent to deceive and knowledge of the statement's meaning.",
+   "tags": [
+    "government",
+    "deception",
+    "witness"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Any aggravated perjury",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "note": "Defense: the actor retracted the statement before testimony ended and before it became manifest the falsity would be exposed (37.05).",
+   "id": "PE-37.03"
+  },
+  {
+   "sec": "37.08",
+   "name": "False Report to Peace Officer, Federal Special Investigator, or Law Enforcement Employee",
+   "summary": "With intent to deceive, knowingly makes a false statement material to a criminal investigation to a peace officer or federal investigator conducting it, an authorized law enforcement employee the actor knows is conducting it, or a corrections officer or jailer.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "government",
+    "peace-officer",
+    "deception"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-37.08"
+  },
+  {
+   "sec": "37.081",
+   "name": "False Report Regarding Missing Child or Missing Person",
+   "summary": "With intent to deceive, knowingly files a false report of a missing child or missing person, or makes a false statement about one to a law enforcement officer or employee.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "government",
+    "child",
+    "deception"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-37.081"
+  },
+  {
+   "sec": "37.082",
+   "name": "Misrepresenting Child as Family Member at Port of Entry",
+   "summary": "With intent to commit trafficking of persons, knowingly misrepresents a child as the person's family member to a peace officer or federal officer at a port of entry.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "child",
+    "trafficking",
+    "deception"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-37.082"
+  },
+  {
+   "sec": "37.09",
+   "name": "Tampering with or Fabricating Physical Evidence",
+   "summary": "Knowing an investigation or official proceeding is pending or in progress, alters, destroys, or conceals any record, document, or thing to impair its availability as evidence, or makes, presents, or uses a thing knowing it is false to affect the outcome (a); knowing an offense has been committed, alters, destroys, or conceals evidence to impair its use in any later investigation (d)(1); or sees a human corpse where a reasonable person would believe an offense occurred and fails to report it when law enforcement likely doesn't know (d)(2).",
+   "mental": [
+    "intentionally",
+    "knowingly",
+    "criminal negligence"
+   ],
+   "mentalNote": "(a) and (d)(1): knowing, with intent to impair. (d)(2): reasonable-person and \"should know\" standard.",
+   "tags": [
+    "government",
+    "corpse-grave",
+    "deception"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Failing to report a human corpse — 37.09(d)(2)",
+     "cite": "(c)",
+     "kind": "circumstance",
+     "m": [
+      "criminal negligence",
+      "knowingly"
+     ]
+    },
+    {
+     "lvl": "F3",
+     "when": "Tampering with or fabricating evidence — 37.09(a) or (d)(1)",
+     "cite": "(c)",
+     "kind": "circumstance",
+     "m": [
+      "intentionally",
+      "knowingly"
+     ]
+    },
+    {
+     "lvl": "F2",
+     "when": "The thing altered, destroyed, or concealed is a human corpse",
+     "cite": "(c)",
+     "kind": "circumstance",
+     "m": [
+      "intentionally",
+      "knowingly"
+     ]
+    }
+   ],
+   "id": "PE-37.09"
+  },
+  {
+   "sec": "37.10",
+   "name": "Tampering with Governmental Record",
+   "summary": "Knowingly makes a false entry in or alteration of a governmental record; makes, presents, or uses a thing knowing it is false, intending it be taken as a genuine governmental record; intentionally destroys, conceals, or impairs a governmental record; possesses or sells a governmental record or blank form for unlawful use or knowing it was obtained unlawfully; or makes, presents, or uses a governmental record knowing it is false.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "government",
+    "deception",
+    "school",
+    "id-document",
+    "vehicle",
+    "registration"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "A record required for school enrollment, used by the defendant to enroll a student in a district where they don't reside",
+     "cite": "(c)(3)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "B",
+     "when": "A written appraisal filed with an appraisal review board by someone not licensed",
+     "cite": "(c)(4)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "B",
+     "when": "Knowingly false information on an application for a place on the ballot",
+     "cite": "(c)(5)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "A",
+     "when": "Base offense",
+     "cite": "(c)",
+     "kind": "base"
+    },
+    {
+     "lvl": "A",
+     "when": "A temporary tag (paper plate)",
+     "cite": "(c)(6)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "With intent to defraud or harm another",
+     "cite": "(c)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "A public school record or TEA data, a forensic test report, a forensic instrument maintenance record, or a search warrant",
+     "cite": "(c)(2)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "B",
+     "when": "Proof of motor vehicle insurance (37.01(2)(D)) — presenting or using a false one, under (a)(2) or (a)(5)",
+     "cite": "(d)(1)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Proof of insurance — making a false entry, destroying, possessing or selling, or making the false record",
+     "cite": "(d)(2)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F2",
+     "when": "Proof of insurance, with intent to defraud or harm another",
+     "cite": "(d)(3)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "PE-37.10"
+  },
+  {
+   "sec": "37.101",
+   "name": "Fraudulent Filing of Financing Statement",
+   "summary": "Knowingly presents or causes to be presented for filing a financing statement (UCC lien) the person knows is forged, contains a material false statement, or is groundless.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "government",
+    "deception",
+    "financial",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "False statement or groundless — (a)(2) or (a)(3)",
+     "cite": "(b)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Under (a)(2) or (a)(3), with intent to defraud or harm another",
+     "cite": "(b)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Forged — (a)(1)",
+     "cite": "(b)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F2",
+     "when": "Forged, with two or more prior convictions under this section",
+     "cite": "(b)",
+     "kind": "prior"
+    }
+   ],
+   "id": "PE-37.101"
+  },
+  {
+   "sec": "37.11",
+   "name": "Impersonating Public Servant",
+   "summary": "Impersonates a public servant intending to induce another to submit to the pretended official authority or rely on the pretended official acts; or knowingly exercises, without legal authority, any function of a public servant or public office, including a judge or court.",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "government",
+    "deception",
+    "peace-officer"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-37.11"
+  },
+  {
+   "sec": "37.12",
+   "name": "False Identification as Peace Officer; Misrepresentation of Property",
+   "summary": "Makes, provides, or possesses a badge, card, insignia, shoulder patch, or other item (including a vehicle) bearing a law enforcement agency's insignia identifying someone as a peace officer or reserve officer, knowing that person isn't commissioned as one (a); or intentionally or knowingly misrepresents an object, including a vehicle, as law enforcement property (d).",
+   "mental": [
+    "intentionally",
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "government",
+    "deception",
+    "peace-officer",
+    "vehicle"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Any violation",
+     "cite": "(e)",
+     "kind": "base"
+    }
+   ],
+   "note": "Defenses: the item clearly identifies an honorary or junior officer or junior posse member, or the person was commissioned when the item was made (37.12(b)).",
+   "id": "PE-37.12"
+  },
+  {
+   "sec": "37.13",
+   "name": "Record of a Fraudulent Court",
+   "summary": "Makes, presents, or uses a document knowing it isn't a record of a real court established under state or federal law, intending it be given the legal effect of a real court record (\"sovereign citizen\" courts).",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "Knowledge the record isn't from a real court, plus intent that it be given legal effect.",
+   "tags": [
+    "government",
+    "deception",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "F3",
+     "when": "Two or more prior convictions under this section",
+     "cite": "(b)",
+     "kind": "prior"
+    }
+   ],
+   "id": "PE-37.13"
+  },
+  {
+   "sec": "37.14",
+   "name": "False Statement Regarding Child Custody Determination Made in Foreign Country",
+   "summary": "Knowingly makes, or causes to be made, a false statement about a foreign child custody determination during a hearing on whether to enforce it in Texas.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "government",
+    "child",
+    "deception"
+   ],
+   "grades": [
+    {
+     "lvl": "F3",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "PE-37.14"
+  }
+ ]
+}

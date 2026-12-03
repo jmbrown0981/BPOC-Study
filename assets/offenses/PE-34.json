@@ -1,0 +1,51 @@
+{
+ "code": "PE",
+ "ch": "34",
+ "title": "Penal Code Chapter 34 — Money Laundering",
+ "rules": [],
+ "offenses": [
+  {
+   "sec": "34.02",
+   "name": "Money Laundering",
+   "summary": "Knowingly acquires, maintains an interest in, conceals, possesses, transfers, or transports proceeds of criminal activity; conducts or facilitates a transaction involving them; invests, spends, or receives them (or funds believed to be proceeds); or finances funds believed intended to further criminal activity.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "financial",
+    "value",
+    "group",
+    "controlled-substance"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Value of the funds $2,500 or more but less than $30,000",
+     "cite": "(e)(1)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F3",
+     "when": "$30,000 or more but less than $150,000",
+     "cite": "(e)(2)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F2",
+     "when": "$150,000 or more but less than $300,000",
+     "cite": "(e)(3)",
+     "kind": "value"
+    },
+    {
+     "lvl": "F1",
+     "when": "$300,000 or more",
+     "cite": "(e)(4)",
+     "kind": "value"
+    }
+   ],
+   "note": "The person is presumed to believe funds are criminal proceeds if a peace officer (or someone at an officer's direction) represented them that way — the basis for reverse-sting cases (34.02(b)).",
+   "id": "PE-34.02"
+  }
+ ]
+}
