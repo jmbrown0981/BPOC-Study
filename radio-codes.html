@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+<title>10 Codes &amp; Signals — BPOC Study Reference</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/laymans-theme.css">
+<style>
+  main{max-width:1100px;}
+
+  .search-row{display:flex; gap:10px; margin-top:14px; flex-wrap:wrap;}
+  .search-wrap{flex:1 1 300px; position:relative;}
+  .search-wrap input{width:100%; box-sizing:border-box; font-family:'IBM Plex Sans',sans-serif; font-size:15px; padding:11px 14px 11px 38px; border-radius:9px; border:1px solid rgba(255,255,255,0.25); background:rgba(255,255,255,0.08); color:#F3EFE4;}
+  .search-wrap input::placeholder{color:#B9B19C;}
+  .search-wrap .icon{position:absolute; left:12px; top:50%; transform:translateY(-50%); font-size:15px; opacity:0.8;}
+  .hero select{font-family:'IBM Plex Sans',sans-serif; font-size:13.5px; padding:10px 12px; border-radius:9px; border:1px solid rgba(255,255,255,0.25); background:rgba(255,255,255,0.08); color:#F3EFE4;}
+  .hero select option{color:#221F19;}
+
+  .filters{background:#fff; border:1px solid var(--rule); border-radius:12px; padding:12px 14px; margin:0 0 14px;}
+  .frow{display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin:4px 0;}
+  .flabel{font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink-soft); min-width:96px;}
+  .fchip{font-family:'IBM Plex Sans',sans-serif; font-size:12.5px; font-weight:600; padding:5px 11px; border-radius:999px; border:1px solid var(--rule); background:#fff; color:var(--ink); cursor:pointer; line-height:1.2;}
+  .fchip:hover{border-color:var(--brass);}
+  .fchip.on{background:var(--navy); border-color:var(--navy); color:#F3EFE4;}
+  .fchip .n{font-family:'IBM Plex Mono',monospace; font-size:10.5px; opacity:0.75; margin-left:3px;}
+  .fchip.empty{opacity:0.45;}
+  .fchip.imp{border-width:2px; border-color:var(--navy); min-width:44px;}
+  .fchip.imp.on{outline:3px solid var(--brass); outline-offset:1px;}
+  .fhint{font-size:11.5px; color:var(--ink-soft); font-style:italic;}
+
+  .status{display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; margin:0 0 10px; font-size:13px; color:var(--ink-soft);}
+  .status button{font-family:'IBM Plex Mono',monospace; font-size:11.5px; font-weight:600; color:var(--navy); background:#fff; border:1px solid var(--rule); border-radius:7px; padding:5px 11px; cursor:pointer;}
+
+  .scale{display:flex; align-items:center; gap:8px; font-size:11.5px; color:var(--ink-soft); margin:0 0 12px; flex-wrap:wrap;}
+  .scale .bar{display:flex; border:1px solid var(--rule); border-radius:6px; overflow:hidden;}
+  .scale .bar span{width:26px; height:18px; display:flex; align-items:center; justify-content:center; font-family:'IBM Plex Mono',monospace; font-size:10px; font-weight:700;}
+
+  .grid{display:grid; grid-template-columns:repeat(auto-fill, minmax(190px, 1fr)); gap:10px;}
+  .tile{border-radius:12px; padding:10px 12px 11px; border:1px solid rgba(19,35,57,0.25); display:flex; flex-direction:column; gap:4px; min-height:108px; box-shadow:0 1px 2px rgba(19,35,57,0.08);}
+  .tile .top{display:flex; justify-content:space-between; align-items:center; gap:6px;}
+  .tile .kind{font-family:'IBM Plex Mono',monospace; font-size:10px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; opacity:0.8;}
+  .tile .imp{font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:700; padding:1px 7px; border-radius:999px; border:1px solid currentColor; white-space:nowrap;}
+  .tile .code{font-family:'IBM Plex Mono',monospace; font-size:26px; font-weight:700; line-height:1.1; letter-spacing:0.01em;}
+  .tile .meaning{font-size:13.6px; line-height:1.4; font-weight:500;}
+  .tile.dark{color:#fff;}
+  .tile.light{color:var(--navy);}
+  mark{background:#F3DFA6; color:#221F19; padding:0 1px; border-radius:2px;}
+  .empty-box{background:#fff; border:1px dashed var(--rule); border-radius:12px; padding:18px; text-align:center; color:var(--ink-soft);}
+  .about{background:var(--paper-dim); border:1px solid var(--rule); border-radius:12px; padding:10px 14px; margin:18px 0 6px; font-size:12.8px; line-height:1.5; color:var(--ink-soft);}
+  .about code{font-family:'IBM Plex Mono',monospace; font-size:11.5px;}
+
+  @media (max-width:640px){
+    .flabel{min-width:0; width:100%;}
+    .grid{grid-template-columns:repeat(auto-fill, minmax(150px, 1fr));}
+    .tile .code{font-size:22px;}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-top">
+    <div>
+      <p class="hero-eyebrow">Fort Worth PD Academy · Agency Reference</p>
+      <h1>10 Codes &amp; Signals</h1>
+      <p class="sub">Search the agency's radio 10 codes and signals by keyword, filter by type and importance, and see each one shaded by how important it is to know &mdash; white for least, navy for most.</p>
+    </div>
+    <a class="back" href="index.html">&larr; Hub</a>
+  </div>
+  <div class="search-row">
+    <div class="search-wrap"><span class="icon">&#128269;</span>
+      <input id="q" type="search" placeholder='Search codes and meanings (e.g. "25B", "10-4", "alarm", "homeless")' autocomplete="off">
+    </div>
+    <select id="sort" aria-label="Sort order">
+      <option value="">Sort: signals, then 10 codes</option>
+      <option value="imp">Sort: most important first</option>
+    </select>
+  </div>
+</header>
+
+<main>
+  <div class="filters">
+    <div class="frow" id="typeRow"><span class="flabel">Type</span></div>
+    <div class="frow" id="impRow"><span class="flabel">Importance</span><span class="fhint">Pick one or more; none picked shows all.</span></div>
+  </div>
+  <div class="status"><span id="count"></span><span><button type="button" id="clear">Clear filters</button></span></div>
+  <div class="scale" id="scale"></div>
+  <div id="results"><div class="empty-box">Loading&hellip;</div></div>
+  <div class="about">Agency-specific &mdash; not BPOC/TCOLE material. The list comes from <code>resources/10_code_signals.md</code>; after editing it, run <code>python tools/build_radio_codes.py</code> to rebuild <code>assets/radio-codes.json</code>, which this page reads.</div>
+</main>
+
+<footer>10 Codes &amp; Signals &middot; Agency reference for study purposes &middot; Built for study purposes by and for the FWPD Academy class</footer>
+
+<script>
+const DATA = 'assets/radio-codes.json';
+const KIND = {signal: {label: 'Signal', plural: 'Signals'}, '10code': {label: '10 Code', plural: '10 Codes'}};
+let ITEMS = [];
+const st = {q: '', type: '', imp: new Set(), sort: ''};
+
+/* Importance shading: 1 = white, 9 = navy, blues in between (interpolated through these stops). */
+const STOPS = [[1, [255, 255, 255]], [3, [207, 224, 245]], [5, [127, 169, 222]], [7, [47, 100, 180]], [9, [14, 31, 79]]];
+function impColor(n){
+  for(let i = 0; i < STOPS.length - 1; i++){
+    const [a, ca] = STOPS[i], [b, cb] = STOPS[i + 1];
+    if(n >= a && n <= b){ const t = (n - a) / (b - a); return 'rgb(' + ca.map((v, k) => Math.round(v + (cb[k] - v) * t)).join(',') + ')'; }
+  }
+  return 'rgb(255,255,255)';
+}
+const isDark = n => n >= 6;
+
+function esc(s){ return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function words(q){ return q.toLowerCase().split(/\s+/).filter(Boolean); }
+function hl(text, ws){
+  let h = esc(text);
+  ws.forEach(w => { h = h.replace(new RegExp('(' + esc(w).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi'), '<mark>$1</mark>'); });
+  return h;
+}
+
+/* Display order: signals before 10 codes, then by number, then by letter suffix (25, 25B, 25E, 25S). */
+function codeKey(it){
+  const m = it.kind === '10code' ? it.code.match(/^10-(\d+)$/) : it.code.match(/^(\d+)([A-Z]*)$/);
+  return [it.kind === 'signal' ? 0 : 1, m ? +m[1] : 0, m && m[2] ? m[2] : ''];
+}
+function cmp(a, b){
+  if(st.sort === 'imp' && a.importance !== b.importance) return b.importance - a.importance;
+  const ka = a._key, kb = b._key;
+  return ka[0] - kb[0] || ka[1] - kb[1] || (ka[2] < kb[2] ? -1 : ka[2] > kb[2] ? 1 : 0);
+}
+
+function matches(it, skip){
+  if(skip !== 'type' && st.type && it.kind !== st.type) return false;
+  if(skip !== 'imp' && st.imp.size && !st.imp.has(it.importance)) return false;
+  const ws = words(st.q);
+  return !ws.length || ws.every(w => it._hay.includes(w));
+}
+
+function tile(it, ws){
+  const bg = impColor(it.importance);
+  return `<div class="tile ${isDark(it.importance) ? 'dark' : 'light'}" style="background:${bg}" title="${esc(KIND[it.kind].label)} ${esc(it.code)} — importance ${it.importance}">
+    <div class="top"><span class="kind">${esc(KIND[it.kind].label)}</span><span class="imp" title="Importance (1 low – 9 high)">${it.importance}</span></div>
+    <div class="code">${hl(it.code, ws)}</div>
+    <div class="meaning">${hl(it.meaning, ws)}</div>
+  </div>`;
+}
+
+function render(){
+  const ws = words(st.q);
+  const list = ITEMS.filter(it => matches(it)).sort(cmp);
+  document.querySelectorAll('#typeRow .fchip').forEach(b => {
+    const t = b.dataset.type; b.classList.toggle('on', t === st.type);
+    const n = ITEMS.filter(it => (!t || it.kind === t) && matches(it, 'type')).length;
+    b.querySelector('.n').textContent = n; b.classList.toggle('empty', !n);
+  });
+  document.querySelectorAll('#impRow .fchip').forEach(b => {
+    const v = +b.dataset.imp; b.classList.toggle('on', st.imp.has(v));
+    const n = ITEMS.filter(it => it.importance === v && matches(it, 'imp')).length;
+    b.querySelector('.n').textContent = n; b.classList.toggle('empty', !n);
+  });
+  const filtered = st.type || st.imp.size || st.q.trim();
+  const ns = list.filter(i => i.kind === 'signal').length;
+  document.getElementById('count').textContent = `${list.length} ${filtered ? 'match' + (list.length === 1 ? '' : 'es') : 'codes'} · ${ns} signal${ns === 1 ? '' : 's'}, ${list.length - ns} 10 code${list.length - ns === 1 ? '' : 's'}`;
+  document.getElementById('results').innerHTML = list.length ? `<div class="grid">${list.map(it => tile(it, ws)).join('')}</div>` :
+    `<div class="empty-box">Nothing matches. Remove a filter, or try a different word.</div>`;
+  writeUrl();
+}
+
+function writeUrl(){
+  const p = new URLSearchParams();
+  if(st.q.trim()) p.set('q', st.q.trim());
+  if(st.type) p.set('type', st.type);
+  if(st.imp.size) p.set('imp', [...st.imp].sort().join(','));
+  if(st.sort) p.set('sort', st.sort);
+  history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : ''));
+}
+function readUrl(){
+  const p = new URLSearchParams(location.search);
+  st.q = p.get('q') || '';
+  st.type = KIND[p.get('type')] ? p.get('type') : '';
+  (p.get('imp') || '').split(',').map(Number).filter(n => n >= 1 && n <= 9).forEach(n => st.imp.add(n));
+  st.sort = p.get('sort') === 'imp' ? 'imp' : '';
+}
+
+async function init(){
+  const d = await fetch(DATA, {cache: 'no-cache'}).then(r => { if(!r.ok) throw new Error(r.status + ' ' + r.statusText); return r.json(); });
+  ITEMS = d.items.map(it => ({...it, _key: codeKey(it),
+    _hay: [it.code, KIND[it.kind].label, KIND[it.kind].plural, it.kind === 'signal' ? 'signal ' + it.code : '', it.meaning].join(' • ').toLowerCase()}));
+  readUrl();
+
+  const typeRow = document.getElementById('typeRow');
+  typeRow.insertAdjacentHTML('beforeend', [['', 'All'], ['signal', 'Signals'], ['10code', '10 Codes']].map(([t, l]) =>
+    `<button type="button" class="fchip" data-type="${t}">${l}<span class="n"></span></button>`).join(''));
+  typeRow.addEventListener('click', e => { const b = e.target.closest('.fchip'); if(!b) return; st.type = b.dataset.type; render(); });
+
+  const levels = [...new Set(ITEMS.map(i => i.importance))].sort((a, b) => a - b);
+  const impRow = document.getElementById('impRow');
+  impRow.querySelector('.fhint').insertAdjacentHTML('beforebegin', levels.map(v =>
+    `<button type="button" class="fchip imp" data-imp="${v}" style="background:${impColor(v)};color:${isDark(v) ? '#fff' : 'var(--navy)'}" title="Importance ${v}">${v}<span class="n"></span></button>`).join(''));
+  impRow.addEventListener('click', e => { const b = e.target.closest('.fchip'); if(!b) return; const v = +b.dataset.imp; st.imp.has(v) ? st.imp.delete(v) : st.imp.add(v); render(); });
+
+  document.getElementById('scale').innerHTML = `Importance <span class="bar">${[1,2,3,4,5,6,7,8,9].map(n =>
+    `<span style="background:${impColor(n)};color:${isDark(n) ? '#fff' : 'var(--navy)'}">${n}</span>`).join('')}</span> least &rarr; most`;
+
+  const q = document.getElementById('q'); q.value = st.q;
+  let t = null; q.addEventListener('input', () => { clearTimeout(t); t = setTimeout(() => { st.q = q.value; render(); }, 120); });
+  const sort = document.getElementById('sort'); sort.value = st.sort; sort.addEventListener('change', () => { st.sort = sort.value; render(); });
+  document.getElementById('clear').onclick = () => { st.q = ''; q.value = ''; st.type = ''; st.imp.clear(); render(); };
+  render();
+}
+init().catch(err => { document.getElementById('results').innerHTML = `<div class="empty-box"><b>Couldn't load the 10 codes and signals.</b> ${esc(err.message)}</div>`; });
+</script>
+<script src="assets/site-nav.js" defer></script>
+</body>
+</html>
