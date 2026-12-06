@@ -12,6 +12,7 @@
     {href: 'codes.html',      label: 'Texas Codes'},
     {href: 'offenses.html',   label: 'Offense Finder'},
     {href: 'radio-codes.html', label: '10 Codes & Signals'},
+    {href: 'downloads.html',  label: 'Downloads'},
     {href: 'links.html',      label: 'Useful Links'}
   ];
 

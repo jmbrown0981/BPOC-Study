@@ -1,0 +1,28 @@
+{
+ "generated": "2026-12-06",
+ "root": {
+  "name": "",
+  "path": "",
+  "files": [
+   {
+    "path": "cr100-report-only.pdf",
+    "file": "cr100-report-only.pdf",
+    "title": "CR-100 Excerpt — Crash Report (CR-3) Sections",
+    "ext": "pdf",
+    "size": 766789,
+    "updated": "2026-12-06",
+    "description": "Five-page excerpt of the CR-100 covering the CR-3 report fields: classification identifiers, identification and location, vehicle, driver, and persons, and report identifiers."
+   },
+   {
+    "path": "cr100-v29.pdf",
+    "file": "cr100-v29.pdf",
+    "title": "CR-100 Instructions to Police for Reporting Crashes (Version 29.0, 2025)",
+    "ext": "pdf",
+    "size": 3424718,
+    "updated": "2026-12-06",
+    "description": "TxDOT's full manual for completing the Texas Peace Officer's Crash Report (CR-3)."
+   }
+  ],
+  "folders": []
+ }
+}

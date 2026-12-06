@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+<title>Downloads — BPOC Study Reference</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F3EFE4; --paper-dim:#EAE4D3; --ink:#221F19; --ink-soft:#5B564A;
+    --navy:#132339; --navy-2:#1C3552; --brass:#B08B3C; --brass-light:#D7B667; --rule:#C9BF9F;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0; background:var(--paper); color:var(--ink); font-family:'IBM Plex Sans', sans-serif; -webkit-font-smoothing:antialiased;}
+
+  header.hero{background:linear-gradient(180deg, var(--navy) 0%, var(--navy-2) 100%); color:#EDE7D6; padding:26px 20px 24px; position:relative; overflow:hidden;}
+  header.hero::after{content:""; position:absolute; inset:0; background-image:repeating-linear-gradient(135deg, rgba(215,182,103,0.05) 0 2px, transparent 2px 26px); pointer-events:none;}
+  .hero-top{display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; position:relative; z-index:1;}
+  .hero-eyebrow{font-family:'IBM Plex Mono', monospace; font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:var(--brass-light); margin:0 0 6px;}
+  .hero h1{font-family:'IBM Plex Serif', serif; font-weight:700; font-size:22px; line-height:1.15; margin:0;}
+  .back{font-size:12px; color:var(--brass-light); text-decoration:none; font-family:'IBM Plex Mono', monospace; white-space:nowrap;}
+  .hero p.sub{margin:12px 0 0; font-size:13.5px; color:#C8C0AA; max-width:60ch; line-height:1.5; position:relative; z-index:1;}
+  .search{position:relative; z-index:1; margin-top:14px; max-width:520px;}
+  .search input{width:100%; font-family:'IBM Plex Sans', sans-serif; font-size:15px; padding:10px 14px; border-radius:9px; border:1px solid rgba(255,255,255,0.25); background:rgba(255,255,255,0.08); color:#F3EFE4;}
+  .search input::placeholder{color:#B9B19C;}
+
+  main{max-width:780px; margin:0 auto; padding:22px 14px 40px;}
+  .status{font-size:12.5px; color:var(--ink-soft); margin:0 0 12px;}
+  section.folder{margin:0 0 22px;}
+  #list > .files + section.folder{margin-top:24px;}
+  section.folder section.folder{margin:12px 0 0 0; padding-left:12px; border-left:2px solid var(--rule);}
+  .folder h2{font-family:'IBM Plex Serif', serif; font-size:18px; color:var(--navy); margin:0 0 4px;}
+  .folder h3{font-family:'IBM Plex Serif', serif; font-size:15.5px; color:var(--navy); margin:0 0 4px;}
+  .folder h4{font-family:'IBM Plex Sans', sans-serif; font-size:14px; color:var(--navy); margin:0 0 4px;}
+  .fdesc{font-size:13px; color:var(--ink-soft); margin:0 0 8px; line-height:1.5;}
+  .files{display:grid; gap:10px; margin-top:8px;}
+
+  .file{display:flex; align-items:flex-start; gap:14px; background:#fff; border:1px solid var(--rule); border-left:5px solid var(--brass); border-radius:10px; padding:14px 16px;}
+  .ext{flex:none; width:48px; height:48px; border-radius:9px; background:var(--paper-dim); border:1px solid var(--rule); display:flex; align-items:center; justify-content:center; font-family:'IBM Plex Mono', monospace; font-weight:600; font-size:11.5px; color:var(--navy); text-transform:uppercase;}
+  .ftext{flex:1; min-width:0;}
+  .ftitle{font-family:'IBM Plex Serif', serif; font-weight:600; font-size:15.5px; line-height:1.3;}
+  .fmeta{font-family:'IBM Plex Mono', monospace; font-size:11px; color:var(--ink-soft); margin-top:3px; overflow-wrap:anywhere;}
+  .fdescr{font-size:13px; line-height:1.55; margin-top:6px;}
+  .fsrc{font-size:12px; margin-top:4px; overflow-wrap:anywhere;}
+  .fsrc a{color:var(--brass);}
+  .actions{flex:none; display:flex; flex-direction:column; gap:6px;}
+  .btn{display:inline-block; text-align:center; font-size:12.5px; font-weight:600; text-decoration:none; border-radius:7px; padding:7px 12px; white-space:nowrap;}
+  .btn.dl{background:var(--navy); color:#F3EFE4; border:1px solid var(--navy);}
+  .btn.open{background:#fff; color:var(--navy); border:1px solid var(--rule);}
+  .btn:hover{border-color:var(--brass);}
+  .empty{background:#fff; border:1px dashed var(--rule); border-radius:10px; padding:18px; text-align:center; color:var(--ink-soft); font-size:13.5px;}
+  mark{background:#F3DFA6; color:inherit; padding:0 1px; border-radius:2px;}
+  .note{font-size:12px; color:var(--ink-soft); line-height:1.5; margin-top:24px; border-top:1px solid var(--rule); padding-top:12px;}
+
+  footer{text-align:center; padding:26px 14px 12px; font-size:11px; color:var(--ink-soft);}
+
+  @media (min-width:600px){ .hero h1{font-size:26px;} }
+  @media (max-width:520px){
+    .file{flex-wrap:wrap; padding:12px;}
+    .ext{width:40px; height:40px; font-size:10.5px;}
+    .actions{flex-direction:row; width:100%;}
+    .actions .btn{flex:1;}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-top">
+    <div>
+      <p class="hero-eyebrow">Fort Worth PD Academy &middot; BPOC Study Hub</p>
+      <h1>Downloads</h1>
+    </div>
+    <a class="back" href="index.html">&larr; Hub</a>
+  </div>
+  <p class="sub">Publicly available reference documents, collected in one place. Each file opens in the browser or downloads to your device.</p>
+  <div class="search"><input id="q" type="search" placeholder="Filter by title, description, or file name" autocomplete="off" aria-label="Filter downloads"></div>
+</header>
+
+<main>
+  <p class="status" id="status"></p>
+  <div id="list"><div class="empty">Loading&hellip;</div></div>
+  <p class="note">All files here are publicly available documents. Check the original source for the most current version before relying on one.</p>
+</main>
+
+<footer>Downloads &middot; Built for study purposes by and for the FWPD Academy class</footer>
+
+<script>
+/* The file list comes from downloads/index.json, built by tools/build_downloads.py.
+   Subfolders of downloads/ become sections; nested folders become subsections. */
+const BASE = 'downloads/';
+let DATA = null;
+
+function esc(s){ return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function hl(text, ws){
+  let h = esc(text);
+  ws.forEach(w => { if(w.length < 2) return; h = h.replace(new RegExp('(' + esc(w).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi'), '<mark>$1</mark>'); });
+  return h;
+}
+function size(n){
+  if(n < 1024) return n + ' B';
+  if(n < 1024 * 1024) return Math.round(n / 1024) + ' KB';
+  return (n / 1024 / 1024).toFixed(n < 10 * 1024 * 1024 ? 1 : 0) + ' MB';
+}
+function href(path){ return BASE + path.split('/').map(encodeURIComponent).join('/'); }
+// file types a browser can usually show in a tab
+const VIEWABLE = new Set(['pdf', 'png', 'jpg', 'jpeg', 'gif', 'webp', 'svg', 'txt', 'mp4', 'webm', 'mp3', 'html', 'htm']);
+
+function fileMatches(f, ws){
+  if(!ws.length) return true;
+  const hay = [f.title, f.file, f.description || '', f.ext].join(' ').toLowerCase();
+  return ws.every(w => hay.includes(w));
+}
+function card(f, ws){
+  const src = f.source ? `<div class="fsrc">Source: <a href="${esc(f.source)}" target="_blank" rel="noopener">${esc(f.source.replace(/^https?:\/\//, ''))}</a></div>` : '';
+  const open = VIEWABLE.has(f.ext) ? `<a class="btn open" href="${href(f.path)}" target="_blank" rel="noopener">Open</a>` : '';
+  return `<div class="file">
+    <div class="ext" aria-hidden="true">${esc(f.ext || 'file')}</div>
+    <div class="ftext">
+      <div class="ftitle">${hl(f.title, ws)}</div>
+      <div class="fmeta">${hl(f.file, ws)} &middot; ${size(f.size)} &middot; updated ${esc(f.updated)}</div>
+      ${f.description ? `<div class="fdescr">${hl(f.description, ws)}</div>` : ''}${src}
+    </div>
+    <div class="actions">${open}<a class="btn dl" href="${href(f.path)}" download="${esc(f.file)}">Download</a></div>
+  </div>`;
+}
+// returns [html, count] for a folder and everything under it that matches
+function folder(node, depth, ws){
+  const files = node.files.filter(f => fileMatches(f, ws));
+  let inner = files.length ? `<div class="files">${files.map(f => card(f, ws)).join('')}</div>` : '';
+  let n = files.length;
+  node.folders.forEach(c => { const [h, k] = folder(c, depth + 1, ws); inner += h; n += k; });
+  if(!n) return ['', 0];
+  if(depth === 0) return [inner, n];
+  const tag = depth === 1 ? 'h2' : depth === 2 ? 'h3' : 'h4';
+  return [`<section class="folder"><${tag}>${esc(node.name)}</${tag}>${node.description ? `<p class="fdesc">${esc(node.description)}</p>` : ''}${inner}</section>`, n];
+}
+
+function render(){
+  const ws = document.getElementById('q').value.toLowerCase().split(/\s+/).filter(Boolean);
+  const [html, n] = folder(DATA.root, 0, ws);
+  document.getElementById('list').innerHTML = n ? html : `<div class="empty">${ws.length ? 'Nothing matches that filter.' : 'No files yet.'}</div>`;
+  document.getElementById('status').textContent = `${n} file${n === 1 ? '' : 's'}` + (ws.length ? ' match' : '') + ` · list updated ${DATA.generated}`;
+}
+
+fetch(BASE + 'index.json', {cache: 'no-cache'}).then(r => { if(!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
+  DATA = d;
+  document.getElementById('q').addEventListener('input', render);
+  render();
+}).catch(() => {
+  document.getElementById('list').innerHTML = '<div class="empty">The file list (downloads/index.json) is missing. Run <code>python tools/build_downloads.py</code> and commit the result.</div>';
+});
+</script>
+<script src="assets/site-nav.js" defer></script>
+</body>
+</html>
