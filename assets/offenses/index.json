@@ -750,6 +750,13 @@
    "label": "Health & Safety Code Ch. 483 — Dangerous Drugs"
   },
   {
+   "id": "EC-school",
+   "code": "EC",
+   "ch": "school",
+   "file": "EC-school.json",
+   "label": "Education Code — School & Campus Offenses"
+  },
+  {
    "id": "TN-502",
    "code": "TN",
    "ch": "502",

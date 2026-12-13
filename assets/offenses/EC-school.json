@@ -1,0 +1,500 @@
+{
+ "code": "EC",
+ "ch": "school",
+ "title": "Education Code — School and Campus Offenses",
+ "rules": [
+  {
+   "sec": "37.105",
+   "title": "Refusal of entry and ejection",
+   "text": "A school administrator, SRO, or district peace officer may refuse entry to or eject a person who refuses to leave peaceably and poses a substantial risk of harm, or behaves inappropriately for a school setting after a verbal warning. Identification may be required of anyone on the property. The district must give written appeal information, and a refusal of entry can last up to two years."
+  },
+  {
+   "sec": "37.151",
+   "title": "Hazing",
+   "text": "Applies to public or private high schools and colleges. \"Organization\" covers fraternities, sororities, clubs, teams, bands, and student government, among others."
+  }
+ ],
+ "offenses": [
+  {
+   "sec": "25.002",
+   "name": "Failure to Furnish Records of Enrolled Child (Missing-Child Check)",
+   "summary": "Enrolls a child in a public school and fails to furnish an identifying document or record about the child when a law enforcement agency requests it while investigating a district's notification that the child's records weren't provided (a possible missing child).",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "school",
+    "child",
+    "government"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Any violation",
+     "cite": "(e)",
+     "kind": "base"
+    }
+   ],
+   "note": "When required records aren't furnished within 30 days, the district must notify the city police or sheriff to check whether the child is reported missing (25.002(c)).",
+   "id": "EC-25.002"
+  },
+  {
+   "sec": "25.093",
+   "name": "Parent Contributing to Nonattendance",
+   "summary": "After the school issues the required warning, a parent (or person standing in parental relation) with criminal negligence fails to require the child to attend school, and the child accumulates the absences specified in Family Code 65.003(a).",
+   "mental": [
+    "criminal negligence"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "school",
+    "child",
+    "prior"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "First offense",
+     "cite": "(c)(1)",
+     "kind": "circumstance",
+     "pun": "fine up to $100"
+    },
+    {
+     "lvl": "TM",
+     "when": "Second offense",
+     "cite": "(c)(2)",
+     "kind": "prior",
+     "pun": "fine up to $200"
+    },
+    {
+     "lvl": "TM",
+     "when": "Third offense",
+     "cite": "(c)(3)",
+     "kind": "prior",
+     "pun": "fine up to $300"
+    },
+    {
+     "lvl": "TM",
+     "when": "Fourth offense",
+     "cite": "(c)(4)",
+     "kind": "prior",
+     "pun": "fine up to $400"
+    },
+    {
+     "lvl": "TM",
+     "when": "Fifth or subsequent offense",
+     "cite": "(c)(5)",
+     "kind": "prior",
+     "pun": "fine up to $500"
+    }
+   ],
+   "note": "Each day the child is out of school can be a separate offense (25.093(c-1)). Affirmative defense: one or more of the absences was or should be excused (25.093(h)).",
+   "id": "EC-25.093"
+  },
+  {
+   "sec": "37.102",
+   "name": "Violation of School District Parking or Traffic Rule",
+   "summary": "Violates a school board rule governing the operation or parking of vehicles on school property.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "school",
+    "vehicle",
+    "parking"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "EC-37.102"
+  },
+  {
+   "sec": "37.107",
+   "name": "Trespass on School Grounds",
+   "summary": "An unauthorized person trespasses on the grounds of any school district.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "school",
+    "property"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Any violation",
+     "cite": "",
+     "kind": "base",
+     "match": "class c misdemeanor"
+    }
+   ],
+   "note": "School administrators, SROs, and district police may refuse entry to or eject a person who poses a substantial risk of harm or behaves inappropriately after a warning (37.105); refusing to leave can also be charged as criminal trespass under PC 30.05.",
+   "id": "EC-37.107"
+  },
+  {
+   "sec": "37.121",
+   "name": "Fraternities, Sororities, Secret Societies, and Gangs (Public School)",
+   "summary": "Is a member of, pledges, joins, or solicits another to join a public school fraternity, sorority, secret society, or gang; or, not being enrolled, solicits another to attend a meeting of one or a meeting encouraging membership.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "school",
+    "child",
+    "group"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "EC-37.121"
+  },
+  {
+   "sec": "37.122",
+   "name": "Possession of Intoxicants on Public School Grounds",
+   "summary": "Possesses an intoxicating beverage for consumption, sale, or distribution on the grounds or in a building of a public school, or entering or inside a stadium, field, or enclosure where a public school athletic event is being held.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "school",
+    "alcohol"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "note": "An officer who sees a violation must seize the beverage and deliver it to the county or district attorney as evidence (37.122(b)).",
+   "id": "EC-37.122"
+  },
+  {
+   "sec": "37.123",
+   "name": "Disruptive Activities (Public or Private School)",
+   "summary": "Alone or with others, intentionally engages in disruptive activity on the campus or property of a private or public school: obstructing exits, entrances, or hallways without authorization; seizing control of a building; preventing or disrupting a lawful assembly by force, violence, or threats; or blocking passage to or from the campus.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "school",
+    "group",
+    "threat"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "EC-37.123"
+  },
+  {
+   "sec": "37.124",
+   "name": "Disruption of Classes",
+   "summary": "A person other than a primary or secondary student enrolled in the school, on school property or public property within 500 feet of it, alone or with others, intentionally disrupts the conduct of classes or other school activities.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "school",
+    "school-zone"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "EC-37.124"
+  },
+  {
+   "sec": "37.125",
+   "name": "Exhibition, Use, or Threat of Exhibition or Use of Firearms",
+   "summary": "In a manner intended to cause alarm or personal injury or to damage school property, intentionally exhibits or uses a firearm on private or public school property (including parking areas) or a school bus transporting children to school activities; or threatens to do so.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "school",
+    "firearm",
+    "fear-threat",
+    "threat",
+    "child"
+   ],
+   "grades": [
+    {
+     "lvl": "A",
+     "when": "Threatening to exhibit or use a firearm — (a)(3)",
+     "cite": "(c)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "F3",
+     "when": "Exhibiting or using a firearm (a)(1), or threatening while possessing or having immediate access to one (a)(2)",
+     "cite": "(b)",
+     "kind": "circumstance",
+     "match": "third degree felony"
+    }
+   ],
+   "id": "EC-37.125"
+  },
+  {
+   "sec": "37.126",
+   "name": "Disruption of Transportation",
+   "summary": "A person other than a primary or secondary student intentionally disrupts, prevents, or interferes with the lawful transportation of children to or from school or a school activity on a district-owned or operated vehicle.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "school",
+    "child",
+    "vehicle"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Any violation",
+     "cite": "(b)",
+     "kind": "base"
+    }
+   ],
+   "id": "EC-37.126"
+  },
+  {
+   "sec": "37.152",
+   "name": "Personal Hazing Offense",
+   "summary": "Engages in hazing; solicits, encourages, directs, or aids hazing; recklessly permits hazing; or, having firsthand knowledge of a planned or completed hazing incident, knowingly fails to report it to the dean of students or other official, a peace officer, or law enforcement. \"Hazing\": an intentional, knowing, or reckless act, on or off campus, against a student for pledging, initiation, or membership in an organization, involving physical brutality, sleep deprivation or exposure, forced consumption, or a crime.",
+   "mental": [
+    "intentionally",
+    "knowingly",
+    "recklessly"
+   ],
+   "mentalNote": "Hazing is defined as an intentional, knowing, or reckless act (37.151(6)); permitting hazing is reckless; failing to report is knowing.",
+   "tags": [
+    "school",
+    "group",
+    "bodily-injury",
+    "sbi",
+    "death",
+    "alcohol"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Knowingly failing to report hazing",
+     "cite": "(b)",
+     "kind": "circumstance",
+     "m": [
+      "knowingly"
+     ]
+    },
+    {
+     "lvl": "B",
+     "when": "Hazing that doesn't cause serious bodily injury",
+     "cite": "(c)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "A",
+     "when": "Hazing that causes serious bodily injury",
+     "cite": "(d)",
+     "kind": "circumstance"
+    },
+    {
+     "lvl": "SJF",
+     "when": "Hazing that causes death",
+     "cite": "(e)",
+     "kind": "circumstance"
+    }
+   ],
+   "note": "Consent of the person hazed is not a defense (37.154). A person who voluntarily reports a hazing incident to the institution or law enforcement before being contacted about it, and cooperates in good faith, is immune from prosecution — but not for reporting their own hazing, or reporting in bad faith (37.155).",
+   "id": "EC-37.152"
+  },
+  {
+   "sec": "37.153",
+   "name": "Organization Hazing Offense",
+   "summary": "An organization condones or encourages hazing, or an officer or any combination of members, pledges, or alumni commits or assists in hazing.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "school",
+    "group"
+   ],
+   "grades": [
+    {
+     "lvl": "TM",
+     "when": "Base offense",
+     "cite": "(b)(1)",
+     "kind": "base",
+     "pun": "fine $5,000–$10,000"
+    },
+    {
+     "lvl": "TM",
+     "when": "The offense caused personal injury, property damage, or other loss",
+     "cite": "(b)(2)",
+     "kind": "circumstance",
+     "pun": "fine $5,000 to double the loss"
+    }
+   ],
+   "id": "EC-37.153"
+  },
+  {
+   "sec": "38.011",
+   "name": "Dietary Supplements with Performance-Enhancing Compounds",
+   "summary": "A school district employee knowingly sells, markets, or distributes a dietary supplement containing performance-enhancing compounds to a student the employee has contact with through school duties, or knowingly endorses or suggests a student use one.",
+   "mental": [
+    "knowingly"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "school",
+    "child"
+   ],
+   "grades": [
+    {
+     "lvl": "C",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "EC-38.011"
+  },
+  {
+   "sec": "22A.051",
+   "name": "Failure to Report Educator Misconduct with Intent to Conceal",
+   "summary": "A superintendent or director fails to file a required report to SBEC of an educator's criminal record or certain misconduct (e.g. abuse or an unlawful act with a student or minor, or a romantic relationship with a student) by the deadline, intending to conceal it; or a principal fails to give the required notice to the superintendent with the same intent.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "school",
+    "child",
+    "government"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Any violation",
+     "cite": "(l)",
+     "kind": "base"
+    }
+   ],
+   "id": "EC-22A.051"
+  },
+  {
+   "sec": "22A.052",
+   "name": "Failure to Report Employee or Service Provider Misconduct with Intent to Conceal",
+   "summary": "A superintendent or director fails to file a required report to TEA of a non-certified employee's or service provider's criminal record or misconduct involving abuse or a relationship with a student, intending to conceal it; or a principal fails to give the required notice with that intent.",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "school",
+    "child",
+    "government"
+   ],
+   "grades": [
+    {
+     "lvl": "SJF",
+     "when": "Any violation",
+     "cite": "(k)",
+     "kind": "base"
+    }
+   ],
+   "id": "EC-22A.052"
+  },
+  {
+   "sec": "22A.055",
+   "name": "Failure to Disclose on Pre-Employment Affidavit",
+   "summary": "A person applying to work for or serve a school fails to disclose on the required pre-employment or pre-service affidavit whether they have ever been investigated for, charged with, or convicted of abuse or an inappropriate relationship with a student or minor, had a license sanctioned for it, been placed on the do-not-hire registry, or been fired or resigned in lieu of firing from a school.",
+   "mental": [],
+   "mentalNote": "",
+   "tags": [
+    "school",
+    "child",
+    "deception"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Any violation",
+     "cite": "(g)",
+     "kind": "base"
+    }
+   ],
+   "id": "EC-22A.055"
+  },
+  {
+   "sec": "51.935",
+   "name": "Disruptive Activities (College Campus)",
+   "summary": "Alone or with others, intentionally engages in disruptive activity on the campus or property of an institution of higher education — the same kinds of conduct as 37.123 (blocking exits or passage, seizing buildings, or disrupting lawful assemblies by force or threats). A third conviction bars the person from state-funded colleges for two years (51.935(d)).",
+   "mental": [
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "school",
+    "group",
+    "threat"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Any violation",
+     "cite": "(c)",
+     "kind": "base"
+    }
+   ],
+   "id": "EC-51.935"
+  },
+  {
+   "sec": "51.255",
+   "name": "Failure to Report or False Report of Sexual Harassment, Sexual Assault, Dating Violence, or Stalking (College Employee)",
+   "summary": "A college or university employee required to report an incident of sexual harassment, sexual assault, dating violence, or stalking involving a student or employee to the institution's Title IX coordinator knowingly fails to report it; or, intending to harm or deceive, knowingly makes a false report.",
+   "mental": [
+    "knowingly",
+    "intentionally"
+   ],
+   "mentalNote": "",
+   "tags": [
+    "school",
+    "sexual",
+    "family-violence",
+    "government"
+   ],
+   "grades": [
+    {
+     "lvl": "B",
+     "when": "Base offense",
+     "cite": "(b)",
+     "kind": "base"
+    },
+    {
+     "lvl": "A",
+     "when": "The actor intended to conceal the incident",
+     "cite": "(b)",
+     "kind": "circumstance"
+    }
+   ],
+   "id": "EC-51.255"
+  }
+ ]
+}
