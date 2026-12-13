@@ -143,7 +143,7 @@ function pill(lvl, label){ return `<span class="pill" style="background:var(--lv
 function nextLevel(l){ const i = LEVELS.findIndex(x => x.id === l); return i >= 0 && i < LEVELS.length - 1 ? LEVELS[i + 1].id : null; }
 function secUrl(o, sec){ return `codes.html?code=${o.code}&sec=${encodeURIComponent((sec || o.sec).replace(/#\d+$/, ''))}`; }
 const NO_MENTAL = 'The statute names no culpable mental state. Under PC 6.02(b)-(c) one is still required unless the definition plainly dispenses with it, and intent, knowledge, or recklessness suffices.';
-const CODE_LABEL = {PE: 'PC', HS: 'HSC', TN: 'TC', CR: 'CCP', AG: 'AG', GO: 'GO'};
+const CODE_LABEL = {PE: 'PC', HS: 'HSC', EC: 'EC', TN: 'TC', CR: 'CCP', AG: 'AG', GO: 'GO'};
 
 /* a grade line tied to particular mental states drops out when the mental-state filter excludes them */
 /* Mental-state filter, PC 6.02(d)-(e): states rank intentional > knowing > reckless > criminal negligence, and proof of a
