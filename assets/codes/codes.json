@@ -35,6 +35,13 @@
   "sections": 2255
  },
  {
+  "code": "EC",
+  "name": "Education Code",
+  "asOf": "2026-09-15",
+  "chapters": 113,
+  "sections": 5065
+ },
+ {
   "code": "GO",
   "name": "FWPD General Orders",
   "asOf": "2026-11-11",
